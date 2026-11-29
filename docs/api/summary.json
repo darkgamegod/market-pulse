@@ -1,12 +1,12 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Nov 28 09:54 PM ET",
- "generated_at": "2026-11-28T21:54:35.178543-05:00",
+ "generated_et": "Nov 29 06:42 AM ET",
+ "generated_at": "2026-11-29T06:42:01.102095-05:00",
  "session": "closed",
  "daily_report": {
-  "date": "2026-11-28",
-  "generated_et": "Sat Nov 28 2026, 09:06 AM ET"
+  "date": "2026-11-29",
+  "generated_et": "Sun Nov 29 2026, 06:42 AM ET"
  },
  "snapshot": [
   {
@@ -20,7 +20,7 @@
   {
    "symbol": "NQ=F",
    "label": "Nasdaq 100 Fut",
-   "price": 26788.75,
+   "price": 26789.5,
    "pct": 2.64,
    "asof_et": "Nov 27 01:00 PM ET",
    "freshness": "closed"
@@ -116,9 +116,9 @@
   {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 59302.29,
-   "pct": -0.94,
-   "asof_et": "Nov 28 09:50 PM ET",
+   "price": 58975.47,
+   "pct": -0.58,
+   "asof_et": "Nov 29 06:40 AM ET",
    "freshness": "delayed"
   },
   {
@@ -208,28 +208,37 @@
    "pct": 2.11,
    "asof_et": "Nov 27 04:55 PM ET",
    "freshness": "closed"
-  },
-  {
-   "symbol": "SMH",
-   "label": "Semiconductors",
-   "price": 437.1,
-   "pct": 3.47,
-   "asof_et": "Nov 27 04:55 PM ET",
-   "freshness": "closed"
   }
  ],
  "top_themes": [
   {
+   "name": "Shipping, Postage & Logistics",
+   "count": 31,
+   "sentiment": 0.44,
+   "tickers": [
+    "FDX",
+    "UPS",
+    "GOOGL",
+    "TGT"
+   ],
+   "top_headline": {
+    "title": "When to ship gifts in 2026: USPS, UPS, and FedEx holiday shipping deadlines",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWkZ6WFEzcVJCS3RWYk1teFF0eS1EMk9OX3dSTjhFYkh2R1JWNDZjWXo3QUNKRWt4RHVkb2ZkYTZaYXdnU3Q5bmZPR1J6dDJNWWs2X3dqZDlETHpBRXB4TGJZUnV3VkpyRWJYaW1JQjB5dTR0SHhjSmJfN2Q0ekxjenpPMHFRbi0xSUhwdXhobw?oc=5",
+    "source": "LINK nky",
+    "impact": 6.7,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
    "name": "Fed & Rates",
-   "count": 23,
-   "sentiment": 0.06,
+   "count": 19,
+   "sentiment": 0.12,
    "tickers": [
     "^TNX",
     "SPY",
     "DIA",
     "GC=F",
-    "FDX",
-    "UPS"
+    "NVDA"
    ],
    "top_headline": {
     "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
@@ -242,7 +251,7 @@
   {
    "name": "Inflation & Macro Data",
    "count": 28,
-   "sentiment": 0.03,
+   "sentiment": 0.1,
    "tickers": [
     "SPY",
     "^TNX",
@@ -257,74 +266,16 @@
    }
   },
   {
-   "name": "Shipping, Postage & Logistics",
-   "count": 29,
-   "sentiment": 0.42,
-   "tickers": [
-    "FDX",
-    "UPS",
-    "GOOGL",
-    "GC=F"
-   ],
-   "top_headline": {
-    "title": "Holiday shipping deadlines for 2026: USPS, FedEx and UPS dates",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmJ0MjI2QmQ2SFFKa1BOek9KNDQwdG9JU2NLc05QbWNhbWJ6VUl2QmJnYlViSzhYVHdNTld0NTNCd0N5LV9LOEJLU2ZwNFJveEUxVUpFdmJzLURqQ0dfQUU1Smd1Z09pRTBtSXRpeUVzbVZoRU5KUXRta1ktZmVrRndLWTgwVkVNSXVoWHBURlhvNnZoZlFYSU1NaWFaTEZycExpSTJscE9VdEREVG5lVF9TNmE5R0NWazFz?oc=5",
-    "source": "13newsnow.com",
-    "impact": 5.9,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "name": "Other Market News",
-   "count": 157,
-   "sentiment": 0.0,
-   "tickers": [
-    "SPY",
-    "AAPL",
-    "DIA",
-    "M",
-    "FNE",
-    "TSLA"
-   ],
-   "top_headline": {
-    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-    "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-    "source": "CNBC Top News",
-    "impact": 4.7,
-    "sentiment_label": "bearish"
-   }
-  },
-  {
-   "name": "AI & Semiconductors",
-   "count": 51,
-   "sentiment": 0.03,
-   "tickers": [
-    "NVDA",
-    "^TNX",
-    "MSFT",
-    "TSLA",
-    "SPY",
-    "INTC"
-   ],
-   "top_headline": {
-    "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "link": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
-    "source": "CNBC Markets",
-    "impact": 6.0,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
    "name": "Consumer & Retail",
-   "count": 48,
-   "sentiment": 0.29,
+   "count": 59,
+   "sentiment": 0.31,
    "tickers": [
     "AMZN",
     "WMT",
-    "COST",
     "GOOGL",
-    "NVDA",
-    "SPY"
+    "MSFT",
+    "COST",
+    "NVDA"
    ],
    "top_headline": {
     "title": "Consumer prices rose 0.4% in October, more than expected, complicating Fed's inflation fight",
@@ -336,279 +287,319 @@
   },
   {
    "name": "Trade, Tariffs & Geopolitics",
-   "count": 55,
-   "sentiment": 0.01,
+   "count": 60,
+   "sentiment": -0.08,
    "tickers": [
     "NVDA",
-    "AAPL",
-    "MSFT",
-    "^VIX",
-    "TSLA",
-    "^TNX"
+    "BTC-USD",
+    "COIN",
+    "CL=F",
+    "XLE",
+    "TSLA"
    ],
    "top_headline": {
-    "title": "Will new energy fixes cost more in January?",
-    "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "impact": 4.9,
+    "title": "President Donald Trump Recently Proclaimed That \"Inflation Is Solved\" -- but Economists and Several Economic Data Points Strongly Disagree",
+    "link": "https://www.fool.com/investing/2026/11/29/donald-trump-recently-proclaimed-inflation-is-solved-economists-several-economic-data-points-strongly-disagree/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "impact": 5.7,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "name": "Other Market News",
+   "count": 170,
+   "sentiment": -0.0,
+   "tickers": [
+    "SPY",
+    "DIA",
+    "QQQ",
+    "M",
+    "BRK-B",
+    "LLY"
+   ],
+   "top_headline": {
+    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+    "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+    "source": "CNBC Top News",
+    "impact": 4.3,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "name": "AI & Semiconductors",
+   "count": 52,
+   "sentiment": 0.15,
+   "tickers": [
+    "NVDA",
+    "^TNX",
+    "GOOGL",
+    "MSFT",
+    "SPY",
+    "TSLA"
+   ],
+   "top_headline": {
+    "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "link": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
+    "source": "CNBC Markets",
+    "impact": 6.0,
     "sentiment_label": "bullish"
    }
   },
   {
-   "name": "Earnings & Guidance",
-   "count": 32,
-   "sentiment": 0.17,
+   "name": "Banks & Credit",
+   "count": 25,
+   "sentiment": 0.21,
    "tickers": [
-    "AMD",
-    "INTC",
-    "NVDA",
-    "BBY",
-    "TGT",
-    "LOW"
+    "DIA",
+    "SPY",
+    "^TNX",
+    "AMZN",
+    "NVDA"
    ],
    "top_headline": {
-    "title": "“Demand Is Higher Than Supply”: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?",
-    "link": "https://www.tikr.com/blog/demand-is-higher-than-supply-amd-just-dropped-24-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-wg7m2ww6&.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 5.0,
-    "sentiment_label": "bearish"
+    "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
+    "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "CNBC Markets",
+    "impact": 4.8,
+    "sentiment_label": "neutral"
    }
   }
  ],
  "breaking": [
   {
-   "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
-   "link": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss",
+   "title": "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends",
+   "link": "https://www.fool.com/investing/2026/11/29/here-s-how-many-pepsico-shares-you-d-need-for-usd1-000-a-year-in-dividends/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 4.1,
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "‘You Can Tell They’re Lying If Their Mouth Is Moving’: Ramsey Tells Amazon Driver to Settle $24,000 in Debt for Pennies",
+   "link": "https://247wallst.com/personal-finance/2026/11/29/you-can-tell-theyre-lying-if-their-mouth-is-moving-ramsey-tells-amazon-driver-to-settle-24000-in-debt-for-pennies/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.0,
    "tickers": [
-    "SPY"
+    "AMZN"
    ],
-   "sentiment_label": "bearish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
-   "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.3,
-   "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": true
   },
   {
-   "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
-   "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.9,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Michigan's postgame Chick-fil-A sandwiches catch fire after Ohio State loss to cap a nightmare week",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX3RxY1YzTFVKckppSWhENWM3UGUwMHpiYzNUdUxySEdzaVd4LV9KN1lqY3FmTndyQ2I1M3J1MTQ5YkN0R2F1TDVoOU5IYlJrUk5XUThnVFBITk1aM3ItTmxTclAzVWk3WHBIa1ZaWS0yR3hRX0EzbzdtWkozSU1aVTVmei05M1NsaFJwTXM4d3J2Y3RjTmNtREVLTXdJZWhURWk0Y2JPN1JNZw?oc=5",
-   "source": "AP News",
-   "impact": 2.4,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Nvidia faces a troubling new threat in four countries",
-   "link": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.7,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bearish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
-   "link": "https://www.fool.com/investing/2026/11/28/microns-dec-17-report-matters-less-than-its-forecast-for-the-next-quarter/?.tsrc=rss",
+   "title": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-tied-export-controls-110912071.html?.tsrc=rss",
    "source": "Yahoo Finance",
    "impact": 2.5,
    "tickers": [
-    "MU"
+    "NVDA"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
+   "seen_et": "Nov 29 06:42 AM ET",
    "consumer": false
   },
   {
-   "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
-   "link": "https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/?.tsrc=rss",
+   "title": "The Best 3 Dividend ETFs to Buy for Income in 2027",
+   "link": "https://www.fool.com/investing/2026/11/29/the-best-3-dividend-etfs-to-buy-for-income-in-2027/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 3.2,
+   "impact": 2.3,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
+   "seen_et": "Nov 29 06:42 AM ET",
    "consumer": false
   },
   {
-   "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-   "link": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/?.tsrc=rss",
+   "title": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
+   "link": "https://www.tikr.com/blog/big-shorts-steve-eisman-70-of-microsoft-amazon-and-googles-ai-revenue-is-from-just-anthropic-and-openai?ref=yahoofinance&tlnk=yf-261129-f7p3w239&.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 2.7,
+   "impact": 3.6,
+   "tickers": [
+    "AMZN",
+    "GOOGL",
+    "MSFT"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": true
+  },
+  {
+   "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
+   "link": "https://www.fool.com/investing/2026/11/29/prediction-dec-1-will-be-a-big-day-for-the-stock-market-for-2-reasons-related-to-nvidia/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.5,
    "tickers": [
     "NVDA"
    ],
    "sentiment_label": "bearish",
-   "seen_et": "Nov 28 09:55 PM ET",
+   "seen_et": "Nov 29 06:42 AM ET",
    "consumer": false
   },
   {
-   "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
-   "source": "AP News",
-   "impact": 2.4,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
-   "link": "https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss",
+   "title": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
+   "link": "https://finance.yahoo.com/technology/article/is-nvidia-a-generational-buying-opportunity--or-the-ai-trades-biggest-trap-110000612.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 2.9,
+   "impact": 2.1,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Bear Market Fears Are Back. Here's How I'm Preparing for the Next Downturn.",
+   "link": "https://www.fool.com/investing/2026/11/29/bear-market-fears-are-back-heres-how-im-preparing-for-the-next-downturn/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 1.5,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
+   "link": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.2,
+   "tickers": [
+    "SPY",
+    "^TNX"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "impact": 1.7,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Warren Buffett's \"Unwavering Conclusion\" Is 4 Words Long. It's His Answer to Stock Market Scares.",
+   "link": "https://www.fool.com/investing/2026/11/29/warren-buffetts-unwavering-conclusion-is-4-words-l/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.3,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
+   "seen_et": "Nov 29 06:42 AM ET",
    "consumer": false
   },
   {
-   "title": "Target Stock Has Gained 92% Over the Past Year. Here's Why It Could Keep Climbing.",
-   "link": "https://www.nasdaq.com/articles/target-stock-has-gained-92-over-past-year-heres-why-it-could-keep-climbing",
-   "source": "Nasdaq Markets",
-   "impact": 2.9,
+   "title": "Street Calls of the Week",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103003037.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 1.5,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth This Much if He's Right.",
+   "link": "https://www.fool.com/investing/2026/11/29/dan-ives-says-spacex-could-become-the-biggest-ai-hyperscaler-a-10000-investment-could-be-worth-this-much-if-hes-right/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.2,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "The Stock Market Is Doing Something for Only the 2nd Time in 145 Years, and History Says It's Clear What Happens Next",
+   "link": "https://www.fool.com/investing/2026/11/29/stock-market-2nd-time-145-years-what-happens-next/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.6,
    "tickers": [
-    "TGT"
+    "SPY"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
+   "seen_et": "Nov 29 06:42 AM ET",
    "consumer": false
   },
   {
-   "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-   "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
-   "source": "CNBC Top News",
-   "impact": 4.0,
+   "title": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk",
+   "link": "https://www.tikr.com/blog/amazons-anthropic-gains-topped-its-operating-income-the-dec-15-unlock-puts-them-at-risk?ref=yahoofinance&tlnk=yf-261129-f4p3r35h&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.0,
+   "tickers": [
+    "AMZN"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": true
+  },
+  {
+   "title": "Shots Fired: Musk Calls Hyperscalers “an Arena of Slowpokes.” SpaceX’s Texas Site Went From Dirt to Buildings in 83 Days",
+   "link": "https://www.tikr.com/blog/shots-fired-musk-calls-hyperscalers-an-arena-of-slowpokes-spacexs-texas-site-went-from-dirt-to-buildings-in-83-days?ref=yahoofinance&tlnk=yf-261129-248wwmq2&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.9,
    "tickers": [
     "TSLA"
    ],
    "sentiment_label": "bearish",
-   "seen_et": "Nov 28 09:55 PM ET",
+   "seen_et": "Nov 29 06:42 AM ET",
    "consumer": false
   },
   {
-   "title": "Prediction: Where Silver Will Be Trading in 2030, and the Math Behind It",
-   "link": "https://www.nasdaq.com/articles/prediction-where-silver-will-be-trading-2030-and-math-behind-it",
-   "source": "Nasdaq Markets",
+   "title": "Prediction: This Will Be Nvidia’s Stock Price by the End of 2028",
+   "link": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-nvidias-stock-price-by-the-end-of-2028/?.tsrc=rss",
+   "source": "Yahoo Finance",
    "impact": 1.9,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Chipotle Is Growing Revenue 4 Times Faster Than Lululemon. But Which Stock Is the Better Buy for 2027?",
-   "link": "https://www.nasdaq.com/articles/chipotle-growing-revenue-4-times-faster-lululemon-which-stock-better-buy-2027",
-   "source": "Nasdaq Markets",
-   "impact": 2.8,
    "tickers": [
-    "LULU"
+    "NVDA"
    ],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 06:42 AM ET",
    "consumer": false
   },
   {
-   "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNzlYSTNfZEs2ZWJBZGZwZTN3ZkhBek1ZUUExV29yTUdLam9ZLUxianVzLS1nMWMydUZqVkQ5bXhSWjM0WHdibUpXeWdLREhjektITTViTVFSNW9WOTZkMXROakFfTmpYTTVRS1RYd0xjT0t4VXJXN3dzOUFRbFh5MGhrcFRVYlNmbm1qNkowbS03R3pHN1ZReEk0Sk1MS01nZm83MGVPVEhvUHBPMXR6aC01Mlk0dVA0Y2hzYkRMcEpMQlphMENEOW1aWEZKS2hwVDJpWlFlUVBiUFNRTXppOXNXck92dHJSczlYeEtvZG9uR09OZHFCUEdYZjV1NE9lT19xelRaQV9ZYkVhX2ctUHJRbEdNSWZmMlBtclhn?oc=5",
-   "source": "The Globe and Mail",
+   "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+   "source": "AP News",
    "impact": 2.2,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": true
   },
   {
-   "title": "How Much Cash Does USA Rare Earth Have Left, and How Long Will It Last?",
-   "link": "https://www.nasdaq.com/articles/how-much-cash-does-usa-rare-earth-have-left-and-how-long-will-it-last",
-   "source": "Nasdaq Markets",
-   "impact": 1.4,
+   "title": "Here’s what Link covered Nov. 22-28",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44ZWFOV01fTVlsWi03QTFWTlFCLWRISjlrTmZxT0ZYZGpXR1BOdWpDbEI1Nkd5U2pTbkVOempzRDR5cjRfTzdWSDlNRnQyN0p2dUpKeUl5VktiZnV0M0FiZ1gwTGRNc0xNVHozS1dwZU0zbU1wVXc?oc=5",
+   "source": "USPS",
+   "impact": 1.5,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": true
   },
   {
-   "title": "Christmas Shipping Deadlines 2026: When To Mail Gifts From Virginia",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRndOdDJZcms3c1BVNkZjMVNRQWh0S01maFNITzNIejViNG5xbWE5TXBPcEV5MnJFd2VyRElERzRuU0FkZWowYzVWZGFyUGhYMENxTVpMZlQ0eHpaRnNZcHNjSFEzb2ZZNkM4c1hNWElJeE9STjBhX21UVjgtbUszN2lBaW9YRnJjSTVWRmlTcjBvZUR6UEdWcWNGSdIBtwFBVV95cUxQaTFDci1sU19oWlhGZDdaNHJicUZRalhydWNBMW5GZDJQZ01rRmJpSVowT1NIZU95NjhVbkRvRDY5QmdCS0FXZ0c4R3Rmd0p0NlpyR1BRcnd3T3JnVTAyQkN0X3poWWg3eDE0YWhfSmRBb212QW5lOU84Ul8tY01mbHRMNUthMnIwYmI1T05Ea2k0VzdReHh2bEdPYXl5cFd3bllyRFNiV09tdXVmdFVKN3FGcjgta2M?oc=5",
-   "source": "Patch",
+   "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
+   "link": "https://www.fool.com/investing/2026/11/29/amazon-stock-is-up-6-in-november-while-the-nasdaq-is-down-5-history-says-what-followed-the-other-7-times/?.tsrc=rss",
+   "source": "Yahoo Finance",
    "impact": 3.1,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
-   "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
-   "source": "CNBC Top News",
-   "impact": 2.9,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmQ4UmVJampWWTVTbVRZUXdmOWV3NTJjUmtEandlYjJHMmxUNjVHekdQTzNtR3ktdUZ1WHNtQWV6a1I5ZkkyT0didzczVlhhZHcydnc0V0xjdnRBRzVPMk1RQ0E1bzkyYUItSENJVl8wWlRkYXNWajlsbE1LRmJuTlQtRjhSZTNUemxBSHg0M3FuaDlqdV9ENzQ5Yw?oc=5",
-   "source": "AP News",
-   "impact": 1.9,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
-   "link": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
-   "source": "CNBC Top News",
-   "impact": 3.6,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 09:55 PM ET",
-   "consumer": false
-  }
- ],
- "high_impact": [
-  {
-   "title": "Trump Just Proposed Another Round of Tariffs. Why the Timing Couldn't Be Worse for Wall Street.",
-   "link": "https://www.nasdaq.com/articles/trump-just-proposed-another-round-tariffs-why-timing-couldnt-be-worse-wall-street",
-   "impact": 7.9,
    "tickers": [
-    "SPY",
-    "TGT",
-    "^TNX"
-   ]
+    "AMZN",
+    "QQQ"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 06:42 AM ET",
+   "consumer": true
   }
  ],
+ "high_impact": [],
  "watchlist": [
   {
    "ticker": "SPY",
-   "pct": null,
+   "pct": 2.04,
    "mentions": 13,
-   "sentiment": -0.25,
+   "sentiment": -0.08,
    "why": {
     "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "link": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
@@ -620,8 +611,8 @@
   {
    "ticker": "^TNX",
    "pct": 1.77,
-   "mentions": 11,
-   "sentiment": -0.1,
+   "mentions": 10,
+   "sentiment": 0.05,
    "why": {
     "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "link": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
@@ -633,65 +624,91 @@
   {
    "ticker": "NVDA",
    "pct": null,
-   "mentions": 15,
-   "sentiment": -0.02,
+   "mentions": 16,
+   "sentiment": 0.19,
    "why": {
-    "title": "“Demand Is Higher Than Supply”: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?",
-    "link": "https://www.tikr.com/blog/demand-is-higher-than-supply-amd-just-dropped-24-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-wg7m2ww6&.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 5.0,
-    "sentiment_label": "bearish"
-   }
-  },
-  {
-   "ticker": "FDX",
-   "pct": null,
-   "mentions": 6,
-   "sentiment": 0.23,
-   "why": {
-    "title": "Holiday shipping deadlines for 2026: USPS, FedEx and UPS dates",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmJ0MjI2QmQ2SFFKa1BOek9KNDQwdG9JU2NLc05QbWNhbWJ6VUl2QmJnYlViSzhYVHdNTld0NTNCd0N5LV9LOEJLU2ZwNFJveEUxVUpFdmJzLURqQ0dfQUU1Smd1Z09pRTBtSXRpeUVzbVZoRU5KUXRta1ktZmVrRndLWTgwVkVNSXVoWHBURlhvNnZoZlFYSU1NaWFaTEZycExpSTJscE9VdEREVG5lVF9TNmE5R0NWazFz?oc=5",
-    "source": "13newsnow.com",
-    "impact": 5.9,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "ticker": "UPS",
-   "pct": null,
-   "mentions": 6,
-   "sentiment": 0.23,
-   "why": {
-    "title": "Holiday shipping deadlines for 2026: USPS, FedEx and UPS dates",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmJ0MjI2QmQ2SFFKa1BOek9KNDQwdG9JU2NLc05QbWNhbWJ6VUl2QmJnYlViSzhYVHdNTld0NTNCd0N5LV9LOEJLU2ZwNFJveEUxVUpFdmJzLURqQ0dfQUU1Smd1Z09pRTBtSXRpeUVzbVZoRU5KUXRta1ktZmVrRndLWTgwVkVNSXVoWHBURlhvNnZoZlFYSU1NaWFaTEZycExpSTJscE9VdEREVG5lVF9TNmE5R0NWazFz?oc=5",
-    "source": "13newsnow.com",
-    "impact": 5.9,
+    "title": "Stock Market Surges As Jensen Huang Returns As Nvidia CEO; Abercrombie Leads Retail Winners: Weekly Review",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR1paM09sdFN0alJpel9EbFF1RDBKY0VKRGJtWWlnMTNob3g4VjVYMHJLNHN3Z0J6QkVFWmdBaktfTnFEMFprZElJRHpTamtwbmUxYzIxTzNMNkh3c1pQQXBTbE9CT0otSldXNG9DMXhLX2tIUnJiY3JmV2JjRUZJTVlFNlJqaVgwc25BWEtLZ2hsUE9TMFBTc2t0bUxGSTBpT2loT0N1Z2l1MXhJb3FBVzg2YmV3NjBWLXlsN2taZUJralFRNEFnZUpxQ0JWMVB2cXc?oc=5",
+    "source": "Investor's Business Daily",
+    "impact": 2.7,
     "sentiment_label": "bullish"
    }
   },
   {
    "ticker": "GOOGL",
    "pct": null,
-   "mentions": 5,
-   "sentiment": 0.51,
+   "mentions": 8,
+   "sentiment": 0.62,
    "why": {
     "title": "USPS sets holiday shipping deadlines ahead of peak volume surge",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdW5kQkM0TVppV1E0cTEwV3NHYWdsSkpTNHMwd1h4Tkw0Q2ptaVVTUHpLUFRDVGVNU3g5MUZwellJbS1ndHZaRjJIVDZ2VGFBQlBrNUZCMW5wVzkxRVFQaUFGY25GWlU0LVM4WmhBdzBVTlBYOVRDOVlHWGhsdmM3M0dmOUpDZG1XTVl1Qi03SVlPT1hhRDR2N1h0U29IZGF6NjRqaEt5N0JtelJLRXpsN2RFUThZVnQzR0ZpV1pTTEhqUHVvU1RtWlBRVUNSNlBB0gHQAUFVX3lxTE91bmRCQzRNWmlXUTRxMTBXc0dhZ2xKSlM0czB3WHhOTDRDam1pVVNQektQVENUZU1TeDkxRnB6WUltLWd0dlpGMkhUNnZUYUFCUGs1RkIxbnBXOTFFUVBpQUZjbkZaVTQtUzhaaEF3MFVOUFg5VEM5WUdYaGx2YzczR2Y5SkNkbVdNWXVCLTdJWU9PWGFENHY3WHRTb0hkYXo2NGpoS3k3Qm16UktFemw3ZEVROFlWdDNHRmlXWlNMSGpQdW9TVG1aUFFVQ1I2UEE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEZlWmFiNGFtOGFxSkhRcWpIdWRMUVo0UHdRcklKRk80aEVTc3ZsRWJUanBfSDhOQVB0WjhwbG1JUFM5dzdTSl9wY25va0lrZHhfMmpBZzIzS2tHakRpU0tSNmNrS3ZJWXdLUGtPeDNCRG1wSDB2a29pdjJ2UHhZbEM3QVFvSzdfM05JemRtc2s1QUc4RFQ2M2FxV3J3dnBwa0ZNWWVhdl9EZHhLd2lDcUlBUjIxRDBEd1h2ctIB0AFBVV95cUxPdW5kQkM0TVppV1E0cTEwV3NHYWdsSkpTNHMwd1h4Tkw0Q2ptaVVTUHpLUFRDVGVNU3g5MUZwellJbS1ndHZaRjJIVDZ2VGFBQlBrNUZCMW5wVzkxRVFQaUFGY25GWlU0LVM4WmhBdzBVTlBYOVRDOVlHWGhsdmM3M0dmOUpDZG1XTVl1Qi03SVlPT1hhRDR2N1h0U29IZGF6NjRqaEt5N0JtelJLRXpsN2RFUThZVnQzR0ZpV1pTTEhqUHVvU1RtWlBRVUNSNlBB?oc=5",
     "source": "WHIO TV",
-    "impact": 4.8,
+    "impact": 4.6,
     "sentiment_label": "bullish"
    }
   },
   {
-   "ticker": "AAPL",
+   "ticker": "FDX",
    "pct": null,
    "mentions": 5,
-   "sentiment": -0.0,
+   "sentiment": 0.37,
    "why": {
-    "title": "Apple’s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-    "link": "https://247wallst.com/investing/2026/11/28/apples-coo-has-now-filed-to-sell-39-million-of-stock-in-3-days/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 4.4,
+    "title": "When to ship gifts in 2026: USPS, UPS, and FedEx holiday shipping deadlines",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWkZ6WFEzcVJCS3RWYk1teFF0eS1EMk9OX3dSTjhFYkh2R1JWNDZjWXo3QUNKRWt4RHVkb2ZkYTZaYXdnU3Q5bmZPR1J6dDJNWWs2X3dqZDlETHpBRXB4TGJZUnV3VkpyRWJYaW1JQjB5dTR0SHhjSmJfN2Q0ekxjenpPMHFRbi0xSUhwdXhobw?oc=5",
+    "source": "LINK nky",
+    "impact": 6.7,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "UPS",
+   "pct": null,
+   "mentions": 5,
+   "sentiment": 0.37,
+   "why": {
+    "title": "When to ship gifts in 2026: USPS, UPS, and FedEx holiday shipping deadlines",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWkZ6WFEzcVJCS3RWYk1teFF0eS1EMk9OX3dSTjhFYkh2R1JWNDZjWXo3QUNKRWt4RHVkb2ZkYTZaYXdnU3Q5bmZPR1J6dDJNWWs2X3dqZDlETHpBRXB4TGJZUnV3VkpyRWJYaW1JQjB5dTR0SHhjSmJfN2Q0ekxjenpPMHFRbi0xSUhwdXhobw?oc=5",
+    "source": "LINK nky",
+    "impact": 6.7,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "AMZN",
+   "pct": null,
+   "mentions": 10,
+   "sentiment": 0.53,
+   "why": {
+    "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+    "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+    "source": "CNBC Top News",
+    "impact": 4.6,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "MSFT",
+   "pct": null,
+   "mentions": 5,
+   "sentiment": 0.27,
+   "why": {
+    "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+    "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+    "source": "CNBC Top News",
+    "impact": 4.6,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "WMT",
+   "pct": null,
+   "mentions": 6,
+   "sentiment": 0.23,
+   "why": {
+    "title": "Black Friday Lifts Wall Street's Retail Stars: Amazon, Walmart, Costco Shares Climb On Spending Surge",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3hFZVIwMDY2emNTZEFvcTNpRjg5Z2kxQzA3ZDFqbVI0WEtFZHFSX2pXZ29UelZfeUJsZmVFc1pTZW5hQzFpdzRDZlRueEo0aDVUZEZNZHJWQUp5NWY3dXU0dGprd2xKelhLM3piejdwUV9xTDNJRnR5MGd6ZnFBbnZYN3RWcEpQVk9RcUFIOEV3QW0yeEkzQ0RERWdkdi05T3N3WlQyVzE4NlkxMnJNY3FBNXN2dy1Wamlybk03ZU1CdXFTa3NVRXpHM0p4elVwMVM2SG50LUTSAeABQVVfeXFMUHc5Mm80cEhsamU5ODFIOW9EYnhlbU80VUluMG5wVzRlSVdleWZRMjN6M3BYclRBYTZ2clFNVy1IZmRZNmdlVzh3anRZa2MtQUplQTV4V1did3B0TW5LNDhFNV92d3UteGdLR25DWnhGLUN5bElrbDE4aUEwZk4xbjNDb0RTXzY3Q3JCdGlYeVZBOGx3N21OQmdDMkE5NG5vdWZzTlpuS3FXbTlYX3J6bUhKQVVULW1SNWxNQjVBZHpqZ0ZmVUh0OUNVT3lOYV8ydDROei03czdkNGtrR0lTVzQ?oc=5",
+    "source": "NDTV Profit",
+    "impact": 3.8,
     "sentiment_label": "bullish"
    }
   },
@@ -699,7 +716,7 @@
    "ticker": "DIA",
    "pct": 1.5,
    "mentions": 5,
-   "sentiment": 0.45,
+   "sentiment": 0.25,
    "why": {
     "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
     "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
@@ -709,101 +726,75 @@
    }
   },
   {
-   "ticker": "AMZN",
-   "pct": null,
-   "mentions": 5,
-   "sentiment": 0.64,
-   "why": {
-    "title": "Black Friday Lifts Wall Street's Retail Stars: Amazon, Walmart, Costco Shares Climb On Spending Surge",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3hFZVIwMDY2emNTZEFvcTNpRjg5Z2kxQzA3ZDFqbVI0WEtFZHFSX2pXZ29UelZfeUJsZmVFc1pTZW5hQzFpdzRDZlRueEo0aDVUZEZNZHJWQUp5NWY3dXU0dGprd2xKelhLM3piejdwUV9xTDNJRnR5MGd6ZnFBbnZYN3RWcEpQVk9RcUFIOEV3QW0yeEkzQ0RERWdkdi05T3N3WlQyVzE4NlkxMnJNY3FBNXN2dy1Wamlybk03ZU1CdXFTa3NVRXpHM0p4elVwMVM2SG50LUTSAeABQVVfeXFMUHc5Mm80cEhsamU5ODFIOW9EYnhlbU80VUluMG5wVzRlSVdleWZRMjN6M3BYclRBYTZ2clFNVy1IZmRZNmdlVzh3anRZa2MtQUplQTV4V1did3B0TW5LNDhFNV92d3UteGdLR25DWnhGLUN5bElrbDE4aUEwZk4xbjNDb0RTXzY3Q3JCdGlYeVZBOGx3N21OQmdDMkE5NG5vdWZzTlpuS3FXbTlYX3J6bUhKQVVULW1SNWxNQjVBZHpqZ0ZmVUh0OUNVT3lOYV8ydDROei03czdkNGtrR0lTVzQ?oc=5",
-    "source": "NDTV Profit",
-    "impact": 4.5,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
    "ticker": "TSLA",
    "pct": null,
-   "mentions": 5,
-   "sentiment": 0.47,
+   "mentions": 4,
+   "sentiment": -0.23,
    "why": {
-    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-    "link": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+    "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+    "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
     "source": "CNBC Top News",
-    "impact": 3.8,
+    "impact": 3.6,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "ticker": "CL=F",
+   "pct": -0.92,
+   "mentions": 3,
+   "sentiment": 0.12,
+   "why": {
+    "title": "Spike in oil prices partly reverses rupee rally, forward premiums surge",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVVHMmNCU2duUTNWNkVyNzMzUmhKMWxJZExIQVJwc1hhcDlMNS1KUzYxMnFjc3dGeTViMGg1YmhJUGhjR3REQjRqbks5cTMzMmVpaWtyWHhCOHo0YVg5ZHNfYkJ1NmgtMWxZRU1ib0pUejloVVExcmxqeGJXZ1NQNTJ4YTc5WWEzN3BOaFpnNVIxTk1Gc1ZLbE1PNjQ4c2dmS2Yw?oc=5",
+    "source": "Reuters",
+    "impact": 4.8,
     "sentiment_label": "bullish"
    }
   },
   {
-   "ticker": "MSFT",
+   "ticker": "XLE",
+   "pct": 1.66,
+   "mentions": 3,
+   "sentiment": 0.12,
+   "why": {
+    "title": "Spike in oil prices partly reverses rupee rally, forward premiums surge",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVVHMmNCU2duUTNWNkVyNzMzUmhKMWxJZExIQVJwc1hhcDlMNS1KUzYxMnFjc3dGeTViMGg1YmhJUGhjR3REQjRqbks5cTMzMmVpaWtyWHhCOHo0YVg5ZHNfYkJ1NmgtMWxZRU1ib0pUejloVVExcmxqeGJXZ1NQNTJ4YTc5WWEzN3BOaFpnNVIxTk1Gc1ZLbE1PNjQ4c2dmS2Yw?oc=5",
+    "source": "Reuters",
+    "impact": 4.8,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "TGT",
    "pct": null,
    "mentions": 4,
-   "sentiment": -0.01,
+   "sentiment": 0.56,
    "why": {
-    "title": "OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers",
-    "link": "https://247wallst.com/investing/2026/11/28/openai-countersues-apple-accusing-it-of-coercing-and-threatening-suppliers/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 4.2,
-    "sentiment_label": "bearish"
-   }
-  },
-  {
-   "ticker": "WMT",
-   "pct": null,
-   "mentions": 5,
-   "sentiment": 0.31,
-   "why": {
-    "title": "Black Friday Lifts Wall Street's Retail Stars: Amazon, Walmart, Costco Shares Climb On Spending Surge",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3hFZVIwMDY2emNTZEFvcTNpRjg5Z2kxQzA3ZDFqbVI0WEtFZHFSX2pXZ29UelZfeUJsZmVFc1pTZW5hQzFpdzRDZlRueEo0aDVUZEZNZHJWQUp5NWY3dXU0dGprd2xKelhLM3piejdwUV9xTDNJRnR5MGd6ZnFBbnZYN3RWcEpQVk9RcUFIOEV3QW0yeEkzQ0RERWdkdi05T3N3WlQyVzE4NlkxMnJNY3FBNXN2dy1Wamlybk03ZU1CdXFTa3NVRXpHM0p4elVwMVM2SG50LUTSAeABQVVfeXFMUHc5Mm80cEhsamU5ODFIOW9EYnhlbU80VUluMG5wVzRlSVdleWZRMjN6M3BYclRBYTZ2clFNVy1IZmRZNmdlVzh3anRZa2MtQUplQTV4V1did3B0TW5LNDhFNV92d3UteGdLR25DWnhGLUN5bElrbDE4aUEwZk4xbjNDb0RTXzY3Q3JCdGlYeVZBOGx3N21OQmdDMkE5NG5vdWZzTlpuS3FXbTlYX3J6bUhKQVVULW1SNWxNQjVBZHpqZ0ZmVUh0OUNVT3lOYV8ydDROei03czdkNGtrR0lTVzQ?oc=5",
-    "source": "NDTV Profit",
-    "impact": 4.5,
+    "title": "USPS sets holiday shipping deadlines ahead of peak volume surge",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEZlWmFiNGFtOGFxSkhRcWpIdWRMUVo0UHdRcklKRk80aEVTc3ZsRWJUanBfSDhOQVB0WjhwbG1JUFM5dzdTSl9wY25va0lrZHhfMmpBZzIzS2tHakRpU0tSNmNrS3ZJWXdLUGtPeDNCRG1wSDB2a29pdjJ2UHhZbEM3QVFvSzdfM05JemRtc2s1QUc4RFQ2M2FxV3J3dnBwa0ZNWWVhdl9EZHhLd2lDcUlBUjIxRDBEd1h2ctIB0AFBVV95cUxPdW5kQkM0TVppV1E0cTEwV3NHYWdsSkpTNHMwd1h4Tkw0Q2ptaVVTUHpLUFRDVGVNU3g5MUZwellJbS1ndHZaRjJIVDZ2VGFBQlBrNUZCMW5wVzkxRVFQaUFGY25GWlU0LVM4WmhBdzBVTlBYOVRDOVlHWGhsdmM3M0dmOUpDZG1XTVl1Qi03SVlPT1hhRDR2N1h0U29IZGF6NjRqaEt5N0JtelJLRXpsN2RFUThZVnQzR0ZpV1pTTEhqUHVvU1RtWlBRVUNSNlBB?oc=5",
+    "source": "WHIO TV",
+    "impact": 4.6,
     "sentiment_label": "bullish"
    }
   },
   {
-   "ticker": "GC=F",
-   "pct": 4.08,
-   "mentions": 3,
-   "sentiment": 0.0,
+   "ticker": "QQQ",
+   "pct": 2.63,
+   "mentions": 4,
+   "sentiment": -0.09,
    "why": {
-    "title": "Gold drifts lower as Fed rate-hike fears loom",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczNWcXJNQVFwUEZ5UjlTc1o0ZFE5NVFYZzA2eTJURHRsMmRMRmc1LTZ1TWszbFYyN05QRHRiQ1VIb1ZxUE9pTUs5WDVya1M0WFJEQ3lCN3J0T3h4bndfa1NyZFB4VFFaby1NWVdRRlFZeGlKdDNnYkRZN0c0eFZQY3VSWS11NW9SbUdndElMZk9oNk1kd0haVWh0Rl9VcTA1MDg1REE1cHZXWk14Umc?oc=5",
-    "source": "Reuters",
-    "impact": 4.1,
-    "sentiment_label": "bearish"
-   }
-  },
-  {
-   "ticker": "INTC",
-   "pct": null,
-   "mentions": 2,
-   "sentiment": 0.18,
-   "why": {
-    "title": "“Demand Is Higher Than Supply”: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?",
-    "link": "https://www.tikr.com/blog/demand-is-higher-than-supply-amd-just-dropped-24-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-wg7m2ww6&.tsrc=rss",
+    "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
+    "link": "https://www.fool.com/investing/2026/11/29/amazon-stock-is-up-6-in-november-while-the-nasdaq-is-down-5-history-says-what-followed-the-other-7-times/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 5.0,
-    "sentiment_label": "bearish"
-   }
-  },
-  {
-   "ticker": "AMD",
-   "pct": null,
-   "mentions": 2,
-   "sentiment": -0.16,
-   "why": {
-    "title": "“Demand Is Higher Than Supply”: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?",
-    "link": "https://www.tikr.com/blog/demand-is-higher-than-supply-amd-just-dropped-24-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-wg7m2ww6&.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 5.0,
-    "sentiment_label": "bearish"
+    "impact": 3.1,
+    "sentiment_label": "bullish"
    }
   }
  ],
  "movers": {
   "mode": "last session (market not in pre-market)",
   "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
-  "fetched_et": "Nov 28 09:54 PM ET",
+  "fetched_et": "Nov 29 06:42 AM ET",
   "gappers": [
    {
     "symbol": "SNDK",
@@ -1140,47 +1131,199 @@
   ]
  },
  "economic_calendar": {
-  "source": "RULE-BASED FALLBACK (approximate; live calendar unavailable)",
-  "fallback": true,
-  "fetched_et": "Nov 28 09:55 PM ET",
+  "source": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)",
+  "fallback": false,
+  "fetched_et": "Nov 29 06:42 AM ET",
   "events": [
    {
+    "when_et": "Nov 30 09:45 AM ET",
+    "date": "2026-11-30",
+    "event": "Chicago PMI",
+    "importance": "low",
+    "forecast": "54.2",
+    "previous": "55.3"
+   },
+   {
+    "when_et": "Dec 01 09:45 AM ET",
+    "date": "2026-12-01",
+    "event": "Final Manufacturing PMI",
+    "importance": "low",
+    "forecast": "54.5",
+    "previous": "54.5"
+   },
+   {
+    "when_et": "Dec 01 10:00 AM ET",
+    "date": "2026-12-01",
+    "event": "ISM Manufacturing PMI",
+    "importance": "medium",
+    "forecast": "55.2",
+    "previous": "55.5"
+   },
+   {
+    "when_et": "Dec 01 10:00 AM ET",
+    "date": "2026-12-01",
+    "event": "JOLTS Job Openings",
+    "importance": "medium",
+    "forecast": "7.49M",
+    "previous": "7.52M"
+   },
+   {
+    "when_et": "Dec 01 10:00 AM ET",
+    "date": "2026-12-01",
+    "event": "Construction Spending m/m",
+    "importance": "low",
+    "forecast": "0.8%",
+    "previous": "-1.9%"
+   },
+   {
+    "when_et": "Dec 01 10:00 AM ET",
+    "date": "2026-12-01",
+    "event": "FOMC Member Bowman Speaks",
+    "importance": "low",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "when_et": "Dec 01 10:00 AM ET",
+    "date": "2026-12-01",
+    "event": "ISM Manufacturing Prices",
+    "importance": "low",
+    "forecast": "71.1",
+    "previous": "75.2"
+   },
+   {
+    "when_et": "Dec 01 10:10 AM ET",
+    "date": "2026-12-01",
+    "event": "RCM/TIPP Economic Optimism",
+    "importance": "low",
+    "forecast": "49.3",
+    "previous": "48.5"
+   },
+   {
+    "when_et": "Dec 01 10:15 AM ET",
+    "date": "2026-12-01",
+    "event": "Omdia Total Vehicle Sales",
+    "importance": "low",
+    "forecast": "15.7M",
+    "previous": "15.5M"
+   },
+   {
+    "when_et": "Dec 01 04:30 PM ET",
+    "date": "2026-12-01",
+    "event": "API Weekly Statistical Bulletin",
+    "importance": "low",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "when_et": "Dec 02 08:15 AM ET",
     "date": "2026-12-02",
-    "event": "EIA crude oil inventories, 10:30am ET",
-    "importance": "medium",
-    "when_et": "2026-12-02",
-    "forecast": "",
-    "previous": ""
+    "event": "ADP Non-Farm Employment Change",
+    "importance": "low",
+    "forecast": "80K",
+    "previous": "86K"
    },
    {
+    "when_et": "Dec 02 10:30 AM ET",
+    "date": "2026-12-02",
+    "event": "Crude Oil Inventories",
+    "importance": "low",
+    "forecast": "",
+    "previous": "1.1M"
+   },
+   {
+    "when_et": "Dec 03 05:30 AM ET",
     "date": "2026-12-03",
-    "event": "Weekly initial jobless claims, 8:30am ET",
+    "event": "Challenger Job Cuts y/y",
+    "importance": "low",
+    "forecast": "",
+    "previous": "-71.3%"
+   },
+   {
+    "when_et": "Dec 03 08:30 AM ET",
+    "date": "2026-12-03",
+    "event": "Unemployment Claims",
+    "importance": "low",
+    "forecast": "188K",
+    "previous": "189K"
+   },
+   {
+    "when_et": "Dec 03 09:45 AM ET",
+    "date": "2026-12-03",
+    "event": "Final Services PMI",
+    "importance": "low",
+    "forecast": "54.7",
+    "previous": "54.7"
+   },
+   {
+    "when_et": "Dec 03 10:00 AM ET",
+    "date": "2026-12-03",
+    "event": "ISM Services PMI",
     "importance": "medium",
-    "when_et": "2026-12-03",
-    "forecast": "",
-    "previous": ""
+    "forecast": "54.6",
+    "previous": "54.5"
    },
    {
+    "when_et": "Dec 03 10:00 AM ET",
+    "date": "2026-12-03",
+    "event": "Factory Orders m/m",
+    "importance": "low",
+    "forecast": "0.4%",
+    "previous": "1.8%"
+   },
+   {
+    "when_et": "Dec 03 10:30 AM ET",
+    "date": "2026-12-03",
+    "event": "Natural Gas Storage",
+    "importance": "low",
+    "forecast": "",
+    "previous": "-24B"
+   },
+   {
+    "when_et": "Dec 04 08:30 AM ET",
     "date": "2026-12-04",
-    "event": "Monthly jobs report (NFP) – typical first-Friday release, 8:30am ET",
+    "event": "Average Hourly Earnings m/m",
     "importance": "high",
-    "when_et": "2026-12-04",
-    "forecast": "",
-    "previous": ""
+    "forecast": "0.3%",
+    "previous": "0.4%"
    },
    {
-    "date": "2026-12-09",
-    "event": "FOMC decision (meeting 2026-12-08–2026-12-09), 2:00pm ET + Powell presser",
+    "when_et": "Dec 04 08:30 AM ET",
+    "date": "2026-12-04",
+    "event": "Non-Farm Employment Change",
     "importance": "high",
-    "when_et": "2026-12-09",
+    "forecast": "92K",
+    "previous": "165K"
+   },
+   {
+    "when_et": "Dec 04 08:30 AM ET",
+    "date": "2026-12-04",
+    "event": "Unemployment Rate",
+    "importance": "high",
+    "forecast": "4.1%",
+    "previous": "4.1%"
+   },
+   {
+    "when_et": "Dec 04 10:00 AM ET",
+    "date": "2026-12-04",
+    "event": "Prelim UoM Consumer Sentiment",
+    "importance": "medium",
+    "forecast": "53.1",
+    "previous": "51.0"
+   },
+   {
+    "when_et": "Dec 04 10:00 AM ET",
+    "date": "2026-12-04",
+    "event": "Prelim UoM Inflation Expectations",
+    "importance": "medium",
     "forecast": "",
-    "previous": ""
+    "previous": "4.3%"
    }
   ]
  },
  "earnings": {
   "source": "Nasdaq earnings calendar API (api.nasdaq.com), filtered to S&P 500 + watchlist",
-  "fetched_et": "Nov 28 09:55 PM ET",
+  "fetched_et": "Nov 29 06:42 AM ET",
   "events": [
    {
     "date": "2026-12-01",
@@ -1286,12 +1429,12 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Nov 28 09:55 PM ET",
+  "generated_et": "Nov 29 06:42 AM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3822,
-    "n_directional": 3263,
+    "n_scored": 3807,
+    "n_directional": 3249,
     "hit_rate": 50.0,
     "ci95": 1.7,
     "corr": -0.016,
@@ -1299,10 +1442,10 @@
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3644,
-    "n_directional": 3144,
+    "n_scored": 3629,
+    "n_directional": 3130,
     "hit_rate": 50.8,
-    "ci95": 1.7,
+    "ci95": 1.8,
     "corr": -0.009,
     "status": "NO EDGE (≈ coin flip)"
    }
@@ -1385,109 +1528,109 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 09:54 PM ET",
-   "newest_et": "Nov 28 06:25 PM ET",
-   "newest": "2026-11-28T23:25:57+00:00"
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "newest_et": "Nov 29 06:33 AM ET",
+   "newest": "2026-11-29T11:33:53+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 09:54 PM ET",
+   "fetched_et": "Nov 29 06:42 AM ET",
    "newest_et": "Nov 28 01:00 AM ET",
    "newest": "2026-11-28T06:00:01+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 09:54 PM ET",
+   "fetched_et": "Nov 29 06:42 AM ET",
    "newest_et": "Nov 27 05:00 PM ET",
    "newest": "2026-11-27T22:00:57+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Nov 28 09:54 PM ET",
+   "fetched_et": "Nov 29 06:42 AM ET",
    "newest_et": "Nov 28 05:30 PM ET",
    "newest": "2026-11-28T22:30:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 09:54 PM ET",
+   "fetched_et": "Nov 29 06:42 AM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
-   "count": 15,
-   "fetched_et": "Nov 28 09:54 PM ET",
-   "newest_et": "Nov 28 09:26 PM ET",
-   "newest": "2026-11-29T02:26:02+00:00"
+   "count": 19,
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "newest_et": "Nov 29 06:25 AM ET",
+   "newest": "2026-11-29T11:25:02+00:00"
   },
   "BBC Business": {
    "ok": true,
-   "count": 53,
-   "fetched_et": "Nov 28 09:54 PM ET",
-   "newest_et": "Nov 28 10:05 AM ET",
-   "newest": "2026-11-28T15:05:00+00:00"
+   "count": 54,
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "newest_et": "Nov 29 05:42 AM ET",
+   "newest": "2026-11-29T10:42:17+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Nov 28 09:54 PM ET",
-   "newest_et": "Nov 28 11:46 AM ET",
-   "newest": "2026-11-28T16:46:13+00:00"
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "newest_et": "Nov 28 06:27 PM ET",
+   "newest": "2026-11-28T23:27:00+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Nov 28 09:54 PM ET",
-   "newest_et": "Nov 28 08:41 PM ET",
-   "newest": "2026-11-29T01:41:00+00:00"
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "newest_et": "Nov 29 05:03 AM ET",
+   "newest": "2026-11-29T10:03:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 32,
-   "fetched_et": "Nov 28 09:54 PM ET",
-   "newest_et": "Nov 28 05:45 PM ET",
-   "newest": "2026-11-28T22:45:48+00:00"
+   "count": 34,
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "newest_et": "Nov 29 06:08 AM ET",
+   "newest": "2026-11-29T11:08:24+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
-   "count": 58,
-   "fetched_et": "Nov 28 09:54 PM ET",
+   "count": 51,
+   "fetched_et": "Nov 29 06:42 AM ET",
    "newest_et": "Nov 28 06:13 PM ET",
    "newest": "2026-11-28T23:13:53+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Nov 28 09:54 PM ET",
+   "fetched_et": "Nov 29 06:42 AM ET",
    "newest_et": "Nov 25 03:00 PM ET",
    "newest": "2026-11-25T20:00:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": true,
    "count": 15,
-   "fetched_et": "Nov 28 09:54 PM ET",
-   "newest_et": "Nov 28 08:22 PM ET",
-   "newest": "2026-11-29T01:22:02+00:00"
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "newest_et": "Nov 29 02:25 AM ET",
+   "newest": "2026-11-29T07:25:02+00:00"
   },
   "Yahoo Finance quotes": {
    "ok": true,
-   "count": 26,
-   "fetched_et": "Nov 28 09:54 PM ET"
+   "count": 25,
+   "fetched_et": "Nov 29 06:42 AM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
    "count": 11,
-   "fetched_et": "Nov 28 09:55 PM ET"
+   "fetched_et": "Nov 29 06:42 AM ET"
   },
   "Economic calendar": {
-   "ok": false,
-   "count": 4,
-   "fetched_et": "Nov 28 09:55 PM ET",
-   "note": "RULE-BASED FALLBACK (approximate; live calendar unavailable)"
+   "ok": true,
+   "count": 23,
+   "fetched_et": "Nov 29 06:42 AM ET",
+   "note": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)"
   }
  }
 }
