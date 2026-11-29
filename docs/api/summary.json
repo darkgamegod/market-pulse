@@ -1,8 +1,8 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Nov 28 04:45 PM ET",
- "generated_at": "2026-11-28T16:45:24.143896-05:00",
+ "generated_et": "Nov 28 09:54 PM ET",
+ "generated_at": "2026-11-28T21:54:35.178543-05:00",
  "session": "closed",
  "daily_report": {
   "date": "2026-11-28",
@@ -20,7 +20,7 @@
   {
    "symbol": "NQ=F",
    "label": "Nasdaq 100 Fut",
-   "price": 26789.5,
+   "price": 26788.75,
    "pct": 2.64,
    "asof_et": "Nov 27 01:00 PM ET",
    "freshness": "closed"
@@ -106,11 +106,19 @@
    "freshness": "closed"
   },
   {
+   "symbol": "^TNX",
+   "label": "10Y Yield",
+   "price": 4.93,
+   "pct": 1.77,
+   "asof_et": "Nov 27 02:00 PM ET",
+   "freshness": "closed"
+  },
+  {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 59171.83,
-   "pct": -1.16,
-   "asof_et": "Nov 28 04:45 PM ET",
+   "price": 59302.29,
+   "pct": -0.94,
+   "asof_et": "Nov 28 09:50 PM ET",
    "freshness": "delayed"
   },
   {
@@ -369,219 +377,217 @@
  ],
  "breaking": [
   {
-   "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-   "source": "CNBC Top News",
-   "impact": 2.9,
+   "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+   "link": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.1,
    "tickers": [
-    "BTC-USD",
-    "COIN"
+    "SPY"
    ],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 04:46 PM ET",
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 28 09:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Merck: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/merck-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 1.5,
+   "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
+   "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.3,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
+   "seen_et": "Nov 28 09:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Amazon Has Never Paid a Dividend. That's Exactly Why I'd Own It for the Next Decade.",
-   "link": "https://www.nasdaq.com/articles/amazon-has-never-paid-dividend-thats-exactly-why-id-own-it-next-decade",
-   "source": "Nasdaq Markets",
-   "impact": 2.2,
-   "tickers": [
-    "AMZN"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": true
-  },
-  {
-   "title": "UFP Industries: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/ufp-industries-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 1.5,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Mid-America: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/mid-america-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 1.5,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Pinterest Buyout Rumors Heat Up: There are 7 Realistic Suitors",
-   "link": "https://www.nasdaq.com/articles/pinterest-buyout-rumors-heat-there-are-7-realistic-suitors",
-   "source": "Nasdaq Markets",
-   "impact": 2.0,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "5E Advanced: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/5e-advanced-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 3.4,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "VOO and VGT Cost Almost the Same. They Behave Very Differently.",
-   "link": "https://www.nasdaq.com/articles/voo-and-vgt-cost-almost-same-they-behave-very-differently",
-   "source": "Nasdaq Markets",
-   "impact": 2.4,
-   "tickers": [
-    "MSFT",
-    "NVDA"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "10x Genomics: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/10x-genomics-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 2.6,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Finally, Some Good News for Oklo Investors. And It's Coming From Nvidia.",
-   "link": "https://www.nasdaq.com/articles/finally-some-good-news-oklo-investors-and-its-coming-nvidia",
-   "source": "Nasdaq Markets",
-   "impact": 2.1,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Why Alta Equipment Group Stock Surged 46.4% This Week",
-   "link": "https://www.nasdaq.com/articles/why-alta-equipment-group-stock-surged-464-week",
-   "source": "Nasdaq Markets",
-   "impact": 4.4,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
-   "link": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/?.tsrc=rss",
+   "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
+   "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
    "source": "Yahoo Finance",
    "impact": 2.9,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Michigan's postgame Chick-fil-A sandwiches catch fire after Ohio State loss to cap a nightmare week",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX3RxY1YzTFVKckppSWhENWM3UGUwMHpiYzNUdUxySEdzaVd4LV9KN1lqY3FmTndyQ2I1M3J1MTQ5YkN0R2F1TDVoOU5IYlJrUk5XUThnVFBITk1aM3ItTmxTclAzVWk3WHBIa1ZaWS0yR3hRX0EzbzdtWkozSU1aVTVmei05M1NsaFJwTXM4d3J2Y3RjTmNtREVLTXdJZWhURWk0Y2JPN1JNZw?oc=5",
+   "source": "AP News",
+   "impact": 2.4,
    "tickers": [],
    "sentiment_label": "bearish",
-   "seen_et": "Nov 28 04:46 PM ET",
+   "seen_et": "Nov 28 09:55 PM ET",
    "consumer": false
   },
   {
-   "title": "1-800-FLOWERS: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/1-800-flowers-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 1.5,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Docusign vs. UiPath: Which Technology Stock Is a Better Buy for 2027?",
-   "link": "https://www.nasdaq.com/articles/docusign-vs-uipath-which-technology-stock-better-buy-2027",
-   "source": "Nasdaq Markets",
-   "impact": 2.5,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
-   "link": "https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html?.tsrc=rss",
+   "title": "Nvidia faces a troubling new threat in four countries",
+   "link": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 3.0,
+   "impact": 2.7,
    "tickers": [
     "NVDA"
    ],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 28 04:46 PM ET",
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 28 09:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Trump Just Proposed Another Round of Tariffs. Why the Timing Couldn't Be Worse for Wall Street.",
-   "link": "https://www.nasdaq.com/articles/trump-just-proposed-another-round-tariffs-why-timing-couldnt-be-worse-wall-street",
-   "source": "Nasdaq Markets",
-   "impact": 7.9,
+   "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+   "link": "https://www.fool.com/investing/2026/11/28/microns-dec-17-report-matters-less-than-its-forecast-for-the-next-quarter/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.5,
    "tickers": [
-    "SPY",
-    "TGT",
-    "^TNX"
+    "MU"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 28 04:46 PM ET",
+   "seen_et": "Nov 28 09:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Fastly vs. Monday.com: Which Technology Stock Is a Better Buy for 2027?",
-   "link": "https://www.nasdaq.com/articles/fastly-vs-mondaycom-which-technology-stock-better-buy-2027",
-   "source": "Nasdaq Markets",
-   "impact": 2.0,
+   "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
+   "link": "https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.2,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 28 04:46 PM ET",
+   "seen_et": "Nov 28 09:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Falcons release veteran backup quarterback Tua Tagovailoa after appearing in only 1 game",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYzdfX2tsUUlfMzd0MzI2cnpQY0pIcU1TV0RXSEZYMXktaTkybHZQVGhLVXd6V1N5QVVSVzFHOGJnWmJBRy1pZEhZVlhFQldLZjJMSkZDYS1UOVJuaWV0WnlOSWo0T3lLVUxKdlFoV3p1LS1RY2hIM0J5RktsLVFub0ZTeFJ5NXZFWWczZEdqZGFTQW96aWc?oc=5",
-   "source": "AP News",
-   "impact": 1.4,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Retail Stocks To Research - November 28th",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDRsVFZXdDdZaXlEUVhycHZyak9iVmJCSmItNWxpUTJTY050SmVYcm05c0dTdW9Ld1JQTnlmVWRzMUNweERCZklHSFY1YncyX2RwVWxnZlIzQjBuaHh2d19IMEU2c3lwZ1hPRXVzY1ZmVzlSbGpBZWZTMG8yWEZJOWRMRGNOVmFhZ1FQSTNxUW9qN2NIWjdDNXFqOVkyRW8?oc=5",
-   "source": "MarketBeat",
-   "impact": 1.4,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
-   "consumer": true
-  },
-  {
-   "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-   "link": "https://www.fool.com/investing/2026/11/28/prediction-this-will-be-anthropic-stock-s-price-in-1-year/?.tsrc=rss",
+   "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
+   "link": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/?.tsrc=rss",
    "source": "Yahoo Finance",
+   "impact": 2.7,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+   "source": "AP News",
+   "impact": 2.4,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+   "link": "https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.9,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Target Stock Has Gained 92% Over the Past Year. Here's Why It Could Keep Climbing.",
+   "link": "https://www.nasdaq.com/articles/target-stock-has-gained-92-over-past-year-heres-why-it-could-keep-climbing",
+   "source": "Nasdaq Markets",
+   "impact": 2.9,
+   "tickers": [
+    "TGT"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+   "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+   "source": "CNBC Top News",
+   "impact": 4.0,
+   "tickers": [
+    "TSLA"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Prediction: Where Silver Will Be Trading in 2030, and the Math Behind It",
+   "link": "https://www.nasdaq.com/articles/prediction-where-silver-will-be-trading-2030-and-math-behind-it",
+   "source": "Nasdaq Markets",
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Chipotle Is Growing Revenue 4 Times Faster Than Lululemon. But Which Stock Is the Better Buy for 2027?",
+   "link": "https://www.nasdaq.com/articles/chipotle-growing-revenue-4-times-faster-lululemon-which-stock-better-buy-2027",
+   "source": "Nasdaq Markets",
+   "impact": 2.8,
+   "tickers": [
+    "LULU"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNzlYSTNfZEs2ZWJBZGZwZTN3ZkhBek1ZUUExV29yTUdLam9ZLUxianVzLS1nMWMydUZqVkQ5bXhSWjM0WHdibUpXeWdLREhjektITTViTVFSNW9WOTZkMXROakFfTmpYTTVRS1RYd0xjT0t4VXJXN3dzOUFRbFh5MGhrcFRVYlNmbm1qNkowbS03R3pHN1ZReEk0Sk1MS01nZm83MGVPVEhvUHBPMXR6aC01Mlk0dVA0Y2hzYkRMcEpMQlphMENEOW1aWEZKS2hwVDJpWlFlUVBiUFNRTXppOXNXck92dHJSczlYeEtvZG9uR09OZHFCUEdYZjV1NE9lT19xelRaQV9ZYkVhX2ctUHJRbEdNSWZmMlBtclhn?oc=5",
+   "source": "The Globe and Mail",
+   "impact": 2.2,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "How Much Cash Does USA Rare Earth Have Left, and How Long Will It Last?",
+   "link": "https://www.nasdaq.com/articles/how-much-cash-does-usa-rare-earth-have-left-and-how-long-will-it-last",
+   "source": "Nasdaq Markets",
+   "impact": 1.4,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Christmas Shipping Deadlines 2026: When To Mail Gifts From Virginia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRndOdDJZcms3c1BVNkZjMVNRQWh0S01maFNITzNIejViNG5xbWE5TXBPcEV5MnJFd2VyRElERzRuU0FkZWowYzVWZGFyUGhYMENxTVpMZlQ0eHpaRnNZcHNjSFEzb2ZZNkM4c1hNWElJeE9STjBhX21UVjgtbUszN2lBaW9YRnJjSTVWRmlTcjBvZUR6UEdWcWNGSdIBtwFBVV95cUxQaTFDci1sU19oWlhGZDdaNHJicUZRalhydWNBMW5GZDJQZ01rRmJpSVowT1NIZU95NjhVbkRvRDY5QmdCS0FXZ0c4R3Rmd0p0NlpyR1BRcnd3T3JnVTAyQkN0X3poWWg3eDE0YWhfSmRBb212QW5lOU84Ul8tY01mbHRMNUthMnIwYmI1T05Ea2k0VzdReHh2bEdPYXl5cFd3bllyRFNiV09tdXVmdFVKN3FGcjgta2M?oc=5",
+   "source": "Patch",
    "impact": 3.1,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Nov 28 04:46 PM ET",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+   "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+   "source": "CNBC Top News",
+   "impact": 2.9,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmQ4UmVJampWWTVTbVRZUXdmOWV3NTJjUmtEandlYjJHMmxUNjVHekdQTzNtR3ktdUZ1WHNtQWV6a1I5ZkkyT0didzczVlhhZHcydnc0V0xjdnRBRzVPMk1RQ0E1bzkyYUItSENJVl8wWlRkYXNWajlsbE1LRmJuTlQtRjhSZTNUemxBSHg0M3FuaDlqdV9ENzQ5Yw?oc=5",
+   "source": "AP News",
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 28 09:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
+   "link": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+   "source": "CNBC Top News",
+   "impact": 3.6,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 28 09:55 PM ET",
    "consumer": false
   }
  ],
@@ -797,7 +803,7 @@
  "movers": {
   "mode": "last session (market not in pre-market)",
   "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
-  "fetched_et": "Nov 28 04:45 PM ET",
+  "fetched_et": "Nov 28 09:54 PM ET",
   "gappers": [
    {
     "symbol": "SNDK",
@@ -1136,7 +1142,7 @@
  "economic_calendar": {
   "source": "RULE-BASED FALLBACK (approximate; live calendar unavailable)",
   "fallback": true,
-  "fetched_et": "Nov 28 04:45 PM ET",
+  "fetched_et": "Nov 28 09:55 PM ET",
   "events": [
    {
     "date": "2026-12-02",
@@ -1174,7 +1180,7 @@
  },
  "earnings": {
   "source": "Nasdaq earnings calendar API (api.nasdaq.com), filtered to S&P 500 + watchlist",
-  "fetched_et": "Nov 28 04:45 PM ET",
+  "fetched_et": "Nov 28 09:55 PM ET",
   "events": [
    {
     "date": "2026-12-01",
@@ -1280,22 +1286,22 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Nov 28 04:46 PM ET",
+  "generated_et": "Nov 28 09:55 PM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3840,
-    "n_directional": 3279,
-    "hit_rate": 49.9,
+    "n_scored": 3822,
+    "n_directional": 3263,
+    "hit_rate": 50.0,
     "ci95": 1.7,
-    "corr": -0.015,
+    "corr": -0.016,
     "status": "NO EDGE (≈ coin flip)"
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3662,
-    "n_directional": 3160,
-    "hit_rate": 50.7,
+    "n_scored": 3644,
+    "n_directional": 3144,
+    "hit_rate": 50.8,
     "ci95": 1.7,
     "corr": -0.009,
     "status": "NO EDGE (≈ coin flip)"
@@ -1379,108 +1385,108 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 04:25 PM ET",
-   "newest": "2026-11-28T21:25:53+00:00"
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 06:25 PM ET",
+   "newest": "2026-11-28T23:25:57+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 04:45 PM ET",
+   "fetched_et": "Nov 28 09:54 PM ET",
    "newest_et": "Nov 28 01:00 AM ET",
    "newest": "2026-11-28T06:00:01+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 04:45 PM ET",
+   "fetched_et": "Nov 28 09:54 PM ET",
    "newest_et": "Nov 27 05:00 PM ET",
    "newest": "2026-11-27T22:00:57+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 01:15 PM ET",
-   "newest": "2026-11-28T18:15:00+00:00"
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 05:30 PM ET",
+   "newest": "2026-11-28T22:30:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 28 04:45 PM ET",
+   "fetched_et": "Nov 28 09:54 PM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
-   "count": 19,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 03:07 PM ET",
-   "newest": "2026-11-28T20:07:29+00:00"
+   "count": 15,
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 09:26 PM ET",
+   "newest": "2026-11-29T02:26:02+00:00"
   },
   "BBC Business": {
    "ok": true,
    "count": 53,
-   "fetched_et": "Nov 28 04:45 PM ET",
+   "fetched_et": "Nov 28 09:54 PM ET",
    "newest_et": "Nov 28 10:05 AM ET",
    "newest": "2026-11-28T15:05:00+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 04:05 AM ET",
-   "newest": "2026-11-28T09:05:43+00:00"
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 11:46 AM ET",
+   "newest": "2026-11-28T16:46:13+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 02:21 PM ET",
-   "newest": "2026-11-28T19:21:25+00:00"
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 08:41 PM ET",
+   "newest": "2026-11-29T01:41:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 37,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 01:44 PM ET",
-   "newest": "2026-11-28T18:44:13+00:00"
+   "count": 32,
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 05:45 PM ET",
+   "newest": "2026-11-28T22:45:48+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
-   "count": 59,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 02:15 PM ET",
-   "newest": "2026-11-28T19:15:37+00:00"
+   "count": 58,
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 06:13 PM ET",
+   "newest": "2026-11-28T23:13:53+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Nov 28 04:45 PM ET",
+   "fetched_et": "Nov 28 09:54 PM ET",
    "newest_et": "Nov 25 03:00 PM ET",
    "newest": "2026-11-25T20:00:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": true,
    "count": 15,
-   "fetched_et": "Nov 28 04:45 PM ET",
-   "newest_et": "Nov 28 04:02 PM ET",
-   "newest": "2026-11-28T21:02:59+00:00"
+   "fetched_et": "Nov 28 09:54 PM ET",
+   "newest_et": "Nov 28 08:22 PM ET",
+   "newest": "2026-11-29T01:22:02+00:00"
   },
   "Yahoo Finance quotes": {
    "ok": true,
-   "count": 25,
-   "fetched_et": "Nov 28 04:45 PM ET"
+   "count": 26,
+   "fetched_et": "Nov 28 09:54 PM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
    "count": 11,
-   "fetched_et": "Nov 28 04:45 PM ET"
+   "fetched_et": "Nov 28 09:55 PM ET"
   },
   "Economic calendar": {
    "ok": false,
    "count": 4,
-   "fetched_et": "Nov 28 04:45 PM ET",
+   "fetched_et": "Nov 28 09:55 PM ET",
    "note": "RULE-BASED FALLBACK (approximate; live calendar unavailable)"
   }
  }
