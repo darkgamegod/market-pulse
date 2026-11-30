@@ -1,8 +1,8 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Nov 29 02:34 PM ET",
- "generated_at": "2026-11-29T14:34:22.454806-05:00",
+ "generated_et": "Nov 29 08:39 PM ET",
+ "generated_at": "2026-11-29T20:39:11.041515-05:00",
  "session": "closed",
  "daily_report": {
   "date": "2026-11-29",
@@ -12,34 +12,34 @@
   {
    "symbol": "ES=F",
    "label": "S&P 500 Fut",
-   "price": 7310.25,
-   "pct": 1.59,
-   "asof_et": "Nov 27 01:00 PM ET",
-   "freshness": "closed"
+   "price": 7347.0,
+   "pct": 0.53,
+   "asof_et": "Nov 29 08:25 PM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "NQ=F",
    "label": "Nasdaq 100 Fut",
-   "price": 26788.75,
-   "pct": 2.64,
-   "asof_et": "Nov 27 01:00 PM ET",
-   "freshness": "closed"
+   "price": 27014.5,
+   "pct": 0.93,
+   "asof_et": "Nov 29 08:25 PM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "YM=F",
    "label": "Dow Fut",
-   "price": 50831.0,
-   "pct": 1.2,
-   "asof_et": "Nov 27 01:00 PM ET",
-   "freshness": "closed"
+   "price": 50924.0,
+   "pct": 0.2,
+   "asof_et": "Nov 29 08:25 PM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "RTY=F",
    "label": "Russell 2000 Fut",
-   "price": 2750.3,
-   "pct": 1.63,
-   "asof_et": "Nov 27 01:00 PM ET",
-   "freshness": "closed"
+   "price": 2762.3,
+   "pct": 0.29,
+   "asof_et": "Nov 29 08:25 PM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "SPY",
@@ -79,31 +79,31 @@
    "price": 23.81,
    "pct": -11.16,
    "asof_et": "Nov 27 01:15 PM ET",
-   "freshness": "closed"
+   "freshness": "stale"
   },
   {
    "symbol": "CL=F",
    "label": "WTI Crude",
-   "price": 82.91,
-   "pct": -0.92,
-   "asof_et": "Nov 27 01:00 PM ET",
-   "freshness": "closed"
+   "price": 82.98,
+   "pct": -0.12,
+   "asof_et": "Nov 29 08:25 PM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "GC=F",
    "label": "Gold",
-   "price": 3679.9,
-   "pct": 4.08,
-   "asof_et": "Nov 27 01:00 PM ET",
-   "freshness": "closed"
+   "price": 3714.2,
+   "pct": 2.05,
+   "asof_et": "Nov 29 08:25 PM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "DX-Y.NYB",
    "label": "Dollar Index",
-   "price": 104.02,
-   "pct": 0.34,
-   "asof_et": "Nov 27 01:00 PM ET",
-   "freshness": "closed"
+   "price": 104.21,
+   "pct": 0.19,
+   "asof_et": "Nov 29 08:25 PM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "^TNX",
@@ -111,14 +111,14 @@
    "price": 4.93,
    "pct": 1.77,
    "asof_et": "Nov 27 02:00 PM ET",
-   "freshness": "closed"
+   "freshness": "stale"
   },
   {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 60357.08,
-   "pct": 1.75,
-   "asof_et": "Nov 29 02:30 PM ET",
+   "price": 59592.47,
+   "pct": 0.46,
+   "asof_et": "Nov 29 08:35 PM ET",
    "freshness": "delayed"
   },
   {
@@ -375,240 +375,225 @@
  ],
  "breaking": [
   {
-   "title": "USPS issues urgent warning ahead of the holiday season & the 4 key steps to take",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qaVpjMGNrN21YYUFJT19MNFphQnBid1paaUh4dmdsVDRDWVMxRUt5QWNQUi1ZYkhRUmh0cEtuRzhpM3NFRE1fTTM0NTU4M0UxSXEweUZrcGZHSlZHRFctWjZ1RXJYbzVjYjdiU3ZaMnNEQQ?oc=5",
-   "source": "www.the-sun.com",
+   "title": "Bank of Japan flags core inflation could exceed 3% in 2027",
+   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "source": "CNBC Top News",
    "impact": 3.3,
    "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": true
-  },
-  {
-   "title": "Top Retail Stocks Worth Watching - November 29th",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3RuOTExY2p5XzYyamlZUDhuTkpBMGRDX3hpcTNXZ1hfQU5UbjNiWHNNeWRFQnRUYkZJSENFZllyS1FiQld5Wk8tdW5NQmd2YVBFVEdmYzRhZ01BUkNrZHNuYzljS2hJUFA0MmtWMkM3WENXa2tJb2tVbnB2WXJMQWJjNDdzS3FkRHctN1QzcmRhc1N6ZUNLUVVfbHp1VDRnbVpkWmxjWTU?oc=5",
-   "source": "MarketBeat",
-   "impact": 2.3,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": true
-  },
-  {
-   "title": "SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
-   "link": "https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.1,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 08:39 PM ET",
    "consumer": false
   },
   {
-   "title": "Billionaire Stephen Mandel’s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest",
-   "link": "https://247wallst.com/investing/2026/11/29/billionaire-stephen-mandels-lone-pine-opened-a-1-39-billion-amazon-stake-that-ranks-as-its-largest/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.1,
-   "tickers": [
-    "AMZN"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": true
+   "title": "Tanger: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/tanger-3-key-takeaways-long-term-investors",
+   "source": "Nasdaq Markets",
+   "impact": 3.0,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
   },
   {
-   "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
-   "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 4.4,
+   "title": "Australian Markets Significantly Higher",
+   "link": "https://www.nasdaq.com/articles/australian-markets-significantly-higher",
+   "source": "Nasdaq Markets",
+   "impact": 2.8,
    "tickers": [
-    "AAPL",
-    "GOOGL",
-    "MSFT"
+    "SPY"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": true
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
   },
   {
-   "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss",
+   "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+   "link": "https://www.fool.com/investing/2026/11/29/3-artificial-intelligence-stocks-id-buy-before-nvidia-even-after-jensen-huangs-return/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 4.3,
+   "impact": 2.5,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 5.2,
    "tickers": [
     "DIA",
     "NVDA",
     "TSLA"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
+   "seen_et": "Nov 29 08:39 PM ET",
    "consumer": true
   },
   {
-   "title": "Which strategies performed best and worst in Q3 2026?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strategies-performed-best-worst-q3-191141931.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.2,
-   "tickers": [
-    "SPY"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 29 02:34 PM ET",
+   "title": "Hong Kong May See Additional Strength On Monday",
+   "link": "https://www.nasdaq.com/articles/hong-kong-may-see-additional-strength-monday",
+   "source": "Nasdaq Markets",
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 08:39 PM ET",
    "consumer": false
   },
   {
-   "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
-   "link": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2&.tsrc=rss",
+   "title": "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve Eisman. He Wants Nvidia’s Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
+   "link": "https://247wallst.com/investing/2026/11/29/i-have-not-felt-this-gut-punched-since-2008-says-big-short-investor-steve-eisman-he-wants-nvidias-board-to-resign-for-rehiring-jensen-huang-and-says-60-of-the-sp-500-now-rides-on-one-trad/?.tsrc=rss",
    "source": "Yahoo Finance",
+   "impact": 2.6,
+   "tickers": [
+    "NVDA",
+    "SPY"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Microchip To Spin Off Data Center Solutions Unit; Lifts Q3 Sales Outlook",
+   "link": "https://www.nasdaq.com/articles/microchip-spin-data-center-solutions-unit-lifts-q3-sales-outlook",
+   "source": "Nasdaq Markets",
+   "impact": 2.5,
+   "tickers": [
+    "MCHP"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "TIC Solutions: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/tic-solutions-3-key-takeaways-long-term-investors",
+   "source": "Nasdaq Markets",
+   "impact": 2.0,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Skyward Specialty: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/skyward-specialty-3-key-takeaways-long-term-investors",
+   "source": "Nasdaq Markets",
    "impact": 3.2,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Higher Open Anticipated For China Stock Market",
+   "link": "https://www.nasdaq.com/articles/higher-open-anticipated-china-stock-market-0",
+   "source": "Nasdaq Markets",
+   "impact": 1.8,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "OpenAI just fired back at Apple with a serious claim",
+   "link": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.4,
    "tickers": [
-    "MU",
-    "TSLA"
+    "AAPL",
+    "MSFT"
    ],
+   "sentiment_label": "bearish",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "The 3 Things That Would Make Me Rethink Adobe Stock",
+   "link": "https://www.fool.com/investing/2026/11/29/the-3-things-that-would-make-me-rethink-adobe-stock/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.7,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+   "source": "AP News",
+   "impact": 2.5,
+   "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Japan Stocks Rise as AI Rebound Gains Traction, Retail Sales Accelerate",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQmdvZUtiblhaTF9WY29Rb1BfQ0hWTVNPS1hyREtsQWc0NGFBYnMwNENMMmJJX2Rrb1otSFVHRldOZTFPdWpPWFRLeE15RmVKZTVNcVk3QkxycnI4OWwxVHhPemVDOTludThvSUlBVjJLbWQxMnpXZGZvM1lHNkRiOXFMYUprSUFhcmlXcFZRa0p3ZnljUnM5dzlIZFZOVmFYUEdlMTh4Wk1WcDBfRElGNTBNOW1oOXM5c0NJSHFxT20?oc=5",
+   "source": "www.marketscreener.com",
+   "impact": 2.2,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Nov 29 08:39 PM ET",
    "consumer": true
   },
   {
-   "title": "Patterson-UTI: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/patterson-uti-3-key-takeaways-long-term-investors",
+   "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
+   "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.6,
+   "tickers": [
+    "AMZN",
+    "WMT"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": true
+  },
+  {
+   "title": "GigaCloud Technology: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/gigacloud-technology-3-key-takeaways-long-term-investors",
    "source": "Nasdaq Markets",
    "impact": 1.5,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Nov 29 02:34 PM ET",
+   "seen_et": "Nov 29 08:39 PM ET",
    "consumer": false
   },
   {
-   "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
-   "link": "https://www.fool.com/investing/2026/11/29/micron-and-sk-hynix-post-the-same-80-margins-why-is-one-so-much-cheaper/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.6,
-   "tickers": [
-    "MU"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
-   "link": "https://finance.yahoo.com/m/454c5eec-c6a2-3e12-9071-5dc72f467a49/five-concerns-that-have.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 1.8,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Patrick: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/patrick-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 1.5,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-   "source": "CNBC Top News",
-   "impact": 2.6,
-   "tickers": [
-    "TSLA"
-   ],
-   "sentiment_label": "bearish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Climb Global: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/climb-global-3-key-takeaways-long-term-investors",
-   "source": "Nasdaq Markets",
-   "impact": 1.8,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "What a $500,000 Roth IRA Could Be Worth by the Time You Retire in 2035",
-   "link": "https://www.fool.com/retirement/2026/11/29/what-500k-roth-ira-worth-by-time-you-retire-2035/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.6,
-   "tickers": [
-    "QQQ",
-    "SPY"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
-   "link": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/?.tsrc=rss",
+   "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
+   "link": "https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss",
    "source": "Yahoo Finance",
    "impact": 2.7,
    "tickers": [
-    "PLTR"
+    "NVDA"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
+   "seen_et": "Nov 29 08:39 PM ET",
    "consumer": false
   },
   {
-   "title": "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
-   "link": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.3,
-   "tickers": [
-    "MSFT"
-   ],
+   "title": "Taiwan Stock Market Poised To Open In The Green",
+   "link": "https://www.nasdaq.com/articles/taiwan-stock-market-poised-open-green",
+   "source": "Nasdaq Markets",
+   "impact": 1.8,
+   "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
+   "seen_et": "Nov 29 08:39 PM ET",
    "consumer": false
   },
   {
-   "title": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
-   "link": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.9,
-   "tickers": [
-    "AVGO",
-    "GOOGL"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Netflix Is Buying Back More Stock Than It Earns In Cash",
-   "link": "https://www.fool.com/investing/2026/11/29/netflix-is-buying-back-more-stock-than-it-earns-in-cash/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.9,
-   "tickers": [
-    "NFLX"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
-   "link": "https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.5,
-   "tickers": [
-    "AMZN",
-    "GOOGL",
-    "MSFT",
-    "ORCL"
-   ],
+   "title": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakhpa2dybTQydkRFZE5oenpmSEQtQnRMbzB1SFpaREZkMFZoaEVsMDk3M1ZuSVBreEFLbGk3OU1oZEhsTXdqOWt5WV90MDZJc3NRN202REJWbXExOU5WdnVDdmV3dVJ3M19EQmh6dWN4MGpNcFF0S2Qzc0ExQWZqYS1TZ0NxSDJ0djh4ZkNoa3dTZG04em5kMnAzTkc5dw?oc=5",
+   "source": "AP News",
+   "impact": 1.5,
+   "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Nov 29 02:34 PM ET",
-   "consumer": true
+   "seen_et": "Nov 29 08:39 PM ET",
+   "consumer": false
   }
  ],
  "high_impact": [],
@@ -812,7 +797,7 @@
  "movers": {
   "mode": "last session (market not in pre-market)",
   "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
-  "fetched_et": "Nov 29 02:34 PM ET",
+  "fetched_et": "Nov 29 08:39 PM ET",
   "gappers": [
    {
     "symbol": "SNDK",
@@ -1151,7 +1136,7 @@
  "economic_calendar": {
   "source": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)",
   "fallback": false,
-  "fetched_et": "Nov 29 02:34 PM ET",
+  "fetched_et": "Nov 29 08:39 PM ET",
   "events": [
    {
     "when_et": "Nov 30 09:45 AM ET",
@@ -1341,7 +1326,7 @@
  },
  "earnings": {
   "source": "Nasdaq earnings calendar API (api.nasdaq.com), filtered to S&P 500 + watchlist",
-  "fetched_et": "Nov 29 02:34 PM ET",
+  "fetched_et": "Nov 29 08:39 PM ET",
   "events": [
    {
     "date": "2026-12-01",
@@ -1447,22 +1432,22 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Nov 29 02:34 PM ET",
+  "generated_et": "Nov 29 08:40 PM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3769,
-    "n_directional": 3216,
-    "hit_rate": 49.8,
+    "n_scored": 3740,
+    "n_directional": 3194,
+    "hit_rate": 49.6,
     "ci95": 1.7,
-    "corr": -0.016,
+    "corr": -0.017,
     "status": "NO EDGE (≈ coin flip)"
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3591,
-    "n_directional": 3096,
-    "hit_rate": 50.8,
+    "n_scored": 3562,
+    "n_directional": 3072,
+    "hit_rate": 50.7,
     "ci95": 1.8,
     "corr": -0.008,
     "status": "NO EDGE (≈ coin flip)"
@@ -1546,108 +1531,108 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 01:46 PM ET",
-   "newest": "2026-11-29T18:46:46+00:00"
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 08:37 PM ET",
+   "newest": "2026-11-30T01:37:13+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 29 02:34 PM ET",
+   "fetched_et": "Nov 29 08:39 PM ET",
    "newest_et": "Nov 28 01:00 AM ET",
    "newest": "2026-11-28T06:00:01+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 29 02:34 PM ET",
+   "fetched_et": "Nov 29 08:39 PM ET",
    "newest_et": "Nov 29 08:00 AM ET",
    "newest": "2026-11-29T13:00:01+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Nov 29 02:34 PM ET",
+   "fetched_et": "Nov 29 08:39 PM ET",
    "newest_et": "Nov 29 02:15 PM ET",
    "newest": "2026-11-29T19:15:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Nov 29 02:34 PM ET",
+   "fetched_et": "Nov 29 08:39 PM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
-   "count": 19,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 02:20 PM ET",
-   "newest": "2026-11-29T19:20:02+00:00"
+   "count": 20,
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 08:20 PM ET",
+   "newest": "2026-11-30T01:20:02+00:00"
   },
   "BBC Business": {
    "ok": true,
-   "count": 55,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 09:37 AM ET",
-   "newest": "2026-11-29T14:37:52+00:00"
+   "count": 46,
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 07:02 PM ET",
+   "newest": "2026-11-30T00:02:13+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 10:04 AM ET",
-   "newest": "2026-11-29T15:04:12+00:00"
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 06:53 PM ET",
+   "newest": "2026-11-29T23:53:01+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 12:51 PM ET",
-   "newest": "2026-11-29T17:51:00+00:00"
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 07:45 PM ET",
+   "newest": "2026-11-30T00:45:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 38,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 02:30 PM ET",
-   "newest": "2026-11-29T19:30:17+00:00"
+   "count": 24,
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 03:28 PM ET",
+   "newest": "2026-11-29T20:28:16+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
-   "count": 45,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 02:22 PM ET",
-   "newest": "2026-11-29T19:22:12+00:00"
+   "count": 50,
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 07:44 PM ET",
+   "newest": "2026-11-30T00:44:23+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Nov 29 02:34 PM ET",
+   "fetched_et": "Nov 29 08:39 PM ET",
    "newest_et": "Nov 25 03:00 PM ET",
    "newest": "2026-11-25T20:00:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": true,
    "count": 15,
-   "fetched_et": "Nov 29 02:34 PM ET",
-   "newest_et": "Nov 29 01:57 PM ET",
-   "newest": "2026-11-29T18:57:13+00:00"
+   "fetched_et": "Nov 29 08:39 PM ET",
+   "newest_et": "Nov 29 08:23 PM ET",
+   "newest": "2026-11-30T01:23:06+00:00"
   },
   "Yahoo Finance quotes": {
    "ok": true,
    "count": 26,
-   "fetched_et": "Nov 29 02:34 PM ET"
+   "fetched_et": "Nov 29 08:39 PM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
    "count": 11,
-   "fetched_et": "Nov 29 02:34 PM ET"
+   "fetched_et": "Nov 29 08:39 PM ET"
   },
   "Economic calendar": {
    "ok": true,
    "count": 23,
-   "fetched_et": "Nov 29 02:34 PM ET",
+   "fetched_et": "Nov 29 08:39 PM ET",
    "note": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)"
   }
  }
