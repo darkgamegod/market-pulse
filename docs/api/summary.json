@@ -1,8 +1,8 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Dec 05 02:51 AM ET",
- "generated_at": "2026-12-05T02:51:58.068845-05:00",
+ "generated_et": "Dec 05 11:55 AM ET",
+ "generated_at": "2026-12-05T11:55:28.966261-05:00",
  "session": "closed",
  "daily_report": {
   "date": "2026-12-05",
@@ -20,24 +20,24 @@
   {
    "symbol": "NQ=F",
    "label": "Nasdaq 100 Fut",
-   "price": 26925.0,
-   "pct": -2.64,
+   "price": 26937.75,
+   "pct": -2.6,
    "asof_et": "Dec 04 04:55 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "YM=F",
    "label": "Dow Fut",
-   "price": 50794.0,
-   "pct": -0.87,
+   "price": 50809.0,
+   "pct": -0.84,
    "asof_et": "Dec 04 04:55 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "RTY=F",
    "label": "Russell 2000 Fut",
-   "price": 2774.3,
-   "pct": -0.3,
+   "price": 2773.5,
+   "pct": -0.33,
    "asof_et": "Dec 04 04:55 PM ET",
    "freshness": "closed"
   },
@@ -84,16 +84,16 @@
   {
    "symbol": "CL=F",
    "label": "WTI Crude",
-   "price": 83.07,
-   "pct": -1.53,
+   "price": 83.15,
+   "pct": -1.43,
    "asof_et": "Dec 04 04:55 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "GC=F",
    "label": "Gold",
-   "price": 3820.1,
-   "pct": 1.3,
+   "price": 3783.3,
+   "pct": 0.33,
    "asof_et": "Dec 04 04:55 PM ET",
    "freshness": "closed"
   },
@@ -116,9 +116,9 @@
   {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 44845.19,
-   "pct": -1.13,
-   "asof_et": "Dec 05 02:50 AM ET",
+   "price": 42802.23,
+   "pct": -5.64,
+   "asof_et": "Dec 05 11:55 AM ET",
    "freshness": "delayed"
   },
   {
@@ -174,7 +174,7 @@
    "label": "Industrials",
    "price": 170.4,
    "pct": -1.1,
-   "asof_et": "Dec 04 06:40 PM ET",
+   "asof_et": "Dec 04 06:42 PM ET",
    "freshness": "closed"
   },
   {
@@ -381,240 +381,237 @@
  ],
  "breaking": [
   {
-   "title": "Worried About an AI Bubble? This Is How Long It Took for Dot-Com Stocks to Recover.",
-   "link": "https://www.nasdaq.com/articles/worried-about-ai-bubble-how-long-it-took-dot-com-stocks-recover",
-   "source": "Nasdaq Markets",
-   "impact": 2.1,
+   "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
+   "link": "https://finance.yahoo.com/technology/ai/articles/musk-says-large-ai-chip-162830455.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.7,
+   "tickers": [
+    "NVDA",
+    "TSLA"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.4,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "F5’s $900 Million Zenity Deal Is a Bet That AI Agents Need Bodyguards",
+   "link": "https://247wallst.com/investing/2026/12/05/f5s-900-million-zenity-deal-is-a-bet-that-ai-agents-need-bodyguards/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 5.2,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Retail investors dump stocks as AI buying surges",
+   "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/05/retail-investors-dump-stocks-ai-nvidia/93090269007/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.7,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": true
+  },
+  {
+   "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
+   "source": "AP News",
+   "impact": 2.6,
    "tickers": [],
    "sentiment_label": "bearish",
-   "seen_et": "Dec 05 02:52 AM ET",
+   "seen_et": "Dec 05 11:56 AM ET",
    "consumer": false
   },
   {
-   "title": "Thousands of toys on offer from £1 at charity sale",
-   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "impact": 2.2,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-071442403.html?.tsrc=rss",
+   "title": "Getting a Year-End Bonus? What Vanguard Found About Investing It All at Once",
+   "link": "https://www.fool.com/investing/2026/12/05/getting-year-end-bonus-what-vanguard-found-about-investing-all-at-once/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 3.5,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "3 Australian Undervalued Tech Stocks For December 2026",
-   "link": "https://finance.yahoo.com/technology/articles/3-australian-undervalued-tech-stocks-071310628.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.6,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
-   "link": "https://www.fool.com/investing/2026/12/05/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.0,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Jensen Huang Says He Communicates With Trump, Howard Lutnick As His Two Primary White House Contacts",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-communicates-with-trump-howard-lutnick/cN5Ju9BR9sA?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.8,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "There's Only 1 Good Reason to Pause Investing -- and Even Then, Be Careful",
-   "link": "https://www.nasdaq.com/articles/theres-only-1-good-reason-pause-investing-and-even-then-be-careful",
-   "source": "Nasdaq Markets",
    "impact": 2.4,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Is Nvidia (NVDA) Entering Its Biggest Governance Crisis Yet?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-entering-biggest-governance-160927264.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.9,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
+   "link": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 5.4,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Where Will IonQ Stock Be in 1 Year?",
+   "link": "https://www.nasdaq.com/articles/where-will-ionq-stock-be-1-year-0",
+   "source": "Nasdaq Markets",
+   "impact": 1.8,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.1,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+   "link": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.2,
+   "tickers": [
+    "TSLA",
+    "UBER"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": true
+  },
+  {
+   "title": "Man United match in Premier League game delayed after chaotic training-ground protest by fans",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNazFaUDVROVdxVElFcUM4RGdGZlp3S3dydHRUa3F6bUlhemJPRy1XR3g3TWhsc3dWVEJicVZxOXZ4b3YzbmFTcGdLVlNTSTlUbDhTalhHalhfSVBidkdpeklmUF8zNkZRZGw0WFBpS2trVkxzc1B3WEwxZmJYenk5ZDFVN3gtZXM2cFFRMUMyS2FSVU0?oc=5",
+   "source": "AP News",
+   "impact": 2.4,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Rivian Set a Delivery Record, and It’s Only Going to Get Better",
+   "link": "https://www.fool.com/investing/2026/12/05/rivian-set-a-delivery-record-and-it-s-only-going-to-get-better/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.1,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin?",
+   "link": "https://www.fool.com/investing/2026/12/05/if-quantum-computers-break-encryption-what-happens-to-bitcoin/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.7,
+   "tickers": [
+    "BTC-USD",
+    "COIN"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
+   "link": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 7.5,
+   "tickers": [
+    "SPY",
+    "^TNX"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Why Bloom Energy Stock Surged This Week",
+   "link": "https://www.nasdaq.com/articles/why-bloom-energy-stock-surged-week",
+   "source": "Nasdaq Markets",
+   "impact": 3.6,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Prediction: Archer Aviation Will Crush the S&P 500 in the Second Half of 2028",
+   "link": "https://www.nasdaq.com/articles/prediction-archer-aviation-will-crush-sp-500-second-half-2028",
+   "source": "Nasdaq Markets",
+   "impact": 2.1,
+   "tickers": [
+    "SPY"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Selling on eBay or Etsy? New USPS Rates May Nuke Your Profit",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2VVeFpkdUI1YldvYXB4T2REamIzOC1yOHppZlNTZTM4VVpkcl9UNU1FM3JnQnZPdFlScnd5OUczVWEwczFyNlVabTRJTDlvNUFWdzFQQ2wzWmVoZVZzbThoTGZpUENULXpIb0VoeDNsOGtJbVpuNmxCUklUamoxbWs2UFpBSThOWDY1b20tampWYzVOaW5SYg?oc=5",
+   "source": "MoneyLion",
+   "impact": 3.3,
+   "tickers": [
+    "EBAY",
+    "ETSY"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 05 11:56 AM ET",
+   "consumer": true
+  },
+  {
+   "title": "S&P 500 Forecast: SPX rises, extending gains with AI stocks in focus",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVJBcG8xSjBOTGZWTjU4MUpNRWljeWQ4cXhtWWFsUkFNeEJTQUZOdk93Y3FLUDBETDRXUXlZWXE3QXM0aTExMXdMbmxHTmpyMVRabk5ZQkhhNGNGVDNDMFFuU0VSUGFUTENmUWRFQ1NBU2c4X2l5Z3JGVFk0LVF3R1FSNEVLdUo5bTUxYU1vNHpGc1hpamZxV3RpS01tMnlRQi1aZXRjQnFHaVZWNWZpNXd0YUstTGM?oc=5",
+   "source": "StoneX",
+   "impact": 2.9,
    "tickers": [
     "SPY"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
+   "seen_et": "Dec 05 11:56 AM ET",
    "consumer": false
   },
   {
-   "title": "Elon Musk agrees Bitcoin can recover from crash",
-   "link": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 5.1,
-   "tickers": [
-    "BTC-USD",
-    "COIN",
-    "TSLA"
-   ],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": true
-  },
-  {
-   "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
-   "link": "https://www.fool.com/investing/2026/12/05/adobe-and-microsoft-both-have-to-answer-anthropic-only-1-looks-well-protected-to-me/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.8,
-   "tickers": [
-    "MSFT"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-   "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
-   "source": "CNBC Top News",
-   "impact": 1.9,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": true
-  },
-  {
-   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-   "source": "CNBC Top News",
-   "impact": 1.5,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "1 Millionaire-Maker Quantum Computing Stock to Buy and Hold for the Next Decade",
-   "link": "https://www.nasdaq.com/articles/1-millionaire-maker-quantum-computing-stock-buy-and-hold-next-decade",
-   "source": "Nasdaq Markets",
-   "impact": 2.2,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
-   "link": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&tlnk=yf-261205-whp4fx3p&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.8,
-   "tickers": [
-    "ASML",
-    "INTC",
-    "SPCX",
-    "TSLA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": true
-  },
-  {
-   "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmFPc05NZUVHenkySjk1SVpMRjZ4Z2xkQktjZlZHTVk0WTgyc3VlWXhHQVRaQ054THhrYko2RTl4WjI5X3l4WU43MkNzN1JCbzRzZTdIMlM3enZ6Sk5tWFZBLTdRTjI1Ukt2NEZKQy1vVEpGQlA0NFpra002eWlRMFN1TE14V2xpMjhUSVRnYzZ6M2t5YVNZY0pB?oc=5",
+   "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhwcEZDYzE1R0xCT1RWN2s4c3VCbkVDeEw2NjVpSjNVaEI0YXoyVnBydDd5bjhqekstTjJ5ZXppUVp2S0JOelRkQ25OWWtoYWxvZUlqc2Y1a1BkWVpYR0hiS1I2ckluSlFOVy1NaU5PMnhLM1FSQm8yRGI0T3ZJVDRfaS1QelBGVmlDNGVmaVRrb1NGWFVkc1ppVHQ?oc=5",
    "source": "AP News",
    "impact": 2.4,
    "tickers": [],
    "sentiment_label": "bearish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Monet died 100 years ago. His ‘Water Lilies’ still challenge the eye",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR0tQaGREVU1yWWJaVEo2TFo5OTduaUlRSmFEbjhvU3J5OHI3SFI4eFktdEJNOWRDQmxZRUJtdEFwNEZ4T3I1aWxaaEF6UVpmV1dJeGEwN2E5NmtLNVhkLUQwT2I4NERjVndIdFpKWnNUSmVRUm9NSWFYTnl5RkptSXd5dWk2cTZSdHc?oc=5",
-   "source": "AP News",
-   "impact": 2.3,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
-   "source": "AP News",
-   "impact": 2.1,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Nasdaq Moves To Nearly Round-The-Clock Trading With New 23/5 Schedule Starting Dec. 6",
-   "link": "https://www.nasdaq.com/articles/nasdaq-moves-nearly-round-clock-trading-new-23-5-schedule-starting-dec-6",
-   "source": "Nasdaq Markets",
-   "impact": 2.1,
-   "tickers": [
-    "QQQ"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-nvidia-chip-tracking-tech-china-smuggling-concerns/cN5JANKR9sp?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.1,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Trump renames California national forest after John Wayne days after airport removal",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5",
-   "source": "AP News",
-   "impact": 1.4,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 05 02:52 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-041321943.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.3,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 05 02:52 AM ET",
+   "seen_et": "Dec 05 11:56 AM ET",
    "consumer": false
   }
  ],
  "high_impact": [
   {
-   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-   "impact": 8.1,
+   "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
+   "link": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss",
+   "impact": 7.5,
    "tickers": [
-    "DIA",
-    "MSFT",
-    "NVDA",
     "SPY",
     "^TNX"
    ]
@@ -820,7 +817,7 @@
  "movers": {
   "mode": "last session (market not in pre-market)",
   "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
-  "fetched_et": "Dec 05 02:52 AM ET",
+  "fetched_et": "Dec 05 11:55 AM ET",
   "gappers": [
    {
     "symbol": "COHR",
@@ -1159,7 +1156,7 @@
  "economic_calendar": {
   "source": "RULE-BASED FALLBACK (approximate; live calendar unavailable)",
   "fallback": true,
-  "fetched_et": "Dec 05 02:52 AM ET",
+  "fetched_et": "Dec 05 11:56 AM ET",
   "events": [
    {
     "date": "2026-12-09",
@@ -1197,7 +1194,7 @@
  },
  "earnings": {
   "source": "Nasdaq earnings calendar API (api.nasdaq.com), filtered to S&P 500 + watchlist",
-  "fetched_et": "Dec 05 02:52 AM ET",
+  "fetched_et": "Dec 05 11:56 AM ET",
   "events": [
    {
     "date": "2026-12-08",
@@ -1276,24 +1273,24 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Dec 05 02:52 AM ET",
+  "generated_et": "Dec 05 11:56 AM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3887,
-    "n_directional": 3284,
+    "n_scored": 3852,
+    "n_directional": 3256,
     "hit_rate": 47.4,
     "ci95": 1.7,
-    "corr": -0.025,
+    "corr": -0.027,
     "status": "NO EDGE (≈ coin flip)"
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3761,
-    "n_directional": 3201,
+    "n_scored": 3726,
+    "n_directional": 3171,
     "hit_rate": 52.6,
     "ci95": 1.7,
-    "corr": 0.007,
+    "corr": 0.004,
     "status": "EDGE?"
    }
   },
@@ -1375,108 +1372,108 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 05 02:51 AM ET",
-   "newest_et": "Dec 05 01:00 AM ET",
-   "newest": "2026-12-05T06:00:01+00:00"
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 10:23 AM ET",
+   "newest": "2026-12-05T15:23:35+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 05 02:51 AM ET",
-   "newest_et": "Dec 04 10:52 AM ET",
-   "newest": "2026-12-04T15:52:20+00:00"
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 08:00 AM ET",
+   "newest": "2026-12-05T13:00:01+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 05 02:51 AM ET",
+   "fetched_et": "Dec 05 11:55 AM ET",
    "newest_et": "Dec 04 02:44 PM ET",
    "newest": "2026-12-04T19:44:58+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Dec 05 02:51 AM ET",
-   "newest_et": "Dec 04 10:07 PM ET",
-   "newest": "2026-12-05T03:07:00+00:00"
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 11:30 AM ET",
+   "newest": "2026-12-05T16:30:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 05 02:51 AM ET",
+   "fetched_et": "Dec 05 11:55 AM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
-   "count": 17,
-   "fetched_et": "Dec 05 02:51 AM ET",
-   "newest_et": "Dec 05 02:14 AM ET",
-   "newest": "2026-12-05T07:14:42+00:00"
+   "count": 20,
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 11:28 AM ET",
+   "newest": "2026-12-05T16:28:30+00:00"
   },
   "BBC Business": {
    "ok": true,
    "count": 54,
-   "fetched_et": "Dec 05 02:51 AM ET",
-   "newest_et": "Dec 05 02:16 AM ET",
-   "newest": "2026-12-05T07:16:33+00:00"
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 07:20 AM ET",
+   "newest": "2026-12-05T12:20:06+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 05 02:52 AM ET",
-   "newest_et": "Dec 04 06:33 PM ET",
-   "newest": "2026-12-04T23:33:41+00:00"
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 08:15 AM ET",
+   "newest": "2026-12-05T13:15:15+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 05 02:52 AM ET",
-   "newest_et": "Dec 05 12:01 AM ET",
-   "newest": "2026-12-05T05:01:00+00:00"
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 11:15 AM ET",
+   "newest": "2026-12-05T16:15:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 40,
-   "fetched_et": "Dec 05 02:52 AM ET",
-   "newest_et": "Dec 04 05:54 PM ET",
-   "newest": "2026-12-04T22:54:05+00:00"
+   "count": 38,
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 10:39 AM ET",
+   "newest": "2026-12-05T15:39:29+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
-   "count": 42,
-   "fetched_et": "Dec 05 02:52 AM ET",
-   "newest_et": "Dec 04 09:17 PM ET",
-   "newest": "2026-12-05T02:17:29+00:00"
+   "count": 57,
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 10:38 AM ET",
+   "newest": "2026-12-05T15:38:03+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Dec 05 02:52 AM ET",
+   "fetched_et": "Dec 05 11:55 AM ET",
    "newest_et": "Dec 04 04:30 PM ET",
    "newest": "2026-12-04T21:30:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": true,
    "count": 15,
-   "fetched_et": "Dec 05 02:52 AM ET",
-   "newest_et": "Dec 05 02:25 AM ET",
-   "newest": "2026-12-05T07:25:02+00:00"
+   "fetched_et": "Dec 05 11:55 AM ET",
+   "newest_et": "Dec 05 11:11 AM ET",
+   "newest": "2026-12-05T16:11:41+00:00"
   },
   "Yahoo Finance quotes": {
    "ok": true,
    "count": 26,
-   "fetched_et": "Dec 05 02:51 AM ET"
+   "fetched_et": "Dec 05 11:55 AM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
    "count": 8,
-   "fetched_et": "Dec 05 02:52 AM ET"
+   "fetched_et": "Dec 05 11:56 AM ET"
   },
   "Economic calendar": {
    "ok": false,
    "count": 4,
-   "fetched_et": "Dec 05 02:52 AM ET",
+   "fetched_et": "Dec 05 11:56 AM ET",
    "note": "RULE-BASED FALLBACK (approximate; live calendar unavailable)"
   }
  }
