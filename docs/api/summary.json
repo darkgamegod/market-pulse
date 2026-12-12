@@ -1,43 +1,43 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Dec 11 09:45 PM ET",
- "generated_at": "2026-12-11T21:45:31.604709-05:00",
+ "generated_et": "Dec 12 12:54 PM ET",
+ "generated_at": "2026-12-12T12:54:15.319020-05:00",
  "session": "closed",
  "daily_report": {
-  "date": "2026-12-11",
-  "generated_et": "Fri Dec 11 2026, 04:23 AM ET"
+  "date": "2026-12-12",
+  "generated_et": "Sat Dec 12 2026, 12:55 PM ET"
  },
  "snapshot": [
   {
    "symbol": "ES=F",
    "label": "S&P 500 Fut",
-   "price": 7082.75,
-   "pct": 0.42,
+   "price": 7068.75,
+   "pct": 0.22,
    "asof_et": "Dec 11 04:55 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "NQ=F",
    "label": "Nasdaq 100 Fut",
-   "price": 26348.5,
-   "pct": 1.28,
+   "price": 26322.5,
+   "pct": 1.18,
    "asof_et": "Dec 11 04:55 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "YM=F",
    "label": "Dow Fut",
-   "price": 49102.0,
-   "pct": -0.17,
+   "price": 49032.0,
+   "pct": -0.31,
    "asof_et": "Dec 11 04:55 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "RTY=F",
    "label": "Russell 2000 Fut",
-   "price": 2650.2,
-   "pct": -0.18,
+   "price": 2646.4,
+   "pct": -0.33,
    "asof_et": "Dec 11 04:55 PM ET",
    "freshness": "closed"
   },
@@ -78,22 +78,22 @@
    "label": "VIX",
    "price": 23.25,
    "pct": -11.36,
-   "asof_et": "Dec 11 04:00 PM ET",
+   "asof_et": "Dec 11 04:15 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "CL=F",
    "label": "WTI Crude",
-   "price": 76.95,
-   "pct": -6.06,
+   "price": 77.2,
+   "pct": -5.75,
    "asof_et": "Dec 11 04:55 PM ET",
    "freshness": "closed"
   },
   {
    "symbol": "GC=F",
    "label": "Gold",
-   "price": 3753.4,
-   "pct": 0.2,
+   "price": 3743.7,
+   "pct": -0.06,
    "asof_et": "Dec 11 04:55 PM ET",
    "freshness": "closed"
   },
@@ -116,9 +116,9 @@
   {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 47456.1,
-   "pct": 1.24,
-   "asof_et": "Dec 11 09:45 PM ET",
+   "price": 47866.97,
+   "pct": 2.0,
+   "asof_et": "Dec 12 12:50 PM ET",
    "freshness": "delayed"
   },
   {
@@ -221,580 +221,586 @@
  "top_themes": [
   {
    "name": "Fed & Rates",
-   "count": 50,
-   "sentiment": -0.05,
+   "count": 41,
+   "sentiment": -0.02,
    "tickers": [
     "^TNX",
     "SPY",
-    "QQQ",
+    "GC=F",
     "TGT",
     "DIA",
-    "CL=F"
+    "UPS"
    ],
    "top_headline": {
-    "title": "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 7.8,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "name": "AI & Semiconductors",
-   "count": 58,
-   "sentiment": -0.16,
-   "tickers": [
-    "NVDA",
-    "SPY",
-    "^TNX",
-    "DIA",
-    "QQQ",
-    "CL=F"
-   ],
-   "top_headline": {
-    "title": "Tech leads fresh rout across Asian markets as AI fears grow",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 7.6,
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "source": "CNBC Markets",
+    "impact": 5.7,
     "sentiment_label": "neutral"
    }
   },
   {
    "name": "Inflation & Macro Data",
-   "count": 41,
-   "sentiment": -0.1,
+   "count": 39,
+   "sentiment": -0.04,
    "tickers": [
     "SPY",
     "^TNX",
     "TGT",
     "DIA",
-    "CL=F",
-    "XLE"
+    "AAPL",
+    "DX-Y.NYB"
    ],
    "top_headline": {
-    "title": "Tech leads fresh rout across Asian markets as AI fears grow",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 7.6,
-    "sentiment_label": "neutral"
-   }
-  },
-  {
-   "name": "Trade, Tariffs & Geopolitics",
-   "count": 67,
-   "sentiment": -0.08,
-   "tickers": [
-    "SPY",
-    "^TNX",
-    "NVDA",
-    "GC=F",
-    "QQQ",
-    "TGT"
-   ],
-   "top_headline": {
-    "title": "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 7.8,
+    "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+    "link": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+    "source": "CNBC Top News",
+    "impact": 5.8,
     "sentiment_label": "bullish"
    }
   },
   {
-   "name": "Banks & Credit",
-   "count": 28,
-   "sentiment": 0.11,
-   "tickers": [
-    "SPY",
-    "^TNX",
-    "DIA",
-    "QQQ",
-    "CL=F",
-    "XLE"
-   ],
-   "top_headline": {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 6.0,
-    "sentiment_label": "bearish"
-   }
-  },
-  {
-   "name": "Earnings & Guidance",
-   "count": 45,
-   "sentiment": 0.15,
+   "name": "Trade, Tariffs & Geopolitics",
+   "count": 55,
+   "sentiment": -0.12,
    "tickers": [
     "SPY",
     "^TNX",
     "NVDA",
-    "TGT",
-    "COST",
-    "QQQ"
+    "CL=F",
+    "XLE",
+    "TGT"
    ],
    "top_headline": {
-    "title": "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 7.8,
+    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+    "source": "CNBC Markets",
+    "impact": 5.7,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "name": "AI & Semiconductors",
+   "count": 46,
+   "sentiment": -0.03,
+   "tickers": [
+    "NVDA",
+    "SPY",
+    "QQQ",
+    "^TNX",
+    "MSFT",
+    "AVGO"
+   ],
+   "top_headline": {
+    "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+    "link": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+    "source": "CNBC Top News",
+    "impact": 5.8,
     "sentiment_label": "bullish"
    }
   },
   {
    "name": "Shipping, Postage & Logistics",
-   "count": 43,
-   "sentiment": 0.33,
+   "count": 38,
+   "sentiment": 0.42,
    "tickers": [
     "UPS",
     "FDX",
     "GOOGL",
-    "ORCL"
+    "^TNX"
    ],
    "top_headline": {
     "title": "Holiday Shipping Challenge: UPS, USPS or FedEx — who delivers the best deal?",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNjZFVmEwRHAzUjRENlBLaXhiWExOSkFXZDVNckJNZ1Uwb05helhyTi04S0RlbVdnVzJTYWo0bW1NYmhhMnZ2aTYwdlpuYVoxMTUxX3NiSllheHJsTm85THIwX1R5U1N0RW1hVVAyOHpnckotSmtjV1FjWVE1R080aVd0QkF4QlBmeUdTOHctbXpzcHJiZFdiTFoxMk1PazNmR05sQ1VidV9oWllXZ0xDUWZSS204eERuXzFOWW1BWVJxamZyT3pzYjA5WWhweUNCM1ktYXA0QUQwdXN2dDFGb01rVVhtdTN0Y0NQYVVrNA?oc=5",
-    "source": "kens5.com",
-    "impact": 6.2,
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaXBVcmFlcjlPZUZfeHp5dkEtRWdkZzVMVnl2TkhfVk4xclZuNmpYZmcwX3RDVUZ0UnhFd3FkZnV3UHI0eDh5S3FfYnNDX3pnUU1sZ2UybU5BcnlzTWFHSldYbEJMb2k5VGpubl9VQjkyS3VxV3NVckpBY3RlVFRwSTctV3RmUEhkR2VkYUJzOThfb0NvS2I1amVubTNNeUUzQTZyOEQzVDVEZlRjSmNmV2NkVUJuNVNXT1lPY1pkamdpTWpwcVQzSGJlOW1pR3gtd3lucEk0ZGR6OVdOS0tscEVjeUhtRnNxWENnbFZiTjM?oc=5",
+    "source": "WHAS11",
+    "impact": 6.0,
     "sentiment_label": "bullish"
    }
   },
   {
-   "name": "Other Market News",
-   "count": 148,
-   "sentiment": 0.04,
+   "name": "Banks & Credit",
+   "count": 29,
+   "sentiment": 0.15,
    "tickers": [
-    "TGT",
-    "MSFT",
-    "GM",
-    "BABA",
-    "LULU",
-    "SPY"
+    "SPY",
+    "^TNX"
    ],
    "top_headline": {
-    "title": "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
-    "link": "https://www.fool.com/investing/2026/12/11/if-the-stock-market-crashes-again-history-shows-how-fast-investors-who-kept-buying-got-back-to-even/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 4.7,
+    "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+    "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "impact": 5.1,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "name": "Other Market News",
+   "count": 176,
+   "sentiment": -0.0,
+   "tickers": [
+    "QQQ",
+    "MSFT",
+    "LLY",
+    "PLTR",
+    "BRK-B",
+    "LOVE"
+   ],
+   "top_headline": {
+    "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+    "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
+    "source": "MarketWatch Top",
+    "impact": 4.2,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "name": "Consumer & Retail",
+   "count": 47,
+   "sentiment": 0.16,
+   "tickers": [
+    "AMZN",
+    "QQQ",
+    "GOOGL",
+    "RH",
+    "NFLX",
+    "DIA"
+   ],
+   "top_headline": {
+    "title": "Inflation and retail sales in focus this week as the holiday shopping season heats up",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczNYV1pzVjhIUDB5bloyT3BpdzFqa0JWX2oybk1DNTdPUEpjbTdVN1BlMDJaU19ybk9MN1JSTzFtcFhleW5IN2Q2ZzAyQ0dkNlhqUXBEYl9MTTRFWlJDdDVrMjYtSzFlYWlIMTFzYlBjQ01BakxGakxRdERTcUNWRW5CTkZnUklBNThBbzVGQUhjTVgtd0tKODQ1OA?oc=5",
+    "source": "AP News",
+    "impact": 5.4,
     "sentiment_label": "bullish"
    }
   }
  ],
  "breaking": [
   {
-   "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 4.0,
-   "tickers": [
-    "JPM",
-    "META",
-    "QQQ",
-    "SHOP"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": true
-  },
-  {
-   "title": "Chartstopper: December 11, 2026",
-   "link": "https://www.nasdaq.com/economic-institute/chartstopper-121126",
+   "title": "Johnson & Johnson's DARZALEX FASPRO Shows Long-Term Results In Newly Diagnosed Multiple Myeloma",
+   "link": "https://www.nasdaq.com/articles/johnson-johnsons-darzalex-faspro-shows-long-term-results-newly-diagnosed-multiple-myeloma",
    "source": "Nasdaq Markets",
-   "impact": 5.7,
+   "impact": 2.0,
    "tickers": [
-    "AI"
+    "JNJ"
    ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "source": "CNBC Top News",
-   "impact": 3.4,
+   "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+   "link": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 5.1,
+   "tickers": [
+    "AVGO",
+    "NVDA",
+    "QQQ"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Billionaire Alan Howard’s Brevan Howard Reported a $13.6 Billion 13F Portfolio, and Options Make Up More Than Half of It",
+   "link": "https://247wallst.com/investing/2026/12/12/billionaire-alan-howards-brevan-howard-reported-a-13-6-billion-13f-portfolio-and-options-make-up-more-than-half-of-it/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.7,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
   },
   {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
    "source": "MarketWatch Top",
    "impact": 1.6,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5",
-   "source": "AP News",
-   "impact": 1.5,
+   "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+   "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+   "source": "MarketWatch Top",
+   "impact": 1.7,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Amazon's $5 delivery warning puts shoppers on alert",
-   "link": "https://www.thestreet.com/investing/amazons-5-dollar-delivery-warning?.tsrc=rss",
+   "title": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWp6Wm13RFhtT1J2ZTVDdmZXZ3ptenRaaDhmYzNmS2NvTy1vVnhEM09kQjJ6S2E0eGpCTHlJLVgwbUFDbF9XQXZ1OE95SS13dEhwa3dMUUVzZ25PSEFaNGJ4X2pvUzE1aElyM1RCWFQyc2VBblljUlRISXF6NmtHcmsyaXhjaWw4SkNXSE5peDFTLTZ1QlU4?oc=5",
+   "source": "AP News",
+   "impact": 2.2,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
+   "link": "https://www.fool.com/investing/2026/12/12/broadcom-s-ai-sales-just-surged-245-yet-the-stock-is-still-down-over-30-here-s-the-exact-price-i-d-pay-to-buy-it-for-2027/?.tsrc=rss",
    "source": "Yahoo Finance",
    "impact": 3.6,
    "tickers": [
-    "AMZN"
+    "AVGO"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": true
-  },
-  {
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "source": "MarketWatch Top",
-   "impact": 2.3,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Murder case dropped against freed former Oklahoma death row prisoner featured in 'The Innocent Man'",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSW02TFg3MEt6WFI0bGNQLUlmZzlveERtOTFBZ0gxRVNveDExN1Y1ay1UeV8wQy1SZU5KQzkxcGVQUllpVHdQcGY3Sjl0X3NVQVJzbFpJOEF3NHlFMTQtb3VnVDR1ZE84ekl1c1pQNV9mVUJnV1BXVDl1ZzJRVExURWhNUXJmUGVOeS1PSWZITGNDWjV0OXJ1NGU5MW5kSEZj?oc=5",
-   "source": "AP News",
+   "title": "IonQ Is Up 50% Since Nov. 20. Is This End-of-Year Quantum Rally a Sign for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/12/ionq-is-up-50-since-nov-20-is-this-end-of-year-quantum-rally-a-sign-for-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
    "impact": 2.6,
    "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Why Fortinet Stock Bumped Higher Today",
-   "link": "https://www.nasdaq.com/articles/why-fortinet-stock-bumped-higher-today",
-   "source": "Nasdaq Markets",
-   "impact": 1.5,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "China's NEV retail returns to growth in the first six days of December after 11 monthly declines, as CADA puts dealer stock at an estimated 2.73 million cars",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRXIwZHNYdW1Md3dBSGVvRjh3T0lPOHhRaUNtSXFwaVpPUDRPQXJ5T1JqckRvNUdMUnV6SHRjSk02cTRZTFRodnpJMmxhTF9RV1g1MTZjQWk1VkQ0YXJ1elFDYXpnem1IRF9JNEpweEdxNDlnTExjaWZ2b1ItRkh1dHB2WmdLSC14UFNEZjdUSnJUOUhqYi1jYXZPckhQZjdBWUszY1ZiQ1FvYzRON0tPNkFjRW95cDVkT0ZXelA2d0N0UVFFZmtyOXd6UG5xUEx5bnV5dnlHUjYzN3pkVnNBal9OTTVIY2hUVXppdVlJUnJCc05xcDdYZDRONFJVMzJhMkdWZUg2T052S25VYktBb19YeVgzbXlH?oc=5",
-   "source": "GlobalChinaEV",
-   "impact": 2.8,
-   "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+   "link": "https://www.tikr.com/blog/the-bid-that-carried-this-stock-for-six-weeks-is-gone-tesla-sinks-11-in-a-month-as-spacex-talks-end?ref=yahoofinance&tlnk=yf-261212-6w225rw4&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.1,
+   "tickers": [
+    "TSLA"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": true
   },
   {
-   "title": "Nasdaq Revamps Nasdaq-100 Index, Adds Anthropic, GM, Hilton, Kimberly-Clark, Medline",
-   "link": "https://www.nasdaq.com/articles/nasdaq-revamps-nasdaq-100-index-adds-anthropic-gm-hilton-kimberly-clark-medline",
-   "source": "Nasdaq Markets",
-   "impact": 2.4,
+   "title": "Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?",
+   "link": "https://finance.yahoo.com/energy/articles/tesla-tsla-building-10-billion-171702154.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.1,
    "tickers": [
-    "NDAQ",
+    "TSLA"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": true
+  },
+  {
+   "title": "Apple (AAPL) Deepens Its Ireland Footprint",
+   "link": "https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.9,
+   "tickers": [
+    "AAPL",
+    "TGT"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Netflix Just Won the World Cup Rights for 2030 and 2034",
+   "link": "https://247wallst.com/investing/2026/12/12/netflix-just-won-the-world-cup-rights-for-2030-and-2034/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.6,
+   "tickers": [
+    "AMZN",
+    "NFLX"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": true
+  },
+  {
+   "title": "Cadence Design Systems CEO Sees No AI Spending Impact as Agent Adoption Accelerates",
+   "link": "https://www.nasdaq.com/articles/cadence-design-systems-ceo-sees-no-ai-spending-impact-agent-adoption-accelerates",
+   "source": "Nasdaq Markets",
+   "impact": 2.7,
+   "tickers": [
+    "CDNS",
     "QQQ"
    ],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-   "source": "Reuters",
-   "impact": 3.3,
+   "title": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years",
+   "link": "https://www.fool.com/investing/2026/12/12/prediction-100-a-week-invested-in-spacex-stock-will-be-worth-this-much-in-10-years/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 1.8,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+   "link": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+   "source": "CNBC Top News",
+   "impact": 2.0,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
+   "link": "https://www.tikr.com/blog/sebastian-mallaby-gemini-consumer-reach-alphabet-openai?ref=yahoofinance&tlnk=yf-261212-pxw4f5hv&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.4,
    "tickers": [
-    "CL=F",
-    "QQQ",
-    "SPY",
-    "XLE"
+    "AAPL",
+    "GOOG",
+    "GOOGL",
+    "MSFT",
+    "QQQ"
    ],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "3 Founder Led Stocks With Earnings Growth Up To 38%",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-earnings-011234788.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 4.3,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Mailing holiday gifts? These USPS deadlines could save you from last-minute costs",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbExydjJRV0ZiMTlVUjZBUmlOMVZHTmpMY1kxemIzVVlpQkFvZENBOUtMT0FUQ2tNQmVqTVNEOU45RzQ5eEl0NGxxdVdYVldFVmVWTFlYSFpwUjRkWmFVZzFCMnJhY0JCNFEzWXQ1MlFET3dSdG04Y2JqVGFUbFZyU1hxSERvY1ZubmhPLWQ2Ni10SlFQdHBmNVBYcXNiQzhmRHJxS2JKTXZUektm0gHAAUFVX3lxTE9YcFZlSTJXalIzSlZQLVluR2UzZXBhdzJ3X1hLTXZ3YUs2bU15YjQxRmJDalRYV0Z0WFBHNDVsVzVfRUxwTGZxeVl6MmZmbVczVExxSkhKMHlKclcwak5TcWRnYnJWQm1uM0VrWVdDa0NOZ3FlaEJ6a3hGU2hxSldrQWZ0bVFSSEdiT1k4SXpZaE1rbjdtUVI1bjBQbEJBazltamJrVU9aYkRtbEFMT3pMaXFfN0FYWl9qeUh3Ny1TNA?oc=5",
-   "source": "KOLD",
-   "impact": 2.4,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": true
   },
   {
-   "title": "Chewy (CHWY) Raised Its Full Year Outlook After A Strong Q3",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGhOTHdRSXc1RlpZN0hpc1IyNHJaeE1ud1E2QlhhZEJMbW5MczIyRmJJWGhRbWl2ZFlVZllESHpUMTk4VGNQSVZYQ1k1a3FhcTM0WHlEY01DMkhNWE9DenU0WDNNZ0hYQUNfeUJqSmF1bHA1alA1QmNwQTJLb1hWNUViLW1sV29rRzVQbWFjbGJHRnBvdTJKQmpSQlFoYXMxQWFyYzNOMUJnQmlnUllHSFd5QVJtNzVz0gG-AUFVX3lxTE9iQ296QmpjTkdNNERRTmw5aTgxRDRvaWZ3M3dGcjd1cGU3allOTGNkS09SbVZmeGJzZlVab0VPUG9teTJvUEY0amliTGwyaUlYMzFwc1FUYkUyc0FWUkhEVkJkTUQ0S3BiWDBnZXpmQjFIalJ0c1dzVkhmYlFjWURNQ1FnVVc0WUdESDF4S0I5WkhsbThSUlAxM1VJN3hpN2ZGWEJGZHNWbjhqVExTX2dVcW5BQWRKVmd6eTRHa2c?oc=5",
-   "source": "Simply Wall St",
-   "impact": 2.5,
-   "tickers": [
-    "CHWY"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-   "source": "MarketWatch Top",
-   "impact": 2.5,
-   "tickers": [
-    "NFLX"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Why Howmet Aerospace Soared Almost 6% Skyward on Friday",
-   "link": "https://www.nasdaq.com/articles/why-howmet-aerospace-soared-almost-6-skyward-friday",
-   "source": "Nasdaq Markets",
-   "impact": 3.8,
+   "title": "The Democratic Blue Wave in November Raises a New Concern for the Trump Bull Market (and It Has Nothing to Do With the Debt Ceiling)",
+   "link": "https://www.fool.com/investing/2026/12/12/democratic-blue-wave-in-november-raises-new-concern-for-trump-bull-market-not-debt-ceiling/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.0,
    "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
   },
   {
-   "title": "Review & Preview: Baby Bounce",
-   "link": "https://finance.yahoo.com/m/4ece2b20-e605-3106-be9d-2ddda54a8dc9/review-%26-preview%3A-baby-bounce.html?.tsrc=rss",
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+   "link": "https://www.fool.com/investing/2026/12/12/prediction-nvidia-stock-worth-this-much-by-end-of-2027/?.tsrc=rss",
    "source": "Yahoo Finance",
    "impact": 2.3,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Judge declines to release girl accused in NYC subway clash that led to Chinese chef’s beating death",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWpMSjJvMEtNa2Zld2VxaU9Gb2JJS1FSMF9FdW16Qk5SMUNZTGVaRTJpTmlEa3FCalRkcXRhTVdoMnI0WkpMdk8yTHA4MXpjSktfOEZLeGd6S2lwdndMQmRhWUJ4UFltWGRDeDV3LTN6TDZaSjljd0FXdThfZGtPOHZqWi1Jc3pXNVpXUXJnTnZlanVEQmx3SnFqWWthQQ?oc=5",
-   "source": "AP News",
-   "impact": 2.6,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 11 09:46 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Wisdom, believed to be the world’s oldest wild bird, spotted by biologist on Hawaiian island",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2ZGSWxXLUgwZFRSQTFxNllRTlRhWmh1Z0tWS095SEZOZDU1a0hzRG03SThTMWQzNEZFQ0VxMDZmeWhNemx6SWtRMUVCX3gxR0lHdnJwQmJpYVRVWDU2RUtzbjhXc0dHcEVzakVuTEptQzEwWGZMYUJZSTRUQjVrd1VmLUl5ZTdBeTVseWZvTlhSSTRIUzZwVzR3OWFRUG8?oc=5",
-   "source": "AP News",
-   "impact": 2.4,
-   "tickers": [],
+   "tickers": [
+    "NVDA"
+   ],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 11 09:46 PM ET",
+   "seen_et": "Dec 12 12:55 PM ET",
    "consumer": false
+  },
+  {
+   "title": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It.",
+   "link": "https://www.fool.com/investing/2026/12/12/quantum-computing-heading-make-or-break-2027-if-only-buy-1-stock-before-it-starts-ionq/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 1.5,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "“Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal",
+   "link": "https://www.tikr.com/blog/fake-news-musk-attacks-merger-report-and-now-teslas-slide-has-shrunk-the-gap-that-killed-the-spacex-deal?ref=yahoofinance&tlnk=yf-261212-m9xpmw58&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.6,
+   "tickers": [
+    "TSLA"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 12 12:55 PM ET",
+   "consumer": true
   }
  ],
  "high_impact": [],
  "watchlist": [
   {
    "ticker": "SPY",
-   "pct": -0.51,
-   "mentions": 31,
-   "sentiment": -0.06,
+   "pct": 0.66,
+   "mentions": 21,
+   "sentiment": -0.08,
    "why": {
-    "title": "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 7.8,
-    "sentiment_label": "bullish"
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "source": "CNBC Markets",
+    "impact": 5.7,
+    "sentiment_label": "neutral"
    }
   },
   {
    "ticker": "^TNX",
-   "pct": -0.16,
-   "mentions": 32,
-   "sentiment": -0.1,
+   "pct": -0.93,
+   "mentions": 21,
+   "sentiment": -0.09,
    "why": {
-    "title": "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html?.tsrc=rss",
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "source": "CNBC Markets",
+    "impact": 5.7,
+    "sentiment_label": "neutral"
+   }
+  },
+  {
+   "ticker": "UPS",
+   "pct": null,
+   "mentions": 14,
+   "sentiment": 0.38,
+   "why": {
+    "title": "Holiday Shipping Challenge: UPS, USPS or FedEx — who delivers the best deal?",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaXBVcmFlcjlPZUZfeHp5dkEtRWdkZzVMVnl2TkhfVk4xclZuNmpYZmcwX3RDVUZ0UnhFd3FkZnV3UHI0eDh5S3FfYnNDX3pnUU1sZ2UybU5BcnlzTWFHSldYbEJMb2k5VGpubl9VQjkyS3VxV3NVckpBY3RlVFRwSTctV3RmUEhkR2VkYUJzOThfb0NvS2I1amVubTNNeUUzQTZyOEQzVDVEZlRjSmNmV2NkVUJuNVNXT1lPY1pkamdpTWpwcVQzSGJlOW1pR3gtd3lucEk0ZGR6OVdOS0tscEVjeUhtRnNxWENnbFZiTjM?oc=5",
+    "source": "WHAS11",
+    "impact": 6.0,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "QQQ",
+   "pct": 1.56,
+   "mentions": 14,
+   "sentiment": 0.0,
+   "why": {
+    "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+    "link": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9&.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 7.8,
+    "impact": 5.1,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "ticker": "FDX",
+   "pct": null,
+   "mentions": 6,
+   "sentiment": 0.37,
+   "why": {
+    "title": "Holiday Shipping Challenge: UPS, USPS or FedEx — who delivers the best deal?",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaXBVcmFlcjlPZUZfeHp5dkEtRWdkZzVMVnl2TkhfVk4xclZuNmpYZmcwX3RDVUZ0UnhFd3FkZnV3UHI0eDh5S3FfYnNDX3pnUU1sZ2UybU5BcnlzTWFHSldYbEJMb2k5VGpubl9VQjkyS3VxV3NVckpBY3RlVFRwSTctV3RmUEhkR2VkYUJzOThfb0NvS2I1amVubTNNeUUzQTZyOEQzVDVEZlRjSmNmV2NkVUJuNVNXT1lPY1pkamdpTWpwcVQzSGJlOW1pR3gtd3lucEk0ZGR6OVdOS0tscEVjeUhtRnNxWENnbFZiTjM?oc=5",
+    "source": "WHAS11",
+    "impact": 6.0,
     "sentiment_label": "bullish"
    }
   },
   {
    "ticker": "NVDA",
    "pct": null,
-   "mentions": 21,
-   "sentiment": -0.18,
+   "mentions": 11,
+   "sentiment": -0.09,
    "why": {
-    "title": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
-    "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-tech-selloff-china-holds/cN5FzBhR9Up?.tsrc=rss",
+    "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+    "link": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9&.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 7.4,
+    "impact": 5.1,
     "sentiment_label": "bearish"
    }
   },
   {
-   "ticker": "UPS",
+   "ticker": "AMZN",
    "pct": null,
-   "mentions": 10,
-   "sentiment": 0.07,
+   "mentions": 8,
+   "sentiment": 0.04,
    "why": {
-    "title": "Holiday Shipping Challenge: UPS, USPS or FedEx — who delivers the best deal?",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNjZFVmEwRHAzUjRENlBLaXhiWExOSkFXZDVNckJNZ1Uwb05helhyTi04S0RlbVdnVzJTYWo0bW1NYmhhMnZ2aTYwdlpuYVoxMTUxX3NiSllheHJsTm85THIwX1R5U1N0RW1hVVAyOHpnckotSmtjV1FjWVE1R080aVd0QkF4QlBmeUdTOHctbXpzcHJiZFdiTFoxMk1PazNmR05sQ1VidV9oWllXZ0xDUWZSS204eERuXzFOWW1BWVJxamZyT3pzYjA5WWhweUNCM1ktYXA0QUQwdXN2dDFGb01rVVhtdTN0Y0NQYVVrNA?oc=5",
-    "source": "kens5.com",
-    "impact": 6.2,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "ticker": "FDX",
-   "pct": null,
-   "mentions": 7,
-   "sentiment": 0.08,
-   "why": {
-    "title": "Holiday Shipping Challenge: UPS, USPS or FedEx — who delivers the best deal?",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNjZFVmEwRHAzUjRENlBLaXhiWExOSkFXZDVNckJNZ1Uwb05helhyTi04S0RlbVdnVzJTYWo0bW1NYmhhMnZ2aTYwdlpuYVoxMTUxX3NiSllheHJsTm85THIwX1R5U1N0RW1hVVAyOHpnckotSmtjV1FjWVE1R080aVd0QkF4QlBmeUdTOHctbXpzcHJiZFdiTFoxMk1PazNmR05sQ1VidV9oWllXZ0xDUWZSS204eERuXzFOWW1BWVJxamZyT3pzYjA5WWhweUNCM1ktYXA0QUQwdXN2dDFGb01rVVhtdTN0Y0NQYVVrNA?oc=5",
-    "source": "kens5.com",
-    "impact": 6.2,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "ticker": "TGT",
-   "pct": null,
-   "mentions": 6,
-   "sentiment": 0.24,
-   "why": {
-    "title": "Tech leads fresh rout across Asian markets as AI fears grow",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
+    "title": "Netflix Just Won the World Cup Rights for 2030 and 2034",
+    "link": "https://247wallst.com/investing/2026/12/12/netflix-just-won-the-world-cup-rights-for-2030-and-2034/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 7.6,
-    "sentiment_label": "neutral"
-   }
-  },
-  {
-   "ticker": "QQQ",
-   "pct": -0.73,
-   "mentions": 4,
-   "sentiment": 0.25,
-   "why": {
-    "title": "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 7.8,
+    "impact": 4.6,
     "sentiment_label": "bullish"
    }
   },
   {
    "ticker": "CL=F",
-   "pct": -5.1,
-   "mentions": 5,
-   "sentiment": -0.55,
+   "pct": -5.75,
+   "mentions": 8,
+   "sentiment": -0.37,
    "why": {
-    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-    "source": "CNBC Markets",
-    "impact": 5.1,
-    "sentiment_label": "neutral"
-   }
-  },
-  {
-   "ticker": "XLE",
-   "pct": -2.16,
-   "mentions": 5,
-   "sentiment": -0.55,
-   "why": {
-    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-    "source": "CNBC Markets",
-    "impact": 5.1,
-    "sentiment_label": "neutral"
-   }
-  },
-  {
-   "ticker": "DIA",
-   "pct": -0.47,
-   "mentions": 3,
-   "sentiment": -0.45,
-   "why": {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 6.0,
+    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+    "source": "Reuters",
+    "impact": 3.1,
     "sentiment_label": "bearish"
    }
   },
   {
-   "ticker": "GC=F",
-   "pct": 0.07,
-   "mentions": 4,
-   "sentiment": -0.1,
+   "ticker": "XLE",
+   "pct": -4.48,
+   "mentions": 8,
+   "sentiment": -0.37,
    "why": {
-    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-    "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-    "source": "MarketWatch Top",
-    "impact": 4.4,
+    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+    "source": "Reuters",
+    "impact": 3.1,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "ticker": "GOOGL",
+   "pct": null,
+   "mentions": 5,
+   "sentiment": 0.08,
+   "why": {
+    "title": "UPS (UPS) Stock Could Be 47% Undervalued After Higher Value Holiday Shipping",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVFZMzFWNzlvSlV0bmk0Rnpfa2I5SVczTFYxczlSalZpM3VEdER4N2JBMGo0b1FqTWJ1a0lpb3A5dzUySnA0VmRfUVd6Y09fYlU5X0pEUHdpMXFoOHVzU0JaX081WmJBX3JFU0pxUDl6LWxNOHhuQVNYSDl1dExOeHdEQzJaM2ZsVmVIOWp1RGxHcnhiaXdjNmo1eUdHNkRwWE5MTGFxWFhNWXlWdU5jZDdEUmNzc0FLWHRQZ3ZpSXFISHFHbU1KWExvclZXTU1KRk1BbEhtZXhuSUHSAeABQVVfeXFMTVV4blVFb1lJM2gzN25BZnJaT0x3TXM5MXVQVUZ3dnNDYmdUaVVLUy1vaGlnNXRWVFNnd3VJc1BkdzB6dnpaS0ZQUTVDOHhWMWR3STRKQWFMS3M4ZDhhWXBabElpR0xDMExJUTRTRlBNR3lfUEY0WU1vYnB1MnVhZ3BybmJfUnEzMHphUWVzR1FqWmlrZWI5VjhuWFN6cGpNbzNYLTB1aU5XTnpKYjN2UVUzWVFfVlNmaGhkdFhDaDgzWjJwbGdGaGN2YnZrLS1pSmZiQk9NSFhEOXNuUkttSF8?oc=5",
+    "source": "Simply Wall St",
+    "impact": 3.9,
     "sentiment_label": "bullish"
    }
   },
   {
    "ticker": "MSFT",
    "pct": null,
-   "mentions": 4,
-   "sentiment": 0.17,
+   "mentions": 6,
+   "sentiment": 0.02,
    "why": {
-    "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html?.tsrc=rss",
+    "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
+    "link": "https://www.tikr.com/blog/sebastian-mallaby-gemini-consumer-reach-alphabet-openai?ref=yahoofinance&tlnk=yf-261212-pxw4f5hv&.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 5.0,
-    "sentiment_label": "bullish"
+    "impact": 3.4,
+    "sentiment_label": "neutral"
    }
   },
   {
-   "ticker": "COST",
+   "ticker": "TSLA",
+   "pct": null,
+   "mentions": 5,
+   "sentiment": -0.22,
+   "why": {
+    "title": "“Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal",
+    "link": "https://www.tikr.com/blog/fake-news-musk-attacks-merger-report-and-now-teslas-slide-has-shrunk-the-gap-that-killed-the-spacex-deal?ref=yahoofinance&tlnk=yf-261212-m9xpmw58&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "impact": 4.6,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "ticker": "TGT",
    "pct": null,
    "mentions": 4,
-   "sentiment": 0.21,
+   "sentiment": 0.03,
    "why": {
-    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-    "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top",
-    "impact": 3.8,
-    "sentiment_label": "bullish"
+    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+    "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+    "source": "CNBC Markets",
+    "impact": 5.1,
+    "sentiment_label": "bearish"
    }
   },
   {
-   "ticker": "GOOGL",
-   "pct": null,
-   "mentions": 4,
-   "sentiment": 0.5,
-   "why": {
-    "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 5.0,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "ticker": "EBAY",
+   "ticker": "AVGO",
    "pct": null,
    "mentions": 2,
-   "sentiment": -0.26,
+   "sentiment": -0.23,
    "why": {
-    "title": "GME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbGx5cmREZzhFakdNZGwtYnI5STUzRVdIUzFVOHpIN0NpRlRkYlF3Mlp4bEtJM0IyQ3lOMUxONHR1MnhjckMzTV9CcXgxQXl5X0RUWDRZTUZZTDRRRTVpUkx6ejlQcXprbjdleTg4dGZJT3c0N21ZRXE2NWNYclBVcklCRVRIVTVYckNFZlVKX0NDRWZjTHZhRmh3cVpKb3lsWEhQWkdFb1JvYXhrZDFkQkpfY3owZXJ2OFFhRGZ4T1ItVTVpbGhBcnBJWGxHWjI3ZnJoakRNUnF5TjFtMDZCN2ZMSVNxb1habzRvaE9wbGhoNndrOG80?oc=5",
-    "source": "TradingView",
-    "impact": 4.9,
+    "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+    "link": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "impact": 5.1,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "ticker": "GC=F",
+   "pct": -0.06,
+   "mentions": 2,
+   "sentiment": -0.17,
+   "why": {
+    "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+    "source": "Reuters",
+    "impact": 3.7,
     "sentiment_label": "bearish"
    }
   }
@@ -802,7 +808,7 @@
  "movers": {
   "mode": "last session (market not in pre-market)",
   "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
-  "fetched_et": "Dec 11 09:45 PM ET",
+  "fetched_et": "Dec 12 12:54 PM ET",
   "gappers": [
    {
     "symbol": "DELL",
@@ -1139,23 +1145,31 @@
   ]
  },
  "economic_calendar": {
-  "source": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)",
-  "fallback": false,
-  "fetched_et": "Dec 11 09:45 PM ET",
+  "source": "RULE-BASED FALLBACK (approximate; live calendar unavailable)",
+  "fallback": true,
+  "fetched_et": "Dec 12 12:54 PM ET",
   "events": [
    {
-    "when_et": "Dec 11 02:00 PM ET",
-    "date": "2026-12-11",
-    "event": "FOMC Member Waller Speaks",
-    "importance": "medium",
+    "date": "2026-12-14",
+    "event": "CPI inflation report window (mid-month, check BLS schedule)",
+    "importance": "high",
+    "when_et": "2026-12-14",
     "forecast": "",
     "previous": ""
    },
    {
-    "when_et": "Dec 11 02:15 PM ET",
-    "date": "2026-12-11",
-    "event": "FOMC Member Cook Speaks",
-    "importance": "low",
+    "date": "2026-12-16",
+    "event": "EIA crude oil inventories, 10:30am ET",
+    "importance": "medium",
+    "when_et": "2026-12-16",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Weekly initial jobless claims, 8:30am ET",
+    "importance": "medium",
+    "when_et": "2026-12-17",
     "forecast": "",
     "previous": ""
    }
@@ -1163,8 +1177,44 @@
  },
  "earnings": {
   "source": "Nasdaq earnings calendar API (api.nasdaq.com), filtered to S&P 500 + watchlist",
-  "fetched_et": "Dec 11 09:45 PM ET",
+  "fetched_et": "Dec 12 12:54 PM ET",
   "events": [
+   {
+    "date": "2026-12-14",
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "time": "AMC (after close)",
+    "eps_forecast": "$1.56",
+    "last_year_eps": "$1.95",
+    "mcap": 292576690000
+   },
+   {
+    "date": "2026-12-15",
+    "symbol": "NDSN",
+    "name": "Nordson Corporation",
+    "time": "AMC (after close)",
+    "eps_forecast": "$3.46",
+    "last_year_eps": "$3.03",
+    "mcap": 17672851500
+   },
+   {
+    "date": "2026-12-16",
+    "symbol": "JBL",
+    "name": "Jabil Inc.",
+    "time": "BMO (pre-market)",
+    "eps_forecast": "$3.54",
+    "last_year_eps": "$2.30",
+    "mcap": 23793281000
+   },
+   {
+    "date": "2026-12-16",
+    "symbol": "LEN",
+    "name": "Lennar Corporation",
+    "time": "AMC (after close)",
+    "eps_forecast": "$1.44",
+    "last_year_eps": "$2.03",
+    "mcap": 18042353700
+   },
    {
     "date": "2026-12-17",
     "symbol": "MU",
@@ -1224,24 +1274,24 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Dec 11 09:46 PM ET",
+  "generated_et": "Dec 12 12:55 PM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3906,
-    "n_directional": 3292,
-    "hit_rate": 47.9,
+    "n_scored": 3858,
+    "n_directional": 3248,
+    "hit_rate": 48.0,
     "ci95": 1.7,
     "corr": -0.026,
     "status": "NO EDGE (≈ coin flip)"
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3845,
-    "n_directional": 3253,
-    "hit_rate": 51.9,
+    "n_scored": 3797,
+    "n_directional": 3209,
+    "hit_rate": 52.0,
     "ci95": 1.7,
-    "corr": 0.008,
+    "corr": 0.01,
     "status": "EDGE?"
    }
   },
@@ -1323,109 +1373,109 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 09:05 PM ET",
-   "newest": "2026-12-12T02:05:02+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 12:06 PM ET",
+   "newest": "2026-12-12T17:06:47+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 11 09:45 PM ET",
+   "fetched_et": "Dec 12 12:54 PM ET",
    "newest_et": "Dec 11 03:37 PM ET",
    "newest": "2026-12-11T20:37:45+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 04:43 PM ET",
-   "newest": "2026-12-11T21:43:24+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 07:00 AM ET",
+   "newest": "2026-12-12T12:00:01+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 09:30 PM ET",
-   "newest": "2026-12-12T02:30:00+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 12:45 PM ET",
+   "newest": "2026-12-12T17:45:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 11 09:45 PM ET",
+   "fetched_et": "Dec 12 12:54 PM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
-   "count": 16,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 09:19 PM ET",
-   "newest": "2026-12-12T02:19:09+00:00"
+   "count": 19,
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 12:36 PM ET",
+   "newest": "2026-12-12T17:36:22+00:00"
   },
   "BBC Business": {
    "ok": true,
    "count": 54,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 07:28 PM ET",
-   "newest": "2026-12-12T00:28:04+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 06:14 AM ET",
+   "newest": "2026-12-12T11:14:55+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 08:16 PM ET",
-   "newest": "2026-12-12T01:16:40+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 10:02 AM ET",
+   "newest": "2026-12-12T15:02:27+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 08:58 PM ET",
-   "newest": "2026-12-12T01:58:00+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 12:24 PM ET",
+   "newest": "2026-12-12T17:24:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 60,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 08:12 PM ET",
-   "newest": "2026-12-12T01:12:00+00:00"
+   "count": 52,
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 09:07 AM ET",
+   "newest": "2026-12-12T14:07:40+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
    "count": 53,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 08:24 PM ET",
-   "newest": "2026-12-12T01:24:55+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 08:47 AM ET",
+   "newest": "2026-12-12T13:47:03+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Dec 11 09:45 PM ET",
+   "fetched_et": "Dec 12 12:54 PM ET",
    "newest_et": "Dec 11 11:00 AM ET",
    "newest": "2026-12-11T16:00:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": true,
    "count": 15,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "newest_et": "Dec 11 09:08 PM ET",
-   "newest": "2026-12-12T02:08:40+00:00"
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "newest_et": "Dec 12 12:41 PM ET",
+   "newest": "2026-12-12T17:41:59+00:00"
   },
   "Yahoo Finance quotes": {
    "ok": true,
    "count": 26,
-   "fetched_et": "Dec 11 09:45 PM ET"
+   "fetched_et": "Dec 12 12:54 PM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
-   "count": 6,
-   "fetched_et": "Dec 11 09:45 PM ET"
+   "count": 10,
+   "fetched_et": "Dec 12 12:54 PM ET"
   },
   "Economic calendar": {
-   "ok": true,
-   "count": 2,
-   "fetched_et": "Dec 11 09:45 PM ET",
-   "note": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)"
+   "ok": false,
+   "count": 3,
+   "fetched_et": "Dec 12 12:54 PM ET",
+   "note": "RULE-BASED FALLBACK (approximate; live calendar unavailable)"
   }
  }
 }
