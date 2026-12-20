@@ -1,8 +1,8 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Dec 20 12:49 PM ET",
- "generated_at": "2026-12-20T12:49:37.439391-05:00",
+ "generated_et": "Dec 20 04:19 PM ET",
+ "generated_at": "2026-12-20T16:19:14.765039-05:00",
  "session": "closed",
  "daily_report": {
   "date": "2026-12-20",
@@ -116,9 +116,9 @@
   {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 46710.41,
-   "pct": -0.72,
-   "asof_et": "Dec 20 12:50 PM ET",
+   "price": 46618.52,
+   "pct": -0.91,
+   "asof_et": "Dec 20 04:15 PM ET",
    "freshness": "delayed"
   },
   {
@@ -380,7 +380,83 @@
  ],
  "breaking": [
   {
-   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "title": "Baltimore UPS Store owner shares tips to stop holiday package theft",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00Qzc1TnE4X3lvNHBTU2NKY1lfdkQ4cFdIR2o4UGhsVk1FaXhfNFY5YVpLb1hxcmgzX3JibUhBeTlTeFZaMXgzcTFlUXhucExEU2Y5bFl3RlpKYk55bG1BZ016V1Z0a195VjZEbEs2R3FyUTd0aHJqWHRlY3o?oc=5",
+   "source": "Baltimore Sun",
+   "impact": 2.8,
+   "tickers": [
+    "UPS"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": true
+  },
+  {
+   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "source": "CNBC Top News",
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+   "link": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.4,
+   "tickers": [
+    "COST"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": true
+  },
+  {
+   "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
+   "link": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "A baby dies of hypothermia in Gaza, and other Mideast news",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv?oc=5",
+   "source": "AP News",
+   "impact": 1.5,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dkaXBhMGhuQnVGMUctd1A2ZGQwdEFESjBFNGloY044UXkybVNIZm1QVl84bk9seTBRTV9kaEExQVNNWmZrNEdFdGROcVFwZDh3cjVhVWV5STJHWjZrQXYxeF9vZkxKSXlLZnB4Z19FTFVuaWI4Qm0wSFBKMkk5QnNDd0FvOTA5a0VVdzBTbHA1ZXRn?oc=5",
+   "source": "AP News",
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
+   "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.5,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
    "source": "CNBC Top News",
    "impact": 2.3,
@@ -388,209 +464,140 @@
     "NVDA"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   },
   {
-   "title": "Baltimore store owner shares tips to prevent holiday package theft",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbHN6OVU4Rm1ieHloUXVpTGtiV0wta3RuWXE2amJmOWVvcDBPVjd5bndzT0tsMTF0TkZhZ2FOcmh2T3IycVlhOTFQLVhBaTJLWXdWLXhTTF9wVE1BS1FXM0NkcE1SZFRNeDZlaHRpZVQtLVpIOHY1dnlCWEJtdGRzQklMV0gtWDJUYldUOXVVc2w2RFlZMnEwZFRjTTF2Y0ZrakE?oc=5",
-   "source": "WBFF",
-   "impact": 2.5,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
-   "link": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/?.tsrc=rss",
+   "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
+   "link": "https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 2.1,
-   "tickers": [
-    "UBER"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
-   "link": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.4,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
-   "link": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 5.1,
-   "tickers": [
-    "BAC"
-   ],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
-   "link": "https://247wallst.com/investing/2026/12/20/cloudflare-cfo-says-its-network-will-have-post-quantum-encryption-by-march-2027-ai-is-accelerating-the-race-against-the-clock/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 5.1,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "US spy powers are set for a temporary extension as Congress gives final approval",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmZEQUZSUmxKNThTNHVKR25oelgzV1c4dUg1b2g2bGlHLWhxaUZnS3g2UXY1SXF2Vnl3NzlyQWtPN2tiUWZNQzNITEVVV1pvazVTbEdMQmdib01vNnhzY0ZZeVJZLXE3Y205YlNWVHNDaGlEZnhrMDQzTlBVZUhtRGRCRU1zV09Yc1dlMXpaLS1nRF95VzFIbXFfbzhxS1lrUHRKWkdB?oc=5",
-   "source": "AP News",
    "impact": 2.4,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   },
   {
-   "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
-   "link": "https://www.fool.com/investing/2026/12/20/stocks-buy-before-2027-power-ai-data-centers-without-waiting-on-grid/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.6,
+   "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+   "source": "AP News",
+   "impact": 2.5,
    "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   },
   {
-   "title": "5 Years After Its IPO, How Is Planet Labs Living Up to the Hype in Fiscal 2027?",
-   "link": "https://www.fool.com/investing/2026/12/20/5-years-after-its-ipo-how-is-planet-labs-living-up-to-the-hype-in-fiscal-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 1.6,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
-   "link": "https://247wallst.com/investing/etf/2026/12/20/a-63-year-old-will-put-400000-into-goldmans-nasdaq-100-premium-income-etf-heres-her-monthly-check-at-its-latest-payout/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.1,
+   "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+   "source": "AP News",
+   "impact": 1.9,
    "tickers": [
-    "GS",
-    "QQQ"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
-   "link": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.8,
-   "tickers": [
-    "MU",
     "NVDA"
    ],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   },
   {
-   "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
-   "link": "https://www.fool.com/investing/2026/12/20/forget-robotaxi-rivian-ai-ambitions-much-bigger-than-you-think/?.tsrc=rss",
+   "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
+   "link": "https://www.fool.com/investing/2026/12/20/2-space-stocks-that-have-lost-more-than-half-their-value-since-may-i-think-both-are-worth-owning-through-2030/?.tsrc=rss",
    "source": "Yahoo Finance",
    "impact": 1.8,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   },
   {
-   "title": "A Fiesta Bowl battle coming between ‘The U’ and the Utes in the CFP quarterfinals",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVQwUlllRER3NDBHcnVNbWEzVzl0U3VNb2c3a2J4X0s1UUpsM3ZiaGJ0eEQ3dldDYUZGUWxFNG1SV000Nkpac1pKaFc2bTc4QlJ0dk8zeW01d3lOOTh0VjBaRlNYQnFnX2kwclpvVGdLalVMM3FaS01uTlpqQ3BsZkg0eWNxQVVuUWxQVzNkcw?oc=5",
+   "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
    "source": "AP News",
-   "impact": 1.8,
+   "impact": 3.0,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   },
   {
-   "title": "GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts",
-   "link": "https://247wallst.com/investing/2026/12/20/gm-stock-its-defense-arm-will-build-tomahawk-missile-parts/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 1.8,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": true
-  },
-  {
-   "title": "Senate passes chip export control legislation, sends package to House",
-   "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.0,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5",
-   "source": "AP News",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source": "CNBC Top News",
    "impact": 1.5,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   },
   {
-   "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
-   "link": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
+   "title": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
+   "link": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 2.2,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
-   "link": "https://www.fool.com/investing/2026/12/20/didn-t-get-anthropic-shares-at-usd74-3-industrial-stocks-that-get-paid-every-time-it-spends-a-dollar-on-data-centers/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 1.9,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Holiday shipping deadlines pass; USPS and local UPS store urge early action",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOajVIYTNIZzlLcTgxa0lNb0JIR0kwU0M0bFBzMkhuYVBDQXQ2M2RtVWNCcG83aEFaalJPbUE0WF95TG5sZXlILTBZNXpHVDMxZnJnMlhXQmZrM0FJVnMtQVNmSzA2WjhDN2JpWWI3S2RvaG1hZ09pQ0VDa1MxY3YxRmhUQWpHYzk2eGNDdE5ZSDc5cGdiWWJPUHd5UXNxaEdZOVVxNWxUOEdRdmF3UzdjVV90YnRoZ0lvYV9wQ0lMWWsxYlktdW53bDkwcVAzVERTZU84bWtoVWpMbVJCeTBKNXA1T0tRQTlVTmdBMzkxRzdwNk9Vbzd2LXVLVkstdw?oc=5",
-   "source": "KOAM News Now",
-   "impact": 4.4,
+   "impact": 5.7,
    "tickers": [
-    "UPS"
+    "UBER"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Holiday shipping deadlines: Walmart, Target, and Amazon",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZQjNETTVVTEROM2MweHMwdWRndFNGcW5BY0lzNW9KM0dCVXpXZFNhLWtsS3ota2RlMVhVSFFLWDhUbWktWTJsRzI0bVowLU5YNmJqVFZ0TEdzR29oS3VEQlRldFItY2RZalcwMkMtTUt4MzZk?oc=5",
+   "source": "khbs",
+   "impact": 5.5,
+   "tickers": [
+    "AMZN",
+    "TGT",
+    "WMT"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": true
   },
   {
-   "title": "Antti Niemi, first Finland-born goalie to win Stanley Cup, dies aged 43",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHpUWDlib2tiNmhwNUVJdVpfLUktSTJ1ZTVtWnE4N1BtYXJOOWVZcTZhelZKYWdIQnZKejhDRGtpQ2VYN1N2ZzFmSzBuME9MR1otRVB5aHVJS3FYcHZCdm45OFVTOHVIVzNob21HRDJfa2pzaUJieDYzcmRBdXZPWFVyX0tmeXVYRlVjRFdTb044c3pRYXFwcGhTYVNjN1RU?oc=5",
+   "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+   "link": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.5,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ?oc=5",
+   "source": "AP News",
+   "impact": 1.9,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREpCc0JrZUlxcXlGMnZHaktEUGhkLUpWWjNvWGp1S3hTS3EzalNma0tDeWE5ajZiQVQ1eGNSZ1RwOENCWGVYRUlDTmxXNVIteVdIRjYwTWhUUHI0WlF5U2ZEandxTDVaYU1mWHJNSW5IMkRudzNjTjJpdnZ6OFF3OFFIal9TeGNwdFhGZmVqc01WbEhzTDdZek1vYU9HX0VrSS0ycEFMR1VlLTlUM1NXaTdzY0VCM1pEZnF3Z0J3?oc=5",
    "source": "AP News",
    "impact": 2.4,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 20 12:51 PM ET",
+   "seen_et": "Dec 20 04:20 PM ET",
+   "consumer": false
+  },
+  {
+   "title": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+   "link": "https://www.fool.com/investing/2026/12/20/wall-street-s-shadow-banks-are-quietly-paying-up-to-11-in-dividends-did-the-fed-just-give-them-a-2027-tailwind/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 6.9,
+   "tickers": [
+    "SPY",
+    "^TNX"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 20 04:20 PM ET",
    "consumer": false
   }
  ],
@@ -795,7 +802,7 @@
  "movers": {
   "mode": "last session (market not in pre-market)",
   "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
-  "fetched_et": "Dec 20 12:50 PM ET",
+  "fetched_et": "Dec 20 04:19 PM ET",
   "gappers": [
    {
     "symbol": "SNDK",
@@ -1134,7 +1141,7 @@
  "economic_calendar": {
   "source": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)",
   "fallback": false,
-  "fetched_et": "Dec 20 12:50 PM ET",
+  "fetched_et": "Dec 20 04:20 PM ET",
   "events": [
    {
     "when_et": "Dec 22 08:15 AM ET",
@@ -1284,12 +1291,12 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Dec 20 12:51 PM ET",
+  "generated_et": "Dec 20 04:20 PM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3743,
-    "n_directional": 3174,
+    "n_scored": 3723,
+    "n_directional": 3156,
     "hit_rate": 47.3,
     "ci95": 1.7,
     "corr": -0.037,
@@ -1297,11 +1304,11 @@
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3598,
-    "n_directional": 3062,
-    "hit_rate": 53.8,
+    "n_scored": 3578,
+    "n_directional": 3044,
+    "hit_rate": 53.7,
     "ci95": 1.8,
-    "corr": 0.011,
+    "corr": 0.012,
     "status": "EDGE?"
    }
   },
@@ -1383,96 +1390,96 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 20 12:49 PM ET",
-   "newest_et": "Dec 20 12:39 PM ET",
-   "newest": "2026-12-20T17:39:54+00:00"
+   "fetched_et": "Dec 20 04:19 PM ET",
+   "newest_et": "Dec 20 04:03 PM ET",
+   "newest": "2026-12-20T21:03:41+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 20 12:49 PM ET",
+   "fetched_et": "Dec 20 04:19 PM ET",
    "newest_et": "Dec 17 10:58 PM ET",
    "newest": "2026-12-18T03:58:03+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 20 12:49 PM ET",
+   "fetched_et": "Dec 20 04:19 PM ET",
    "newest_et": "Dec 20 08:08 AM ET",
    "newest": "2026-12-20T13:08:38+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Dec 20 12:49 PM ET",
+   "fetched_et": "Dec 20 04:19 PM ET",
    "newest_et": "Dec 20 12:05 PM ET",
    "newest": "2026-12-20T17:05:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 20 12:49 PM ET",
+   "fetched_et": "Dec 20 04:19 PM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
-   "count": 19,
-   "fetched_et": "Dec 20 12:49 PM ET",
-   "newest_et": "Dec 20 12:28 PM ET",
-   "newest": "2026-12-20T17:28:27+00:00"
+   "count": 20,
+   "fetched_et": "Dec 20 04:19 PM ET",
+   "newest_et": "Dec 20 03:50 PM ET",
+   "newest": "2026-12-20T20:50:02+00:00"
   },
   "BBC Business": {
    "ok": true,
    "count": 49,
-   "fetched_et": "Dec 20 12:49 PM ET",
+   "fetched_et": "Dec 20 04:19 PM ET",
    "newest_et": "Dec 20 04:37 AM ET",
    "newest": "2026-12-20T09:37:08+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 20 12:49 PM ET",
-   "newest_et": "Dec 20 04:25 AM ET",
-   "newest": "2026-12-20T09:25:43+00:00"
+   "fetched_et": "Dec 20 04:19 PM ET",
+   "newest_et": "Dec 20 05:37 AM ET",
+   "newest": "2026-12-20T10:37:50+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 20 12:49 PM ET",
-   "newest_et": "Dec 20 12:13 PM ET",
-   "newest": "2026-12-20T17:13:00+00:00"
+   "fetched_et": "Dec 20 04:19 PM ET",
+   "newest_et": "Dec 20 03:47 PM ET",
+   "newest": "2026-12-20T20:47:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 55,
-   "fetched_et": "Dec 20 12:49 PM ET",
-   "newest_et": "Dec 20 12:36 PM ET",
-   "newest": "2026-12-20T17:36:02+00:00"
+   "count": 51,
+   "fetched_et": "Dec 20 04:19 PM ET",
+   "newest_et": "Dec 20 04:15 PM ET",
+   "newest": "2026-12-20T21:15:44+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
-   "count": 47,
-   "fetched_et": "Dec 20 12:49 PM ET",
-   "newest_et": "Dec 20 08:00 AM ET",
-   "newest": "2026-12-20T13:00:01+00:00"
+   "count": 45,
+   "fetched_et": "Dec 20 04:19 PM ET",
+   "newest_et": "Dec 20 11:14 AM ET",
+   "newest": "2026-12-20T16:14:02+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Dec 20 12:49 PM ET",
+   "fetched_et": "Dec 20 04:19 PM ET",
    "newest_et": "Dec 17 03:30 PM ET",
    "newest": "2026-12-17T20:30:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": false,
    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=12)",
-   "fetched_et": "Dec 20 12:50 PM ET"
+   "fetched_et": "Dec 20 04:19 PM ET"
   },
   "Yahoo Finance quotes": {
    "ok": true,
    "count": 26,
-   "fetched_et": "Dec 20 12:49 PM ET"
+   "fetched_et": "Dec 20 04:19 PM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
@@ -1482,7 +1489,7 @@
   "Economic calendar": {
    "ok": true,
    "count": 16,
-   "fetched_et": "Dec 20 12:50 PM ET",
+   "fetched_et": "Dec 20 04:20 PM ET",
    "note": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)"
   }
  }
