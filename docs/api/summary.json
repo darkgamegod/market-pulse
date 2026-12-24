@@ -1,9 +1,9 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Dec 24 04:30 AM ET",
- "generated_at": "2026-12-24T04:30:15.309091-05:00",
- "session": "pre-market",
+ "generated_et": "Dec 24 11:49 AM ET",
+ "generated_at": "2026-12-24T11:49:27.706110-05:00",
+ "session": "regular",
  "daily_report": {
   "date": "2026-12-24",
   "generated_et": "Thu Dec 24 2026, 04:32 AM ET"
@@ -12,202 +12,210 @@
   {
    "symbol": "ES=F",
    "label": "S&P 500 Fut",
-   "price": 7454.75,
-   "pct": 0.96,
-   "asof_et": "Dec 23 11:55 PM ET",
-   "freshness": "stale"
+   "price": 7488.25,
+   "pct": 0.63,
+   "asof_et": "Dec 24 11:40 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "NQ=F",
    "label": "Nasdaq 100 Fut",
-   "price": 28152.0,
-   "pct": 1.21,
-   "asof_et": "Dec 23 11:55 PM ET",
-   "freshness": "stale"
+   "price": 28330.5,
+   "pct": 0.67,
+   "asof_et": "Dec 24 11:40 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "YM=F",
    "label": "Dow Fut",
-   "price": 50645.0,
-   "pct": 0.94,
-   "asof_et": "Dec 23 11:55 PM ET",
-   "freshness": "stale"
+   "price": 50839.0,
+   "pct": 0.7,
+   "asof_et": "Dec 24 11:40 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "RTY=F",
    "label": "Russell 2000 Fut",
-   "price": 2714.1,
-   "pct": 0.64,
-   "asof_et": "Dec 23 11:55 PM ET",
-   "freshness": "stale"
+   "price": 2724.2,
+   "pct": 0.56,
+   "asof_et": "Dec 24 11:40 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "SPY",
    "label": "SPY",
-   "price": 734.47,
-   "pct": 0.79,
-   "asof_et": "Dec 23 07:55 PM ET",
-   "freshness": "stale"
+   "price": 739.41,
+   "pct": 0.68,
+   "asof_et": "Dec 24 11:50 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "QQQ",
    "label": "QQQ",
-   "price": 676.08,
-   "pct": 1.03,
-   "asof_et": "Dec 23 07:55 PM ET",
-   "freshness": "stale"
+   "price": 681.97,
+   "pct": 0.7,
+   "asof_et": "Dec 24 11:50 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "DIA",
    "label": "DIA",
-   "price": 500.84,
+   "price": 503.9,
    "pct": 0.75,
-   "asof_et": "Dec 23 07:55 PM ET",
-   "freshness": "stale"
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
+  },
+  {
+   "symbol": "IWM",
+   "label": "IWM",
+   "price": 268.37,
+   "pct": 0.6,
+   "asof_et": "Dec 24 11:50 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "^VIX",
    "label": "VIX",
-   "price": 15.6,
-   "pct": -0.51,
-   "asof_et": "Dec 24 04:15 AM ET",
+   "price": 14.92,
+   "pct": -4.85,
+   "asof_et": "Dec 24 11:35 AM ET",
    "freshness": "delayed"
   },
   {
    "symbol": "CL=F",
    "label": "WTI Crude",
-   "price": 80.84,
-   "pct": -4.15,
-   "asof_et": "Dec 23 11:55 PM ET",
-   "freshness": "stale"
+   "price": 80.95,
+   "pct": -0.42,
+   "asof_et": "Dec 24 11:40 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "GC=F",
    "label": "Gold",
-   "price": 3657.5,
-   "pct": 1.39,
-   "asof_et": "Dec 23 11:55 PM ET",
-   "freshness": "stale"
+   "price": 3646.6,
+   "pct": 0.77,
+   "asof_et": "Dec 24 11:35 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "DX-Y.NYB",
    "label": "Dollar Index",
-   "price": 106.26,
-   "pct": 0.14,
-   "asof_et": "Dec 23 11:55 PM ET",
-   "freshness": "stale"
+   "price": 106.1,
+   "pct": -0.25,
+   "asof_et": "Dec 24 11:40 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "^TNX",
    "label": "10Y Yield",
    "price": 5.03,
-   "pct": 0.34,
-   "asof_et": "Dec 23 02:55 PM ET",
-   "freshness": "stale"
+   "pct": 0.04,
+   "asof_et": "Dec 24 11:30 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 48156.45,
-   "pct": 2.46,
-   "asof_et": "Dec 24 04:30 AM ET",
+   "price": 49794.32,
+   "pct": 5.95,
+   "asof_et": "Dec 24 11:50 AM ET",
    "freshness": "delayed"
   },
   {
    "symbol": "XLK",
    "label": "Technology",
-   "price": 166.27,
-   "pct": 0.93,
-   "asof_et": "Dec 23 07:55 PM ET",
-   "freshness": "stale"
+   "price": 167.85,
+   "pct": 0.62,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLF",
    "label": "Financials",
-   "price": 55.57,
-   "pct": 0.58,
-   "asof_et": "Dec 23 07:55 PM ET",
-   "freshness": "stale"
+   "price": 55.94,
+   "pct": 0.75,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLE",
    "label": "Energy",
-   "price": 61.61,
-   "pct": 0.26,
-   "asof_et": "Dec 23 07:55 PM ET",
-   "freshness": "stale"
+   "price": 62.0,
+   "pct": 0.75,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLV",
    "label": "Health Care",
-   "price": 180.03,
-   "pct": 0.83,
-   "asof_et": "Dec 23 07:45 PM ET",
-   "freshness": "stale"
+   "price": 180.98,
+   "pct": 0.68,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLY",
    "label": "Cons. Discretionary",
-   "price": 118.39,
-   "pct": 0.26,
-   "asof_et": "Dec 23 06:00 PM ET",
-   "freshness": "stale"
+   "price": 119.06,
+   "pct": 0.57,
+   "asof_et": "Dec 24 11:50 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLP",
    "label": "Cons. Staples",
-   "price": 88.28,
-   "pct": 0.37,
-   "asof_et": "Dec 23 07:20 PM ET",
-   "freshness": "stale"
+   "price": 88.71,
+   "pct": 0.38,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLI",
    "label": "Industrials",
-   "price": 168.8,
-   "pct": 1.42,
-   "asof_et": "Dec 23 07:45 PM ET",
-   "freshness": "stale"
+   "price": 169.63,
+   "pct": 0.63,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLB",
    "label": "Materials",
-   "price": 49.31,
-   "pct": 0.86,
-   "asof_et": "Dec 23 05:05 PM ET",
-   "freshness": "stale"
+   "price": 49.68,
+   "pct": 0.75,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLU",
    "label": "Utilities",
-   "price": 43.35,
-   "pct": 0.6,
-   "asof_et": "Dec 23 07:50 PM ET",
-   "freshness": "stale"
+   "price": 43.53,
+   "pct": 0.42,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLRE",
    "label": "Real Estate",
-   "price": 44.64,
-   "pct": 0.9,
-   "asof_et": "Dec 23 06:05 PM ET",
-   "freshness": "stale"
+   "price": 44.97,
+   "pct": 0.74,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "XLC",
    "label": "Communication",
-   "price": 116.63,
-   "pct": 0.34,
-   "asof_et": "Dec 23 07:50 PM ET",
-   "freshness": "stale"
+   "price": 117.88,
+   "pct": 1.08,
+   "asof_et": "Dec 24 11:45 AM ET",
+   "freshness": "delayed"
   },
   {
    "symbol": "SMH",
    "label": "Semiconductors",
-   "price": 448.28,
-   "pct": 1.0,
-   "asof_et": "Dec 23 07:55 PM ET",
-   "freshness": "stale"
+   "price": 452.06,
+   "pct": 0.08,
+   "asof_et": "Dec 24 11:50 AM ET",
+   "freshness": "delayed"
   }
  ],
  "top_themes": [
@@ -374,235 +382,246 @@
  ],
  "breaking": [
   {
-   "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
-   "link": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x?.tsrc=rss",
+   "title": "Cyberattacks are driving the next big AI trade",
+   "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+   "source": "MarketWatch Top",
+   "impact": 2.0,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "source": "CNBC Top News",
+   "impact": 3.1,
+   "tickers": [
+    "META"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "impact": 2.1,
+   "tickers": [
+    "META"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "source": "CNBC Top News",
+   "impact": 2.9,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "source": "CNBC Top News",
+   "impact": 2.3,
+   "tickers": [
+    "ABNB"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "SK Hynix Takes Its AI Ambitions in an Unexpected Direction",
+   "link": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.0,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.2,
+   "tickers": [
+    "IWM",
+    "NVDA"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "TomTom’s Buyback Gives Its Turnaround a Year-End Lift",
+   "link": "https://app.moby.co/home/news/news-tomtoms-buyback-gives-its-turnaround-a-year-end-lift?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
    "source": "Yahoo Finance",
    "impact": 2.5,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Toyota and Nissan Are Blurring Japan’s Auto Battle Lines",
+   "link": "https://app.moby.co/home/news/news-toyota-and-nissan-are-blurring-japans-auto-battle-lines?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.0,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
+   "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-here-s-my-top-ai-chip-stock-to-buy-ahead-of-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.9,
+   "tickers": [
+    "AVGO",
+    "MU",
+    "NVDA"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Why XPLR Infrastructure Stock Nearly Doubled Today",
+   "link": "https://www.fool.com/investing/2026/12/24/why-xplr-infrastructure-stock-nearly-doubled-today/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.2,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-corporation-nvda-underweight-position-161048403.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.5,
+   "tickers": [
+    "NVDA",
+    "SPY"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests",
+   "link": "https://www.fool.com/investing/2026/12/24/will-stocks-start-2027-strong-what-25-years-sp-500-history-suggests/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.8,
    "tickers": [
     "SPY"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
+   "seen_et": "Dec 24 11:51 AM ET",
    "consumer": false
   },
   {
-   "title": "Apollo Global Management (APO) Is Leasing $51.3 Billion Of AI Hardware",
-   "link": "https://finance.yahoo.com/technology/ai/articles/apollo-global-management-apo-leasing-091101266.html?.tsrc=rss",
+   "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 4.2,
-   "tickers": [
-    "APO",
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Oil falls as Trump rules out immediate Iran action",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "source": "Reuters",
-   "impact": 3.2,
-   "tickers": [
-    "CL=F",
-    "XLE"
-   ],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
-   "link": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.5,
-   "tickers": [
-    "MSFT"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Here's the Broadcom Stock Price I Expect in 2 Years",
-   "link": "https://www.fool.com/investing/2026/12/24/here-s-the-broadcom-stock-price-i-expect-in-2-years/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.3,
-   "tickers": [
-    "AVGO"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "source": "Reuters",
-   "impact": 7.9,
-   "tickers": [
-    "GC=F",
-    "SPY",
-    "^TNX"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Trump warns China chip curbs bill risks trade war",
-   "link": "http://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 4.1,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
-   "link": "https://stocktwits.com/news-articles/markets/equity/excited-to-join-them-and-support-10-times-more-open-source-ai-hugging-face-ceo-says-nvidia-buyout-on-track/cNdknZWRa7D?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.0,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/seemingly-impossible-william-blair-bullish-082818975.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.2,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "ANT Stock Rally Adds $3.64B In A Day To Daniela Amodei’s Wealth — Here’s How She Stacks Up Against America’s Wealthiest Women",
-   "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-daniela-amodei-net-worth-richest-women-mackenzie-scott/cNdkVn5Ra7M?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.1,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Carlsberg India sparkles on debut, boosts interest in liquor IPOs",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5",
-   "source": "Reuters",
-   "impact": 2.5,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "impact": 2.5,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze",
-   "link": "https://stocktwits.com/news-articles/markets/equity/trump-nvidia-blackwell-chip-exports-beth-kindig-2027-supply-squeeze/cNdkZr9Ra7s?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.7,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Could Nvidia Stock Really Fall to $62 a Share?",
-   "link": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.5,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Former Wall Street Analyst's ONYX Develops Software to Simplify Social Media Content Creation for Businesses",
-   "link": "https://finance.yahoo.com/small-business/articles/former-wall-street-analysts-onyx-071700648.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 4.3,
-   "tickers": [
-    "AAPL",
-    "ONYX"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUppdmVxaG5iNV9TTmpPTFlZV3MtWC16cWZUb2I0Yjc5R3NIYVV3QVhkT0JBUEJ3T3BQdUY2QlVVZk5uNTFWcnFJZTJpSlZBdEVKWmF4QVc0RlZlX252R1Buako4azliV1ZVTzRCeHBkQTByQjRWeDlfMWM1ZloweHRmUWZPR3lNUXB4ajRDRng2WjdieGVOQmtnVVBjZ1lQeFowQXBkSEdVOS1YcHc?oc=5",
-   "source": "AP News",
-   "impact": 2.5,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
-   "link": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.5,
+   "impact": 4.6,
    "tickers": [
     "MSFT",
-    "NVDA"
+    "SPY"
    ],
-   "sentiment_label": "neutral",
-   "seen_et": "Dec 24 04:32 AM ET",
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
    "consumer": false
   },
   {
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "title": "Business is booming in the year-round Christmas town",
+   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
    "source": "CNBC Top News",
    "impact": 1.5,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 24 04:32 AM ET",
+   "seen_et": "Dec 24 11:51 AM ET",
    "consumer": false
   },
   {
-   "title": "US, China trade truce lends Christmas lift to stocks",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "source": "Reuters",
-   "impact": 1.4,
+   "title": "SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet",
+   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-spcx-plans-250-billion-160756850.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.6,
+   "tickers": [
+    "AVGO",
+    "NVDA",
+    "SPCX"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "How Much Further Could HubSpot Stock Fall?",
+   "link": "https://www.trefis.com/stock/hubs/articles/638398/how-much-further-could-hubspot-stock-fall/2026-12-24?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.0,
+   "tickers": [
+    "SPY"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+   "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+   "source": "CNBC Top News",
+   "impact": 2.5,
+   "tickers": [],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+   "link": "https://247wallst.com/investing/2026/12/24/this-magnificent-seven-stock-could-surprise-wall-street-in-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.5,
+   "tickers": [
+    "MSFT"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Dec 24 11:51 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch Top",
+   "impact": 1.7,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Dec 24 04:32 AM ET",
-   "consumer": false
-  },
-  {
-   "title": "India rupee on track for weekly fall, troubled by dollar, corporate flows",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWh6WUc0YzFZOERlTktPVXQwWTFwelJZdXcxTGwyLXgxRzBrNUxwanZuekZMazNoZ1JLZ09UQ3NnYTNnR1B3X1JUQkctMTVGMmpYMEV2by1OMnN0aHRYZkJqUHVNanRrOFJFcXB1NWhWbmFaVFRrVnk4SGpQRG1iS2ZmWmN0QU0xRkVKV3Uyby1xcnFibmtvUkRvWkZuSFI0dUN5VGFjZldLZEgzemc?oc=5",
-   "source": "Reuters",
-   "impact": 2.2,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Dec 24 04:32 AM ET",
+   "seen_et": "Dec 24 11:51 AM ET",
    "consumer": false
   }
  ],
  "high_impact": [
+  {
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "impact": 7.1,
+   "tickers": [
+    "GC=F",
+    "SPY",
+    "^TNX"
+   ]
+  },
   {
    "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
@@ -812,16 +831,348 @@
   }
  ],
  "movers": {
-  "mode": "pre-market (live)",
-  "basis": "pre-market price vs prior close; RVOL = pre-market volume / 20-day avg daily volume",
-  "fetched_et": "Dec 24 04:30 AM ET",
-  "gappers": [],
-  "volume_leaders": []
+  "mode": "last session (market not in pre-market)",
+  "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
+  "fetched_et": "Dec 24 11:50 AM ET",
+  "gappers": [
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 76.44,
+    "gap_pct": 4.49,
+    "day_pct": 0.9,
+    "volume": 11484215,
+    "rvol": 0.61,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "COIN",
+    "name": "Coinbase",
+    "sector": "Financials",
+    "price": 102.09,
+    "gap_pct": 3.03,
+    "day_pct": 3.93,
+    "volume": 3988194,
+    "rvol": 0.38,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "COHR",
+    "name": "Coherent Corp.",
+    "sector": "Information Technology",
+    "price": 260.12,
+    "gap_pct": -1.79,
+    "day_pct": -0.62,
+    "volume": 2052808,
+    "rvol": 0.26,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "GNRC",
+    "name": "Generac",
+    "sector": "Industrials",
+    "price": 241.72,
+    "gap_pct": 1.63,
+    "day_pct": 7.37,
+    "volume": 739724,
+    "rvol": 0.85,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "TPR",
+    "name": "Tapestry, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 130.18,
+    "gap_pct": 1.51,
+    "day_pct": 6.04,
+    "volume": 1498517,
+    "rvol": 0.57,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "ALB",
+    "name": "Albemarle Corporation",
+    "sector": "Materials",
+    "price": 82.92,
+    "gap_pct": -1.45,
+    "day_pct": 0.46,
+    "volume": 411856,
+    "rvol": 0.18,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "sector": "Information Technology",
+    "price": 120.11,
+    "gap_pct": 1.43,
+    "day_pct": 1.95,
+    "volume": 5549036,
+    "rvol": 0.14,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "MRVL",
+    "name": "Marvell Technology",
+    "sector": "Information Technology",
+    "price": 162.27,
+    "gap_pct": -1.38,
+    "day_pct": -1.4,
+    "volume": 3725244,
+    "rvol": 0.14,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "TER",
+    "name": "Teradyne",
+    "sector": "Information Technology",
+    "price": 224.21,
+    "gap_pct": -1.33,
+    "day_pct": -0.96,
+    "volume": 498507,
+    "rvol": 0.15,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "DASH",
+    "name": "DoorDash",
+    "sector": "Consumer Discretionary",
+    "price": 176.86,
+    "gap_pct": 1.29,
+    "day_pct": 1.33,
+    "volume": 450651,
+    "rvol": 0.11,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 394.5,
+    "gap_pct": 1.26,
+    "day_pct": 0.12,
+    "volume": 9334180,
+    "rvol": 0.27,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "MPWR",
+    "name": "Monolithic Power Systems",
+    "sector": "Information Technology",
+    "price": 1454.31,
+    "gap_pct": -1.2,
+    "day_pct": 0.32,
+    "volume": 116332,
+    "rvol": 0.14,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "ULTA",
+    "name": "Ulta Beauty",
+    "sector": "Consumer Discretionary",
+    "price": 612.82,
+    "gap_pct": 1.14,
+    "day_pct": -0.03,
+    "volume": 224813,
+    "rvol": 0.31,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "MTD",
+    "name": "Mettler Toledo",
+    "sector": "Health Care",
+    "price": 1687.83,
+    "gap_pct": 1.03,
+    "day_pct": 1.02,
+    "volume": 12091,
+    "rvol": 0.07,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "APP",
+    "name": "AppLovin",
+    "sector": "Communication Services",
+    "price": 507.49,
+    "gap_pct": 1.02,
+    "day_pct": 2.22,
+    "volume": 1272791,
+    "rvol": 0.22,
+    "asof_et": "2026-12-24 close"
+   }
+  ],
+  "volume_leaders": [
+   {
+    "symbol": "GNRC",
+    "name": "Generac",
+    "sector": "Industrials",
+    "price": 241.72,
+    "gap_pct": 1.63,
+    "day_pct": 7.37,
+    "volume": 739724,
+    "rvol": 0.85,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 76.44,
+    "gap_pct": 4.49,
+    "day_pct": 0.9,
+    "volume": 11484215,
+    "rvol": 0.61,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "TPR",
+    "name": "Tapestry, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 130.18,
+    "gap_pct": 1.51,
+    "day_pct": 6.04,
+    "volume": 1498517,
+    "rvol": 0.57,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "UHS",
+    "name": "Universal Health Services",
+    "sector": "Health Care",
+    "price": 199.54,
+    "gap_pct": 0.47,
+    "day_pct": 2.08,
+    "volume": 319177,
+    "rvol": 0.45,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "COIN",
+    "name": "Coinbase",
+    "sector": "Financials",
+    "price": 102.09,
+    "gap_pct": 3.03,
+    "day_pct": 3.93,
+    "volume": 3988194,
+    "rvol": 0.38,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "EBAY",
+    "name": "eBay Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 98.89,
+    "gap_pct": 0.3,
+    "day_pct": 0.6,
+    "volume": 1906282,
+    "rvol": 0.35,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "WYNN",
+    "name": "Wynn Resorts",
+    "sector": "Consumer Discretionary",
+    "price": 81.14,
+    "gap_pct": 0.41,
+    "day_pct": 2.85,
+    "volume": 539559,
+    "rvol": 0.34,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "SNDK",
+    "name": "Sandisk",
+    "sector": "Information Technology",
+    "price": 88.75,
+    "gap_pct": -0.98,
+    "day_pct": 1.65,
+    "volume": 36307008,
+    "rvol": 0.32,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "ULTA",
+    "name": "Ulta Beauty",
+    "sector": "Consumer Discretionary",
+    "price": 612.82,
+    "gap_pct": 1.14,
+    "day_pct": -0.03,
+    "volume": 224813,
+    "rvol": 0.31,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "SMCI",
+    "name": "Supermicro",
+    "sector": "Information Technology",
+    "price": 27.81,
+    "gap_pct": -0.47,
+    "day_pct": 1.48,
+    "volume": 9673530,
+    "rvol": 0.3,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "sector": "Information Technology",
+    "price": 142.31,
+    "gap_pct": -0.55,
+    "day_pct": 1.07,
+    "volume": 78892650,
+    "rvol": 0.29,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "TGT",
+    "name": "Target Corporation",
+    "sector": "Consumer Staples",
+    "price": 159.34,
+    "gap_pct": 0.23,
+    "day_pct": -0.65,
+    "volume": 1174500,
+    "rvol": 0.29,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "AXON",
+    "name": "Axon Enterprise",
+    "sector": "Industrials",
+    "price": 449.59,
+    "gap_pct": 0.67,
+    "day_pct": 6.05,
+    "volume": 415515,
+    "rvol": 0.28,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "CPAY",
+    "name": "Corpay",
+    "sector": "Financials",
+    "price": 470.17,
+    "gap_pct": 0.25,
+    "day_pct": 0.92,
+    "volume": 185020,
+    "rvol": 0.28,
+    "asof_et": "2026-12-24 close"
+   },
+   {
+    "symbol": "CPRT",
+    "name": "Copart",
+    "sector": "Industrials",
+    "price": 33.94,
+    "gap_pct": 0.25,
+    "day_pct": 0.34,
+    "volume": 4164348,
+    "rvol": 0.27,
+    "asof_et": "2026-12-24 close"
+   }
+  ]
  },
  "economic_calendar": {
   "source": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)",
   "fallback": false,
-  "fetched_et": "Dec 24 04:31 AM ET",
+  "fetched_et": "Dec 24 11:50 AM ET",
   "events": [
    {
     "when_et": "Dec 25 08:00 AM ET",
@@ -851,97 +1202,97 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Dec 24 04:32 AM ET",
+  "generated_et": "Dec 24 11:51 AM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3934,
-    "n_directional": 3340,
-    "hit_rate": 47.8,
+    "n_scored": 3941,
+    "n_directional": 3345,
+    "hit_rate": 48.0,
     "ci95": 1.7,
-    "corr": -0.043,
+    "corr": -0.041,
     "status": "NO EDGE (≈ coin flip)"
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3798,
-    "n_directional": 3243,
-    "hit_rate": 54.2,
+    "n_scored": 3833,
+    "n_directional": 3276,
+    "hit_rate": 54.7,
     "ci95": 1.7,
-    "corr": 0.003,
+    "corr": 0.005,
     "status": "EDGE?"
    }
   },
   "status": "MEASURED",
   "recent": [
    {
-    "ticker": "UPS",
-    "sentiment": 0.361,
-    "title": "'We were ready to face ups and downs': Xabi Alonso rates first six months in charge of Chelsea",
-    "r1h": -0.176,
-    "r1d": null
-   },
-   {
-    "ticker": "GOOGL",
-    "sentiment": 0.361,
-    "title": "'We were ready to face ups and downs': Xabi Alonso rates first six months in charge of Chelsea",
-    "r1h": -0.004,
-    "r1d": null
-   },
-   {
-    "ticker": "META",
-    "sentiment": 0.557,
-    "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-    "r1h": -0.02,
-    "r1d": null
-   },
-   {
-    "ticker": "C",
-    "sentiment": 0.557,
-    "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-    "r1h": -0.237,
-    "r1d": null
-   },
-   {
-    "ticker": "ABNB",
-    "sentiment": 0.557,
-    "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-    "r1h": 0.553,
-    "r1d": null
-   },
-   {
-    "ticker": "GS",
-    "sentiment": 0.751,
-    "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-    "r1h": -0.077,
-    "r1d": null
-   },
-   {
-    "ticker": "IWM",
-    "sentiment": 0.848,
-    "title": "Holiday retail stocks: Revolve, Buckle, and small-cap value picks screened",
-    "r1h": 0.274,
-    "r1d": null
-   },
-   {
-    "ticker": "SPY",
-    "sentiment": -0.052,
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "r1h": 0.102,
-    "r1d": null
-   },
-   {
-    "ticker": "COIN",
-    "sentiment": -0.052,
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "r1h": 0.254,
+    "ticker": "MSFT",
+    "sentiment": -0.527,
+    "title": "Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI",
+    "r1h": 0.089,
     "r1d": null
    },
    {
     "ticker": "AMZN",
-    "sentiment": 0.878,
-    "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-    "r1h": 0.176,
+    "sentiment": -0.25,
+    "title": "New York Liberty general manager arrested on charge of taking Amazon driver's phone after argument",
+    "r1h": 0.014,
+    "r1d": null
+   },
+   {
+    "ticker": "MSFT",
+    "sentiment": 0.743,
+    "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+    "r1h": 0.089,
+    "r1d": null
+   },
+   {
+    "ticker": "AMZN",
+    "sentiment": 0.751,
+    "title": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
+    "r1h": 0.014,
+    "r1d": null
+   },
+   {
+    "ticker": "AAPL",
+    "sentiment": 0.863,
+    "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+    "r1h": 0.076,
+    "r1d": null
+   },
+   {
+    "ticker": "SPY",
+    "sentiment": 0.758,
+    "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+    "r1h": 0.008,
+    "r1d": null
+   },
+   {
+    "ticker": "AMZN",
+    "sentiment": 0.784,
+    "title": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
+    "r1h": 0.014,
+    "r1d": null
+   },
+   {
+    "ticker": "XLE",
+    "sentiment": -0.25,
+    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+    "r1h": 0.163,
+    "r1d": null
+   },
+   {
+    "ticker": "NVDA",
+    "sentiment": 0.813,
+    "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+    "r1h": -0.058,
+    "r1d": null
+   },
+   {
+    "ticker": "MSFT",
+    "sentiment": 0.813,
+    "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+    "r1h": 0.089,
     "r1d": null
    }
   ]
@@ -950,96 +1301,96 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 24 03:48 AM ET",
-   "newest": "2026-12-24T08:48:09+00:00"
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 11:44 AM ET",
+   "newest": "2026-12-24T16:44:04+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 24 04:30 AM ET",
+   "fetched_et": "Dec 24 11:49 AM ET",
    "newest_et": "Dec 24 01:41 AM ET",
    "newest": "2026-12-24T06:41:17+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 24 04:30 AM ET",
+   "fetched_et": "Dec 24 11:49 AM ET",
    "newest_et": "Dec 23 08:51 AM ET",
    "newest": "2026-12-23T13:51:38+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 24 03:03 AM ET",
-   "newest": "2026-12-24T08:03:00+00:00"
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 11:46 AM ET",
+   "newest": "2026-12-24T16:46:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Dec 24 04:30 AM ET",
+   "fetched_et": "Dec 24 11:49 AM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 24 04:17 AM ET",
-   "newest": "2026-12-24T09:17:50+00:00"
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 11:33 AM ET",
+   "newest": "2026-12-24T16:33:47+00:00"
   },
   "BBC Business": {
    "ok": true,
    "count": 50,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 24 02:51 AM ET",
-   "newest": "2026-12-24T07:51:44+00:00"
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 11:40 AM ET",
+   "newest": "2026-12-24T16:40:54+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 24 04:08 AM ET",
-   "newest": "2026-12-24T09:08:30+00:00"
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 10:31 AM ET",
+   "newest": "2026-12-24T15:31:26+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 24 02:16 AM ET",
-   "newest": "2026-12-24T07:16:00+00:00"
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 10:50 AM ET",
+   "newest": "2026-12-24T15:50:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 34,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 23 10:56 PM ET",
-   "newest": "2026-12-24T03:56:08+00:00"
+   "count": 37,
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 10:30 AM ET",
+   "newest": "2026-12-24T15:30:09+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
-   "count": 37,
-   "fetched_et": "Dec 24 04:30 AM ET",
-   "newest_et": "Dec 23 10:59 PM ET",
-   "newest": "2026-12-24T03:59:32+00:00"
+   "count": 36,
+   "fetched_et": "Dec 24 11:49 AM ET",
+   "newest_et": "Dec 24 09:03 AM ET",
+   "newest": "2026-12-24T14:03:47+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Dec 24 04:30 AM ET",
+   "fetched_et": "Dec 24 11:49 AM ET",
    "newest_et": "Dec 21 04:00 PM ET",
    "newest": "2026-12-21T21:00:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": false,
    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=12)",
-   "fetched_et": "Dec 24 04:30 AM ET"
+   "fetched_et": "Dec 24 11:50 AM ET"
   },
   "Yahoo Finance quotes": {
    "ok": true,
-   "count": 25,
-   "fetched_et": "Dec 24 04:30 AM ET"
+   "count": 26,
+   "fetched_et": "Dec 24 11:49 AM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
@@ -1049,7 +1400,7 @@
   "Economic calendar": {
    "ok": true,
    "count": 1,
-   "fetched_et": "Dec 24 04:31 AM ET",
+   "fetched_et": "Dec 24 11:50 AM ET",
    "note": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)"
   }
  }
