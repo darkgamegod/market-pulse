@@ -1,12 +1,12 @@
 {
  "schema": "market-pulse/summary@1",
  "disclaimer": "Educational research only - not financial advice. Automated heuristics; may be wrong or delayed.",
- "generated_et": "Jan 01 10:39 PM ET",
- "generated_at": "2027-01-01T22:39:48.512508-05:00",
+ "generated_et": "Jan 02 05:53 AM ET",
+ "generated_at": "2027-01-02T05:53:07.045379-05:00",
  "session": "closed",
  "daily_report": {
-  "date": "2027-01-01",
-  "generated_et": "Fri Jan 01 2027, 04:51 AM ET"
+  "date": "2027-01-02",
+  "generated_et": "Sat Jan 02 2027, 05:54 AM ET"
  },
  "snapshot": [
   {
@@ -116,9 +116,9 @@
   {
    "symbol": "BTC-USD",
    "label": "Bitcoin",
-   "price": 47294.6,
-   "pct": -4.11,
-   "asof_et": "Jan 01 10:40 PM ET",
+   "price": 47115.65,
+   "pct": -0.49,
+   "asof_et": "Jan 02 05:50 AM ET",
    "freshness": "delayed"
   },
   {
@@ -221,14 +221,14 @@
  "top_themes": [
   {
    "name": "Fed & Rates",
-   "count": 37,
-   "sentiment": 0.02,
+   "count": 31,
+   "sentiment": -0.01,
    "tickers": [
     "^TNX",
     "SPY",
-    "TGT",
     "CL=F",
     "XLE",
+    "TGT",
     "DIA"
    ],
    "top_headline": {
@@ -241,13 +241,14 @@
   },
   {
    "name": "Inflation & Macro Data",
-   "count": 23,
-   "sentiment": 0.09,
+   "count": 24,
+   "sentiment": 0.05,
    "tickers": [
-    "^TNX",
     "SPY",
-    "TGT",
+    "^TNX",
     "DIA",
+    "TGT",
+    "QQQ",
     "UPS"
    ],
    "top_headline": {
@@ -260,48 +261,28 @@
   },
   {
    "name": "Trade, Tariffs & Geopolitics",
-   "count": 66,
-   "sentiment": -0.08,
-   "tickers": [
-    "^TNX",
-    "SPY",
-    "CL=F",
-    "XLE",
-    "TSLA",
-    "TGT"
-   ],
-   "top_headline": {
-    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-    "source": "CNBC Markets",
-    "impact": 5.6,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "name": "Energy & Commodities",
-   "count": 25,
-   "sentiment": -0.08,
+   "count": 76,
+   "sentiment": -0.16,
    "tickers": [
     "CL=F",
     "XLE",
-    "SPY",
     "^TNX",
-    "GC=F",
-    "TSLA"
+    "SPY",
+    "TGT",
+    "GC=F"
    ],
    "top_headline": {
-    "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5",
+    "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
     "source": "Reuters",
-    "impact": 5.0,
+    "impact": 6.1,
     "sentiment_label": "bearish"
    }
   },
   {
    "name": "Banks & Credit",
    "count": 15,
-   "sentiment": 0.19,
+   "sentiment": 0.28,
    "tickers": [
     "SPY",
     "^TNX",
@@ -316,56 +297,56 @@
    }
   },
   {
-   "name": "Earnings & Guidance",
-   "count": 28,
-   "sentiment": 0.21,
+   "name": "Energy & Commodities",
+   "count": 26,
+   "sentiment": -0.15,
    "tickers": [
+    "CL=F",
+    "XLE",
     "SPY",
     "^TNX",
-    "FDX",
-    "UPS",
-    "NKE",
-    "UBER"
+    "GC=F",
+    "BTC-USD"
    ],
    "top_headline": {
-    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-    "source": "CNBC Markets",
-    "impact": 5.6,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "name": "Other Market News",
-   "count": 189,
-   "sentiment": 0.05,
-   "tickers": [
-    "GOOGL",
-    "DIS",
-    "GM",
-    "META",
-    "AAPL",
-    "MU"
-   ],
-   "top_headline": {
-    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-    "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
-    "source": "CNBC Top News",
+    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+    "source": "Reuters",
     "impact": 4.3,
     "sentiment_label": "bearish"
    }
   },
   {
+   "name": "Other Market News",
+   "count": 174,
+   "sentiment": 0.03,
+   "tickers": [
+    "MSFT",
+    "DIS",
+    "COST",
+    "SPY",
+    "TSLA",
+    "GM"
+   ],
+   "top_headline": {
+    "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+    "link": "https://www.fool.com/investing/2027/01/02/the-3-best-etfs-to-buy-for-2027-in-case-the-sell-off-comes-back/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "impact": 4.3,
+    "sentiment_label": "neutral"
+   }
+  },
+  {
    "name": "Consumer & Retail",
    "count": 44,
-   "sentiment": 0.16,
+   "sentiment": 0.24,
    "tickers": [
     "WMT",
-    "GOOGL",
-    "AMZN",
-    "CHWY",
     "DIA",
-    "NVDA"
+    "NVDA",
+    "^TNX",
+    "TSLA",
+    "AMZN"
    ],
    "top_headline": {
     "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -374,229 +355,250 @@
     "impact": 4.6,
     "sentiment_label": "bullish"
    }
+  },
+  {
+   "name": "Earnings & Guidance",
+   "count": 27,
+   "sentiment": 0.38,
+   "tickers": [
+    "SPY",
+    "^TNX",
+    "NKE",
+    "UBER",
+    "UNH"
+   ],
+   "top_headline": {
+    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "source": "CNBC Markets",
+    "impact": 5.6,
+    "sentiment_label": "bullish"
+   }
   }
  ],
  "breaking": [
   {
-   "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
-   "source": "AP News",
-   "impact": 3.6,
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "impact": 5.1,
    "tickers": [],
    "sentiment_label": "bearish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
-   "link": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 2.7,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Here’s where things stand as US and Israel attack Iran and Tehran responds",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
-   "source": "AP News",
-   "impact": 2.4,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5",
-   "source": "AP News",
-   "impact": 3.6,
-   "tickers": [],
-   "sentiment_label": "bearish",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-   "source": "AP News",
-   "impact": 1.5,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "source": "MarketWatch Top",
-   "impact": 3.5,
-   "tickers": [
-    "BTC-USD",
-    "CL=F",
-    "COIN",
-    "XLE"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
-   "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
-   "source": "Yahoo Finance",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "source": "CNBC Top News",
    "impact": 2.3,
-   "tickers": [
-    "NVDA"
-   ],
-   "sentiment_label": "bullish",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
-   "source": "AP News",
-   "impact": 2.2,
    "tickers": [],
    "sentiment_label": "bearish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "source": "CNBC Top News",
    "impact": 3.1,
    "tickers": [],
    "sentiment_label": "bearish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
-   "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 3.6,
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "source": "CNBC Top News",
+   "impact": 2.5,
    "tickers": [
-    "COST",
-    "MSFT",
-    "MU"
+    "CL=F",
+    "XLE"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell",
+   "link": "https://www.fool.com/investing/2027/01/02/2-reasons-to-buy-nvidia-stock-in-the-new-year-and-1-reason-to-sell/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.4,
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
+   "link": "https://www.fool.com/investing/2027/01/02/warren-buffett-said-buy-vanguard-index-fund-turn-500-to-961100/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 3.1,
+   "tickers": [
+    "SPY"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+   "link": "https://www.fool.com/investing/2027/01/02/nvidia-stock-investors-got-great-news-wall-street/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.1,
+   "tickers": [
+    "NVDA"
    ],
    "sentiment_label": "bullish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
-   "source": "Reuters",
+   "title": "Gary Black Compares Tesla Bulls To Titanic Captain, Says Robotaxi Success Isn't Enough To Save TSLA Stock — 'Never Saw The Giant Iceberg'",
+   "link": "https://stocktwits.com/news-articles/markets/equity/gary-black-tesla-bulls-titanic-captain-robotaxi-not-enough-save-tsla-stock/cAuXvAyRaW0?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.4,
+   "tickers": [
+    "TSLA"
+   ],
+   "sentiment_label": "bullish",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": true
+  },
+  {
+   "title": "Prediction: AMD Will Be a $1 Trillion Company in 2027",
+   "link": "https://www.fool.com/investing/2027/01/02/prediction-amd-will-be-a-usd1-trillion-company-in-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.2,
+   "tickers": [
+    "AMD"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+   "source": "AP News",
+   "impact": 4.2,
+   "tickers": [
+    "TGT"
+   ],
+   "sentiment_label": "bearish",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "The 4 Best Growth Stocks to Buy for 2027 If You're Done With Chip Stocks",
+   "link": "https://www.fool.com/investing/2027/01/02/the-4-best-growth-stocks-to-buy-for-2027-if-you-re-done-with-chip-stocks/?.tsrc=rss",
+   "source": "Yahoo Finance",
    "impact": 2.4,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
-   "link": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/?.tsrc=rss",
+   "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027",
+   "link": "https://www.fool.com/investing/2027/01/02/new-inflation-report-portends-disaster-for-donald-trump-economy-and-ai-driven-bull-market-in-2027/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 3.6,
+   "impact": 3.9,
+   "tickers": [],
+   "sentiment_label": "bearish",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+   "link": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.2,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
-   "link": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh&.tsrc=rss",
+   "title": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger.",
+   "link": "https://www.fool.com/investing/2027/01/02/will-nvidia-stock-get-back-to-240-in-2027-this-wall-street-analyst-says-think-bigger/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 1.9,
-   "tickers": [
-    "GLW"
-   ],
-   "sentiment_label": "neutral",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 1.9,
+   "impact": 2.2,
    "tickers": [
     "NVDA"
    ],
    "sentiment_label": "neutral",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "JetBlue flight lands in Florida with nose gear up",
-   "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
-   "source": "CNBC Top News",
-   "impact": 1.4,
-   "tickers": [],
-   "sentiment_label": "neutral",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
-   "source": "AP News",
-   "impact": 2.1,
-   "tickers": [],
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "source": "Reuters",
+   "impact": 4.3,
+   "tickers": [
+    "CL=F",
+    "XLE"
+   ],
    "sentiment_label": "bearish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
-   "link": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "impact": 1.9,
-   "tickers": [],
-   "sentiment_label": "bullish",
-   "seen_et": "Jan 01 10:41 PM ET",
-   "consumer": false
-  },
-  {
-   "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
-   "source": "AP News",
-   "impact": 1.4,
+   "title": "US Small Businesses Urged to Review Shipping Costs as Major Carriers Raise Rates in 2027",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnNUaHZfYTI2NGRuZWdwNF9rN2xMUnVzN28zSXM1d01SaVpVOS02bzVzSVR6YnU1ZU84ckRsUXZVeXdYZ2lxeEE4WUR2aUxtZ0FqaWZmZGV2ekZ1ci05YWI4Q3pUUGlyc0F6Nmg0QVk0bHdDZmQxMDU4SWJLSWlPVFFSMDFEY2NDNDk2YXNJQlNxY2k1em0xNThmcEVtdDB2VUpWN1BIT1o4RzBxRjdSR3VtMEc?oc=5",
+   "source": "The National Law Review",
+   "impact": 3.1,
    "tickers": [],
    "sentiment_label": "neutral",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": true
+  },
+  {
+   "title": "Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?",
+   "link": "https://www.fool.com/investing/2027/01/02/broadcom-s-ai-business-is-growing-at-a-245-pace-is-the-stock-still-a-buy-for-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 2.1,
+   "tickers": [
+    "AVGO"
+   ],
+   "sentiment_label": "neutral",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Carr throws 3 TDs after long layoff as Notre Dame beats Iowa in Cotton to move into CFP semifinals",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlZLVWpOaWZYa25yTEVZLVY3S2pKRzhZaFVQUHZJYjljS253Z3lGWnNjM1B5NnZSam9TY0VDQUxUT21tZW8xTVJjMWo2WVlvTU5WZHFYS0t6dUJPNm1kTjQ5YjFzV0ZyV0N5aGNpeWNPSTQ1UnpzbDdBZHBsY2twM0JVV25YT0NIMnJYLTBzX25rQjZKeWJ1LVJIXzY3Zw?oc=5",
-   "source": "AP News",
+   "title": "Here's How Many Shares of Realty Income You'd Need for $500 in Monthly Dividends",
+   "link": "https://www.fool.com/investing/2027/01/02/heres-how-many-shares-of-realty-income-youd-need-for-500-in-monthly-dividends/?.tsrc=rss",
+   "source": "Yahoo Finance",
    "impact": 2.0,
    "tickers": [],
    "sentiment_label": "bullish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   },
   {
-   "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
-   "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+   "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says — 'Scaling Laws' Are Back",
+   "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-grok-5-trigger-ai-compute-boom-gavin-baker/cAuXrQRRaWX?.tsrc=rss",
    "source": "Yahoo Finance",
-   "impact": 3.7,
+   "impact": 2.6,
    "tickers": [
-    "GOOGL",
-    "META",
-    "MSFT",
     "TSLA"
    ],
-   "sentiment_label": "bearish",
-   "seen_et": "Jan 01 10:41 PM ET",
+   "sentiment_label": "bullish",
+   "seen_et": "Jan 02 05:54 AM ET",
+   "consumer": false
+  },
+  {
+   "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+   "link": "https://www.fool.com/investing/2027/01/02/the-3-best-etfs-to-buy-for-2027-in-case-the-sell-off-comes-back/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "impact": 4.3,
+   "tickers": [],
+   "sentiment_label": "neutral",
+   "seen_et": "Jan 02 05:54 AM ET",
    "consumer": false
   }
  ],
@@ -605,8 +607,8 @@
   {
    "ticker": "^TNX",
    "pct": 2.85,
-   "mentions": 25,
-   "sentiment": -0.07,
+   "mentions": 22,
+   "sentiment": -0.06,
    "why": {
     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -619,7 +621,7 @@
    "ticker": "SPY",
    "pct": -0.98,
    "mentions": 22,
-   "sentiment": -0.02,
+   "sentiment": 0.0,
    "why": {
     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -631,60 +633,47 @@
   {
    "ticker": "CL=F",
    "pct": 5.91,
-   "mentions": 19,
-   "sentiment": -0.04,
+   "mentions": 18,
+   "sentiment": -0.19,
    "why": {
-    "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5",
+    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
     "source": "Reuters",
-    "impact": 5.0,
+    "impact": 4.3,
     "sentiment_label": "bearish"
    }
   },
   {
    "ticker": "XLE",
    "pct": 0.43,
-   "mentions": 19,
-   "sentiment": -0.04,
+   "mentions": 18,
+   "sentiment": -0.19,
    "why": {
-    "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5",
+    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
     "source": "Reuters",
-    "impact": 5.0,
+    "impact": 4.3,
     "sentiment_label": "bearish"
    }
   },
   {
-   "ticker": "GOOGL",
+   "ticker": "NVDA",
    "pct": null,
-   "mentions": 9,
-   "sentiment": 0.02,
+   "mentions": 10,
+   "sentiment": -0.01,
    "why": {
-    "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+    "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+    "link": "https://www.fool.com/investing/2027/01/02/nvidia-stock-investors-got-great-news-wall-street/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 4.7,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "ticker": "UPS",
-   "pct": null,
-   "mentions": 8,
-   "sentiment": -0.15,
-   "why": {
-    "title": "Zacks Industry Outlook Highlights United Parcel Service, FedEx and GXO Logistics",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMm01T2lqU2E1R1hYYk9ZdEhjSThTMENtTVV1eHBpVF9TTmpMYWVDdzB2V0VNV1BYYVktXzJBeUNaVHpMb3VBcDhGYVJVMTRKNzdwTFd2aUZ5cnNJWlFUeWt6aW04aFNzT0ZXSFBZaG13VjhRN0F2dG1EaGlFWkVVT1ZKbVZLVW5NQjFCczJ6cS1PbG5NVGJxYVNheWxWNTlvemdmQXpRZnFSeGlTVTFFUW9Sd3hncVRwMDNTUE1aRWREejg0V3RLd1UwOUU3MFZY?oc=5",
-    "source": "TradingView",
-    "impact": 3.8,
+    "impact": 4.1,
     "sentiment_label": "bullish"
    }
   },
   {
    "ticker": "TGT",
    "pct": null,
-   "mentions": 4,
-   "sentiment": -0.03,
+   "mentions": 6,
+   "sentiment": -0.29,
    "why": {
     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -694,49 +683,10 @@
    }
   },
   {
-   "ticker": "NVDA",
-   "pct": null,
-   "mentions": 6,
-   "sentiment": -0.38,
-   "why": {
-    "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "impact": 4.7,
-    "sentiment_label": "bullish"
-   }
-  },
-  {
-   "ticker": "META",
-   "pct": null,
-   "mentions": 6,
-   "sentiment": -0.02,
-   "why": {
-    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-    "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
-    "source": "CNBC Top News",
-    "impact": 4.3,
-    "sentiment_label": "bearish"
-   }
-  },
-  {
-   "ticker": "FDX",
-   "pct": null,
-   "mentions": 3,
-   "sentiment": 0.23,
-   "why": {
-    "title": "FedEx Closing Shipping Centers in Scottsbluff, North Platte",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcVpGUGNMclBlX09YaER4YWYtVlJQOE9penp2eEl0elNERnFfZ0JHSHFDd0kwNWlVNU90ZE5WRFNJcmF1LVh5N3NaRUpmblNaYjdnaHBZellOVVFLUDl6d05wX0xWc1pyUXVQUzhvMVB5MkRFaGRuOXQ0MjIwdExnNWtFSEpPSU1pVU5WM3ZLZ1docjNzME1adWJKclFNX2o5SkF0VE5hd3R2ZzhnMHhaNlZkeFVMNWJSS1hlNA?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "impact": 3.9,
-    "sentiment_label": "neutral"
-   }
-  },
-  {
    "ticker": "DIA",
    "pct": -1.04,
-   "mentions": 2,
-   "sentiment": 0.0,
+   "mentions": 4,
+   "sentiment": -0.23,
    "why": {
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
@@ -746,28 +696,41 @@
    }
   },
   {
-   "ticker": "AAPL",
+   "ticker": "MSFT",
    "pct": null,
-   "mentions": 3,
-   "sentiment": 0.35,
+   "mentions": 5,
+   "sentiment": 0.39,
    "why": {
-    "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html?.tsrc=rss",
+    "title": "Dan Ives Says Microsoft Is The ‘Most Underrated’ Big Tech Stock, Sees Shares Soaring Over 53% To $700",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-microsoft-stock-most-underrated-msft-stock-price-target-700/cAuXqXKRaWQ?.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 4.1,
+    "impact": 3.7,
     "sentiment_label": "bullish"
    }
   },
   {
    "ticker": "GC=F",
    "pct": 1.79,
-   "mentions": 2,
-   "sentiment": -0.06,
+   "mentions": 3,
+   "sentiment": -0.1,
    "why": {
     "title": "Gold falls as dollar firms, traders eye Fed minutes",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
     "source": "Reuters",
     "impact": 3.8,
+    "sentiment_label": "bearish"
+   }
+  },
+  {
+   "ticker": "UPS",
+   "pct": null,
+   "mentions": 5,
+   "sentiment": -0.18,
+   "why": {
+    "title": "UPS Stock’s Bigger Risk Is Its Margin, Not Oil",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbEZEaUI3TFdyem5pdEVWLTBrSWdqTWRObXFFd0NwQ1YxSjl4R2hqY3FsNnNyTF9QRjB5VUd2ZnhvZG1oTlpHN3ZhLWlHNDNhTWtDUXFubEpiMFc2bmNKZWFiSzlDS2hRcmtMbUhMdjRHUEpkZXNFQm03Y09tLTZFUnBjaHBHTEhqX2JjdUlCNXpwMUtkUGxBbTF3bUV4VkdkZHFhMmpXbF8?oc=5",
+    "source": "Trefis",
+    "impact": 2.0,
     "sentiment_label": "bearish"
    }
   },
@@ -785,23 +748,62 @@
    }
   },
   {
+   "ticker": "GOOGL",
+   "pct": null,
+   "mentions": 5,
+   "sentiment": 0.21,
+   "why": {
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "source": "CNBC Top News",
+    "impact": 3.0,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
    "ticker": "TSLA",
    "pct": null,
-   "mentions": 2,
-   "sentiment": -0.6,
+   "mentions": 3,
+   "sentiment": 0.35,
    "why": {
-    "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
-    "link": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
+    "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says — 'Scaling Laws' Are Back",
+    "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-grok-5-trigger-ai-compute-boom-gavin-baker/cAuXrQRRaWX?.tsrc=rss",
     "source": "Yahoo Finance",
-    "impact": 4.5,
-    "sentiment_label": "bearish"
+    "impact": 2.6,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "META",
+   "pct": null,
+   "mentions": 4,
+   "sentiment": 0.02,
+   "why": {
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "source": "CNBC Top News",
+    "impact": 3.0,
+    "sentiment_label": "bullish"
+   }
+  },
+  {
+   "ticker": "FDX",
+   "pct": null,
+   "mentions": 2,
+   "sentiment": 0.1,
+   "why": {
+    "title": "FedEx (FDX), Why Is The Latest Attention Raising A Bigger Question?",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWm1xVTN4S3NSN1NjUzVPbVJLZ3ZLNU82TU5OTUFqNkNIdE9EWFBua2tULWNRNmYxcVdtbHotajJLWDFoS2FBQ1ZING1rM3FJSTVraFhRc1Bqc0swVVZIa1ZIQldNM0publVudXA2QXJCWE1EQi1LUDk0YXhndFM3al90TzI2dER3U1B6MUQ1dlNzRm00VW9rZy1hMA?oc=5",
+    "source": "Yahoo Finance",
+    "impact": 2.6,
+    "sentiment_label": "neutral"
    }
   }
  ],
  "movers": {
   "mode": "last session (market not in pre-market)",
   "basis": "opening gap (open vs prior close) of the last session; RVOL = session volume / 20-day avg",
-  "fetched_et": "Jan 01 10:40 PM ET",
+  "fetched_et": "Jan 02 05:53 AM ET",
   "gappers": [
    {
     "symbol": "FCX",
@@ -1138,31 +1140,15 @@
   ]
  },
  "economic_calendar": {
-  "source": "RULE-BASED FALLBACK (approximate; live calendar unavailable)",
-  "fallback": true,
-  "fetched_et": "Jan 01 10:40 PM ET",
+  "source": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)",
+  "fallback": false,
+  "fetched_et": "Jan 02 05:54 AM ET",
   "events": [
    {
-    "date": "2027-01-01",
-    "event": "Monthly jobs report (NFP) – typical first-Friday release, 8:30am ET",
-    "importance": "high",
-    "when_et": "2027-01-01",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "date": "2027-01-06",
-    "event": "EIA crude oil inventories, 10:30am ET",
+    "when_et": "Jan 02 09:00 AM ET",
+    "date": "2027-01-02",
+    "event": "President Trump Speaks",
     "importance": "medium",
-    "when_et": "2027-01-06",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "date": "2027-01-07",
-    "event": "Weekly initial jobless claims, 8:30am ET",
-    "importance": "medium",
-    "when_et": "2027-01-07",
     "forecast": "",
     "previous": ""
    }
@@ -1186,24 +1172,24 @@
  "sentiment_validation": {
   "logged": 4000,
   "min_sample": 100,
-  "generated_et": "Jan 01 10:41 PM ET",
+  "generated_et": "Jan 02 05:54 AM ET",
   "horizons": {
    "r1h": {
     "name": "+1 hour",
-    "n_scored": 3883,
-    "n_directional": 3274,
+    "n_scored": 3870,
+    "n_directional": 3262,
     "hit_rate": 50.2,
     "ci95": 1.7,
-    "corr": -0.017,
+    "corr": -0.018,
     "status": "NO EDGE (≈ coin flip)"
    },
    "r1d": {
     "name": "+1 day",
-    "n_scored": 3784,
-    "n_directional": 3235,
-    "hit_rate": 54.6,
+    "n_scored": 3771,
+    "n_directional": 3223,
+    "hit_rate": 54.5,
     "ci95": 1.7,
-    "corr": 0.044,
+    "corr": 0.042,
     "status": "EDGE?"
    }
   },
@@ -1285,96 +1271,96 @@
   "CNBC Top News": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Jan 01 10:39 PM ET",
-   "newest_et": "Jan 01 08:47 PM ET",
-   "newest": "2027-01-02T01:47:44+00:00"
+   "fetched_et": "Jan 02 05:53 AM ET",
+   "newest_et": "Jan 02 05:42 AM ET",
+   "newest": "2027-01-02T10:42:00+00:00"
   },
   "CNBC Markets": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Jan 01 10:39 PM ET",
+   "fetched_et": "Jan 02 05:53 AM ET",
    "newest_et": "Dec 30 09:42 PM ET",
    "newest": "2026-12-31T02:42:53+00:00"
   },
   "CNBC Economy": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Jan 01 10:39 PM ET",
+   "fetched_et": "Jan 02 05:53 AM ET",
    "newest_et": "Dec 31 04:18 PM ET",
    "newest": "2026-12-31T21:18:13+00:00"
   },
   "MarketWatch Top": {
    "ok": true,
    "count": 10,
-   "fetched_et": "Jan 01 10:39 PM ET",
+   "fetched_et": "Jan 02 05:53 AM ET",
    "newest_et": "Jan 01 09:26 PM ET",
    "newest": "2027-01-02T02:26:00+00:00"
   },
   "MarketWatch Pulse": {
    "ok": true,
    "count": 30,
-   "fetched_et": "Jan 01 10:39 PM ET",
+   "fetched_et": "Jan 02 05:53 AM ET",
    "newest_et": "Jul 03 08:36 AM ET",
    "newest": "2025-07-03T12:36:00+00:00"
   },
   "Yahoo Finance": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Jan 01 10:39 PM ET",
-   "newest_et": "Jan 01 10:20 PM ET",
-   "newest": "2027-01-02T03:20:02+00:00"
+   "fetched_et": "Jan 02 05:53 AM ET",
+   "newest_et": "Jan 02 05:25 AM ET",
+   "newest": "2027-01-02T10:25:02+00:00"
   },
   "BBC Business": {
    "ok": true,
    "count": 51,
-   "fetched_et": "Jan 01 10:39 PM ET",
-   "newest_et": "Jan 01 05:43 AM ET",
-   "newest": "2027-01-01T10:43:50+00:00"
+   "fetched_et": "Jan 02 05:53 AM ET",
+   "newest_et": "Jan 02 05:51 AM ET",
+   "newest": "2027-01-02T10:51:56+00:00"
   },
   "Reuters (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Jan 01 10:39 PM ET",
-   "newest_et": "Jan 01 08:14 PM ET",
-   "newest": "2027-01-02T01:14:45+00:00"
+   "fetched_et": "Jan 02 05:53 AM ET",
+   "newest_et": "Jan 02 04:16 AM ET",
+   "newest": "2027-01-02T09:16:02+00:00"
   },
   "AP Business (via Google News)": {
    "ok": true,
    "count": 60,
-   "fetched_et": "Jan 01 10:39 PM ET",
-   "newest_et": "Jan 01 10:32 PM ET",
-   "newest": "2027-01-02T03:32:00+00:00"
+   "fetched_et": "Jan 02 05:53 AM ET",
+   "newest_et": "Jan 02 04:44 AM ET",
+   "newest": "2027-01-02T09:44:00+00:00"
   },
   "Shipping & Postage (via Google News)": {
    "ok": true,
-   "count": 26,
-   "fetched_et": "Jan 01 10:39 PM ET",
-   "newest_et": "Jan 01 04:32 PM ET",
-   "newest": "2027-01-01T21:32:00+00:00"
+   "count": 23,
+   "fetched_et": "Jan 02 05:53 AM ET",
+   "newest_et": "Jan 02 02:43 AM ET",
+   "newest": "2027-01-02T07:43:48+00:00"
   },
   "Retail & E-commerce (via Google News)": {
    "ok": true,
-   "count": 46,
-   "fetched_et": "Jan 01 10:39 PM ET",
-   "newest_et": "Jan 01 04:56 PM ET",
-   "newest": "2027-01-01T21:56:45+00:00"
+   "count": 45,
+   "fetched_et": "Jan 02 05:53 AM ET",
+   "newest_et": "Jan 02 12:41 AM ET",
+   "newest": "2027-01-02T05:41:00+00:00"
   },
   "Fed Press Releases": {
    "ok": true,
    "count": 20,
-   "fetched_et": "Jan 01 10:39 PM ET",
+   "fetched_et": "Jan 02 05:53 AM ET",
    "newest_et": "Dec 30 02:00 PM ET",
    "newest": "2026-12-30T19:00:00+00:00"
   },
   "Nasdaq Markets": {
    "ok": false,
    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=12)",
-   "fetched_et": "Jan 01 10:40 PM ET"
+   "fetched_et": "Jan 02 05:53 AM ET"
   },
   "Yahoo Finance quotes": {
    "ok": true,
    "count": 26,
-   "fetched_et": "Jan 01 10:39 PM ET"
+   "fetched_et": "Jan 02 05:53 AM ET"
   },
   "Nasdaq earnings API": {
    "ok": true,
@@ -1382,10 +1368,10 @@
    "fetched_et": "Dec 17 11:46 PM ET"
   },
   "Economic calendar": {
-   "ok": false,
-   "count": 3,
-   "fetched_et": "Jan 01 10:40 PM ET",
-   "note": "RULE-BASED FALLBACK (approximate; live calendar unavailable)"
+   "ok": true,
+   "count": 1,
+   "fetched_et": "Jan 02 05:54 AM ET",
+   "note": "FairEconomy / ForexFactory weekly calendar (nfs.faireconomy.media)"
   }
  }
 }
